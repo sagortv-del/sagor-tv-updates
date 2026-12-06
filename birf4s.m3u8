@@ -1,0 +1,890 @@
+#EXTM3U x-tvg-url=""
+#EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png" group-title="SkyM3U Promo",Skym3u Official - Visit Skym3u.dev
+https://ls-station.github.io/promo-tv/stream/stream.m3u8
+#EXTM3U
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/TMxTpz2q/images.png?ref=skym3u.dev",BTV HD 🇧🇩
+https://go.skym3u.dev/live/0dd0/9310c109f885630c4ed967992e623fc69ff7bba699732fff01824bd6b4e8265ecee0bc6f92cf51e04593eb0b92aafebd12533a269f77a44c438123001e55651e208699b30b6e178f5ff0c21089.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png?ref=skym3u.dev",Nagorik_TV
+https://go.skym3u.dev/live/0dd0/930159700699c8ade2c3d556aea1935ab76dfd2988ca3945cf75477060cbee080cb56848295fc31fc34384b8ddda4678ca1c7ddf172ac085d1ab110d33e133154c38f0b6960f81f9852afd2ddaba8b0ffdf198c6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nagorik-tv-90b5d16aaf.png",Nagorik TV
+https://go.skym3u.dev/live/0dd0/931a3a1a97065f42195d3dc19205869f0a29f04c299ff05a50c4e7f4603490ca0aa8cf2916a6ad9f20bb377bad4329704ac54de4a73b2b711426d124a798cc5ef995106177a573f9ba7d96f39e20.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-aath.png",Sony Aath
+https://go.skym3u.dev/live/0dd0/93879e787d2ff7b449f8b362e8542c81c2e735f50d58fa1739e773b3c524f1fac542f55c3b878421f015e632ed6ef01430a12c6de3cc4eaa8969605de28066d8e3239cf574.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tara-tv.png",Tara TV
+https://go.skym3u.dev/live/0dd0/93c35c730c7a83af7af149320c84dad60c71004b7d8640d52cd3500dbc68412a135b450c413756127f81da8fcacfe23ca9e3ad0a8cfe5651c1c141d777b306931f81eb301b5527a6dca589bae5a368cd3e051a8056a2b6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/u-bangla.png",U Bangla
+https://go.skym3u.dev/live/0dd0/9332178e56c5937997c039f12ebbcce156b6c752f13d0607b13fe80e4371bd104ec236bef30f91c000521245e014b1801790706b1a180110cb26bb0cc22bed1cb2581fe9be01f934964bf163.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zb-cinema.png",ZB Cinema
+https://go.skym3u.dev/live/0dd0/93f7715c46f267987ff4c923a5c16f0eb5307bbaeee4a157470f5a768c1604399882910a10971f7294fe28f1fcd8bd0c73d9282b3ab3f482d075287b50235e662a618a04e1d61e7dee8f74635032e6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zb-music.png",ZB Music
+https://go.skym3u.dev/live/0dd0/9313372af711d3edbd246cfd79ea572989bc4668d9e02bd7529288037efc90f5e037c6cddda04c8d8f67e92f7e81daae8aeab22424c3193a36df78fc85e3af66e0b10fbaa601e764a642ca85d3a5.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-bangla.png",Zee Bangla
+https://go.skym3u.dev/live/0dd0/9375dc6e0896cccc5d74eed68605c87fa27938ad8ad547c50796d07fed0d996e6554511231088b21bc1c21674095387873442fa35d054d67b2b2a4ee10e95d894cddd64677cbfec967a4f9db.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-jalsha.png",Star Jalsha
+https://go.skym3u.dev/live/0dd0/934675ebaf825520298b23941ef256dc08003f07697ed250d315bf9c9f9181d00a1379c9688ff39f1f4730b6dbf3014916ca9aa539867523e46c7fbf66b7c4d45c2779eecb8c8f6e5a6a72ca819025f3072db71e8ba542b964151fe94cb714362a9aa4e68bf6857b96655b17071661eeeb7f51d4f3c1f8.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/five-stars-sports.png",Five Stars Sports
+https://go.skym3u.dev/live/0dd0/93ae9a240aa3997e3b1d0a37010834729e13d3c489d5185d62f6e31ac84347494a27e2304f394833af6ea98086545f7e094a3ed97e0ea5a9abaf8d066805e49a23c957836cda1f69f00123db48cbb9d7cbe5.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/G4Ph2sdk/images-1.jpg?ref=skym3u.dev",T Sports HD
+https://go.skym3u.dev/live/0dd0/93b162b9dbea3a673c390400f3bc53bf0dfc65829f7998790c161c62609c0f9166c9359182f38f9865a53f6d1192c46c1eb185a74583cfab3f223f28fe7f605a78ef8ff8d2b031d8da.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/G4Ph2sdk/images-1.jpg?ref=skym3u.dev",T Sports HD
+https://go.skym3u.dev/live/0dd0/939686bad052c702ba06da646f98f801681b79d821834cf6f5ea224508bc40afc299f2bf1bc7f72c75ba60b00ebedfa39c15d468d7ef121db98a6218c152993b6e0bfc60cb1a2435746a0797.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/mVdDsYXf/images-3.jpg?ref=skym3u.dev",PTV Sports HD
+https://go.skym3u.dev/live/0dd0/93c2feebd821a9702dde8e2fb3a8ff0146ce81828dd8dbe9c642aac2fdda033f4556deb11138dd0ecda968a1ca675f60a2210fb97f0f6759a1ecd9.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/JWm2chfj/images-1.png?ref=skym3u.dev",Unite8-Sports-1 HD
+https://go.skym3u.dev/live/0dd0/935d4c0523d75434ea52d251e653d78619b108f17c97d7f424e6298daec499d19b80b8790edc5b990c58532dd88be840d586dbe077b1f1693e4fc3b1ac1291781accdb1c6b4c8bba69448c3775793ba76eb3.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/W4S1BYtq/Ten-Cricket.png?ref=skym3u.dev",Ten Cricket HD
+https://go.skym3u.dev/live/0dd0/93b6e403adb7c61d859d915dd0449a440c53640672096733c66dbcb2835c2626cc6b3e6a348eb16190002d2c7ffb01d53b9e848effd83d16568c05199bb719f60ad29e36dd27d8f7709604cb14b95fa39b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/RkWbSbXZ/images-1.jpg?ref=skym3u.dev",Sony Sports Ten 5 HD
+https://go.skym3u.dev/live/0dd0/933c334d5585017e9daed22c5f679db75722e5b827c44a7e71d6dc0658d31d09cb69d8661a1f58b03ab4b110268cd89d606642ad089dbb357756f2c3d3176c48e4df401e036069aa266894bfec926c8588c5b1a187992ff9764e435667.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/RkWbSbXZ/images-1.jpg?ref=skym3u.dev",Sony Sports Ten 2 HD
+https://go.skym3u.dev/live/0dd0/93e736ef80f33d70a181a0074d5f78e8329367be3fefad466958025ec4007009797650f87a1752739b63a98ef747aacd8d2ea65cd5bc6631ad40f9cbe41fcbc48e959fbe3865b6796e447ba4822b5b4f40e23b46c32f164952c2ccadbd.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/RkWbSbXZ/images-1.jpg?ref=skym3u.dev",Sony Sports Ten 1 HD
+https://go.skym3u.dev/live/0dd0/93faffb8c9e7600e49f7aaa3a4e413aaf2a6578252d7c6c877471fbfb3410cb282348a37ad3bb3e73c835f28d55bc99b185fa142d813d348ae551e3a8cf9a531c46b1338321f7bddcb1584bce5f6e00aad1c05a538f4932b6eb3ed7c37.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png?ref=skym3u.dev",Tapmad
+https://go.skym3u.dev/live/0dd0/93a9b0471d6ee00827eef7172af8f5a9610c45a0befbfe1a8e4479680402b74da819247e2c0bbb23eaf45066ed43a17169e8c2f6e7b2ec651cd7d03bc58fc863afe7bf98125a4ac2249445e10fda6f0478728d81ce563a596b6f72a57dcb4efb566503c2d787051400efea8c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png?ref=skym3u.dev",WILLOW
+https://go.skym3u.dev/live/0dd0/9310a2ca44a2752c42e45dc0f3db8edf07dba585045840c6c7865dd7479877463e1e1c1abcc7a08fb9680a65308ba010bf8fa599455ed29bca20edf3074f23f6aaf7b7141da2e0f18f1bf1ff3a2d8f8d890d59b47b17eb8f2b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png?ref=skym3u.dev",A Sports
+https://go.skym3u.dev/live/0dd0/93d23d8aea372c987becb1216c728e5e0eaa5e4b251361ab9f00edd9df632d3f1dfe7453a1316d0034a2836818d532f731edd3855f66440c7acd54d1a545f437067d0f39334aac21258ada1a707f1a472f76d984b405be.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png?ref=skym3u.dev",Bein Sports 1
+https://go.skym3u.dev/live/0dd0/934695573673e265e225a20a639f5b69ed94834d5cb4e0fdbde3f29394de4eb4f48e76e4dbec87a64a6abc3eae87986f972508bd72ec1a8b089aa8c7401557ccc45bbd797da8f85911.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-sports-1-hindi.png",Star Sports 1 Hindi
+https://go.skym3u.dev/live/0dd0/93b4f2d2d856897ee951dc4ea40665a3ce66e7b2bb95691ac9822cef426f199bf5e400b15370ae3ddd794ceca3e6d3a03599b9a60594bbc769b6b75784efd6e7460de1e076294e9e0a032d.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-sports-khel-e28fa4091a61a030118e.png",Star Sports Khel
+https://go.skym3u.dev/live/0dd0/930a26db153cd277d0d46a8a7fe87dbe0694081932d5c58365fd2c86f87deaa99c0d552d18a05b11a7d94cf85cd09a08576534fcb4151e7981801af3a28de2bb84026023d5fb5a6abe6f.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Backup" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-jalsha.png",Star Jalsha
+https://go.skym3u.dev/live/0dd0/93f5eea5dda987af99ab1a8b024a7e2e9cfbdf7759cd0592f4695aa4b839b243788b0aa5eb45c0268ddef93650988888b7a3f752aa619cbf7c309165fa35e7877119eba17d5829506a6a4fb96d310d100a43e59ff09c11e65e8c6008b5c4a85e4192ffc1ab4255a719c31d78d6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/t-sports-7-8c482deb99.png",T Sports 7
+https://go.skym3u.dev/live/0dd0/93c4acb6215b9dfebcb64a670dd111f636463a6c36c3645f9b0584984c5f4acd5325248786cd29f253e4fa7a5f8c20ae5eea93b47f61090df33fcf47ba030b010774aad4f7edcc079274118e4fb7bea22a9a2ae1da6615517fd827.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tigo-sports-paraguay-35a2af98a0.png",TIGO SPORTS
+https://go.skym3u.dev/live/0dd0/936ffb1d8475f575e7dbbec46dce9786348b3913e4c1fce3d3474e4085a0424d0b56d13bded27587362b56790f52d0867233fe3f740651f3cf977768c97006794f81d1542f7da312e4399b01.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tnt-sports-1.png",TNT Sports 1
+https://go.skym3u.dev/live/0dd0/935b70574f4c199296b0cefadcb220a04e7183b5dabd9cb1ccc6addaac08700d51fc447907dff7de0da1417934d322c344b0b983ec65ff2039fa75a14bcae2d00d34f0191ced04db69ab5f.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tnt-sports-1.png",TNT Sports Premium
+https://go.skym3u.dev/live/0dd0/93aa1f31a3a45ece9cbd1d73be493e1469ee927bc83970e7f5e9ec7491ee87c36edfec6589f0e1a0f9b8974648514229749cc2a854c30eeed5a515283b38021bb1c5acd7582be16cfd25.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Backup" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/t-sports.png",T Sports
+https://go.skym3u.dev/live/0dd0/938a787a84317c39d90367e22d52025b9e14f01ca338d81d385dfa73b19931319bcd65536d2854192020bb633048def8e7a536a0d188291133b5e4dd1fe0f3fab434fcbd.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://is.gd/pOyTnP?ref=skym3u.dev",Al-Jazeera HD
+https://go.skym3u.dev/live/0dd0/93615cf424b27e4a8938528bf262fcb5fcfe36cf609ce181cf59d09e6e406405de3723ff1cd928cc0755af6cc3098a8e6565ed5166cdaac4db4b5a1fa8be747ccf50e03a9694d7ed03b9308b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png?ref=skym3u.dev",CNA News
+https://go.skym3u.dev/live/0dd0/93c3442ef7b90ee3ba6a1c5619f45db2a4cc8b2f7ce4694fa3f53a325740b1a9139ef49bd0fd8843de32f46476884fe5aab62a414b562b3eb31c5581bcc694631f1baef54443555062295273d3c648e4730ed35ffd98a9b82b196cc0f6b7318b97c346646d99d4d391340f7693bb9a64.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png?ref=skym3u.dev",CNBC TV
+https://go.skym3u.dev/live/0dd0/937b7997b30dd3239f0a720aea08b154ca035965a1aad2ec77a992bffb6150b5e5c36edd9f30e78b264f4acce58fbd60b07be6303de067be1dc059a29cc653e352196173e058bb.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png?ref=skym3u.dev",DW News HD
+https://go.skym3u.dev/live/0dd0/9389bc803be6c27dc43617012fa0e5ee69b8af47239f3149798ea90ae336ac81ed6946a6fa9f62124f83b8ba7bab8e95e5afe470b440b9cad16551ef0bbafdbdca9bc3de312e240553f9a750efe709e2a72a51afaa5eb9de6af6900c458b9f0a2268a08b1c17ea057d.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png?ref=skym3u.dev",CNN HD
+https://go.skym3u.dev/live/0dd0/9388db0b022d90a73f3955d3335da69c5dc66d725efb163ceee41b6ef2f63de5684cee5a99149046b733dfcc50f4fda4b75de305e52225847ea52cfd290454366f4edb763a023c7ff3b8f05133a45074fc9bb2ed2024a3c7984c45710c2d4485bebcfd73a05b1e9efb873b6c4714d7e08840fe76ff76f7609501ee3e2c646ae07130e772a74874a337e8b56494a1fbc548f3.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/Q3TK5kt5/images.jpg?ref=skym3u.dev",Wild Flix Hindi
+https://go.skym3u.dev/live/0dd0/93bd4615ff9010289e77aaa1c37f0f098c63d380694e24b583d5de14e2f12a06550d7d284d651437c208119dbf43d00d710210e72dfe671cd89ecbdf3abf9452ae144f2f6088dfff37340b30eb431ec7f6f7854bf3e14b00558b44cc61fc792d0aaae35ebdbfaf5035f3d1fde0d71e7968eaa9427166540db919490f73409345f626ccb79978fab4b2a071092b08c162bc738f404e40f1755ba9f94e4d3d5547c4f6851a967eecb3acb8b4ede1.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/WvKB7DqV/images.png?ref=skym3u.dev",South Africa Vs Bangladesh - TAPMAD - AQ
+https://go.skym3u.dev/live/0dd0/93a95f0c2c9c614df7bf745a5dc4c0950960b5b062bb8651e5a92ed0ec2ee5e1ec1f0d4b6ac785bcd0a6819cbd6b9d8a4cc4ae427841f6dec8881a4e0f7e644a56c63166b5a274b8b33008ad7306700e72c9c9debaa3439d218cf468f1de58d52871d0f11414c5ce20c706e4.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png?ref=skym3u.dev",DD SPORTS
+https://go.skym3u.dev/live/0dd0/932ce226c5ba8b3357533625f6e2bb0dfd6739ea1484d947b4be991765f7efef54eb15d826d9451d057ea59f5d6fe2bb4f753c7c1f640710663d2608a69759367063bb08dfdaa9dea77dce29243dc4ecd2a9b212cff667c9a035cbc711dd87cd700f566cf8e1b796fae7b15f3e03b06a62e790a97f5305.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png?ref=skym3u.dev",Redbull TV
+https://go.skym3u.dev/live/0dd0/93a1e1a53407ad2871e870641a47ac7c30ca9006ad70dc0896ae9b3abb1dbd8c46a0e63816798fe95a2186ec7cc4912a82a131c96fc8ad5b2d7e89174e26160fa19875097d92c72ba6aff1719b3fa57e917485f78b5ba13d11ecfd4c088471e82078377b7f.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/7J4VRYTr/download.png?ref=skym3u.dev",TNT 1
+https://go.skym3u.dev/live/0dd0/93c2a9c81c7219b6ef8658cf0a08e006958eb3e3af95524d7b86852c9d7632c1577c61af2c5bfb756c8e140926d45dba36d255a483fc5384445cd6d420729340cd8532b0732a43be84.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/7J4VRYTr/download.png?ref=skym3u.dev",One Soccer
+https://go.skym3u.dev/live/0dd0/9375029877523015853a34d45402da0ed7875b31dd2b967309426014047dd021442a000e67e7b95e4806c67262316342c887cc05c55668b6821243601daf48691f3a26aa93e97b067e.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/7J4VRYTr/download.png?ref=skym3u.dev",ESPN
+https://go.skym3u.dev/live/0dd0/93faf67190d83ffdac39bc307a342e8476db8a844828e725284ed0196bd774ae501e719733aee421fd411d4540c450c419d4f6f34c17e530322e98dd333c0f4587a95d2e2a4de4f5fc.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png?ref=skym3u.dev",Mundial Sports HD
+https://go.skym3u.dev/live/0dd0/932ceeb5e6fbdc4d1fdbf90f97f8ce0185787260b4ee717b6160c9e4ed8018ca25a06a5d5a776b87c1c1a186075e99e0235ef63f2191fcc2f9ae978e9052f9a2e8dc2ff346179b8853f58483320c2e6320672f5395aa.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png?ref=skym3u.dev",Wion News
+https://go.skym3u.dev/live/0dd0/930d99103511f51ac0d81b11d7ebc675c2200420fa1a1c63a60023f7c7a14b86523a25045a5b0ff5ed64ff863377c3fde3e9402f7fc697fd8795b9557873ecbacfc2c7390b4c810034adb0f2e94a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://is.gd/imZMIp?ref=skym3u.dev",DW NEWS
+https://go.skym3u.dev/live/0dd0/934090404b1aae5dd1c148f8e48d383ea1c935dc43cb1adfa9c711ed4bf5bcd7525c76f7695e2115eb221a01343bbc1cc74f462809362f95b0d07c4967eac4a834e9457eca4f62ce8ff3389ec08771c17dacd96e5c678123a64cd7d26728ddf1541c77542791eee18245e0585ecc0ab59a6361f820c643cac5a28c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://is.gd/ih6x8j?ref=skym3u.dev",NDTV NEWS
+https://go.skym3u.dev/live/0dd0/934877a1b3787073134f760ca964d83a1217d957201a8602dc6a7d1a06423cc84594d9fd1aed8d19b77239048965b6aa32212c34b6d2de5c622d7e39224251b5c6e2aead7bc5edf95e83110bbbd8c0cb44dc290ec736e91126c7a8a1f98b9a9768abd4accb13e89904a3ff8bd870.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co/whc9vkT/download-5.png?ref=skym3u.dev",FOX News (AU) 🛜
+https://go.skym3u.dev/live/0dd0/9336cd0d92b733156a14d8cde67a6aec5e6a937781f9a87e4d84308260370ab2dea9473d583a9624e4aae7989ce1a47d90e86d3eaacd4ab79c4ea4f6f6ea877e53eebf0d166a18f005d6e9acb469ce0cd5059720c8822153.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co/M7W5zRy/images.png?ref=skym3u.dev",RT News (EN) 🛜
+https://go.skym3u.dev/live/0dd0/93c3278112758f55dbad5f81b1b39482e4df5fd20a808eb42373946731f0fdb2e18ed1166257c84da0e3e434149265c6f4b47836557dd78edf7a82c58e4499dc600878c64a3a89bddc88e919b5d3.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.ibb.co/M7W5zRy/images.png?ref=skym3u.dev",RTNEWS GLOBAL
+https://go.skym3u.dev/live/0dd0/93f37215696f393e9b43d03a5c19936191344ce413630d78a69f72ff482511185c535dd6bbc3ed87996064ed24e57dd6b59c042c900a94929f81666356e2e940b390ea7e513d90dd93845666.m3u8?s=a36d&id=birf4s
+#EXTINF:-1  tvg-logo="https://i.imgur.com/kcMUGOE.jpg?ref=skym3u.dev",India Today
+https://go.skym3u.dev/live/0dd0/9388dccd1c791e2ecfa8941e0cd8c069348fecd346e526695e05690e5d090510b9c0ba41d8957fd7616fc9067a2c49ba2cae5c9bff13de5cec482e9d78ff260e01007ffe9e8a0fe526cd4f8555f8c5d5f9fdec45c4c77d26f0691e7dd1130b467e96d9c3c07afeb6693c152e404e684b95eaf784e47fd090ead9.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Bangla" tvg-logo="https://s3.aynaott.com/storage/094587a26f2c5e4f2962104728ec8c5d",RTV
+https://go.skym3u.dev/live/0dd0/9362409ffb1c767f6752a5819c94046b11b095c1487df64c7e06e0085446b1ca6fe44ec79c2c807d7efedd5ea9b8697f12bb4a8078874a80851577ad3cec8b9842d7468ead87e8b37aaeced41133c62527f704af958e55eb86679c959fd0e303016d8bccfcf61906221d7a86e47e6cbaca3e6c87a020b42235123c25d93dcfe4d1c7b5c28283d10131d6a77ce9571134723bdd5c58ccc934a79957f07d589af67726a3.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="News" tvg-logo="https://s3.aynaott.com/storage/065af1ce1aa68d9d96c27050a8125413",ABC News
+https://go.skym3u.dev/live/0dd0/9325a3b6e9ab8843be1085b5a18eae5696f390d60573ee76a13d19f0ede623edce41a6acd6f04dc4fc5c792e233c9f45438a863c1fa5a39f6c41dfe6e46d4f82b9fe450627a6f543a8ae0b086843e3528fe00ee37d49c48a8c9dfb0b2ee942bc1fb256cba6e1ef31879e8599e2ae9d838857ec570fb66463269029854afc1f838c7b9762b586301536863683b2f01e5c12725d71655b9c87f02b41b6f4d9f97e7d5ef3eb9a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Bangla" tvg-logo="https://s3.aynaott.com/storage/eff41809fca04f7c1da5481e135d7913",ATN Bangla
+https://go.skym3u.dev/live/0dd0/93a540eccd30ff090d2a6fd2d61bd18036e6ad7be8481ab22edd2cabf6443f062295411461cca8727c849a3f045a7d192970ce550e94d88e94e82b6c187d1c8508341f1b206b8f4af9974d359fd4d27fb564206a49e92bff6ddeceb348e1cc361616363c3c20f4aedad34cae9011170379a008ca5f5221912000c1c099311f47d81ec2946210b30d683c078be03157092f4058050c1212337852078d1adf9e028f9dfb8d04e889.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Bangla" tvg-logo="https://s3.aynaott.com/storage/788ab3e49b2aa6af247722762ed6e72a",Bangla Vision
+https://go.skym3u.dev/live/0dd0/939daf59da6c9fddbfd736f5f6e352c2df6441c0a47ce262cb8e67d2cc8e67f8f07bb907cd50e5986fbce323e53ba809e26dd33a65e36a79b7ba819b748d5a08b2e1e61498d4048c52fddc537d99972aabc842e273f65025b0faa89829d755b0bbccece0444430e888d85cfed2859b531ab2861f8a11a6a40ed955bc1cbaf995e84a12c619ab7e3f020c2fe3f5eb7e9b906225c22580c6c2bb01875157838f746513dfcbb4a6f4d77c90.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Bangla" tvg-logo="https://s3.aynaott.com/storage/1b5cb8c7901739cd7d201a38d2ab4737",Maasranga TV
+https://go.skym3u.dev/live/0dd0/935ce9cc27083755d343b70ea0b9eb7d7d81a606734f4cd493d2bf8438ada45c9d5c0211b992652a20b4f27cf49c745bd2f4d0c74a971bff1491715af69e0e6343239da898c22a31897f440856f27cb26c4a4b88a5858d320eeaa8e4dd3372b0c16265f8fcbf38804171e25bb48092066f54d28bf51964898e29c335cc8b38bf24aeb5b44cffe8de6923ca51da037aa8451ac50e89a84f0e9371602f767cb24b4970916b0012cfed7e.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="News" tvg-logo="https://s3.aynaott.com/storage/e0b6da4715f468eb39591911a0597546",CNN
+https://go.skym3u.dev/live/0dd0/93cfdaa3aedcf81ae7e2f90e3963e48d19b7e190120377aeddb1bc8be9f242ed66e1d119ffd7da3f4bd06498ba825176ec9f0bfa937c8c3ca6c589d0f53b30a0a326be453efa1f8345e13b60f46ce16be0a876cb2cc32e5942dc2806c84d3eec3bfd770d6b6d8ad8404a818b1b4bddd4ac8245d9e59adfcd3a771e154797b3e36b9349dcc9705ef0ec3d90ae30fe73797ed133460c1edf60831daa60f3c9614a0a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="News" tvg-logo="https://s3.aynaott.com/storage/69d8281f965475f3293a3e30de8c0ccb",Sky News
+https://go.skym3u.dev/live/0dd0/93613c21fb9dc39188cb9652c2523f72dcfae98cf5c62c2fa5ad8138ce21085d8fbe97b1eb5d8be5ecc377e1f570e40306bf63accc5b848eadc17e412a497a8d496aa7bbbffa33cb689a1c4f3e3061997db633b83dde227a7e43907497104f62a3d772657052cb6533a958fb398689eee812b684c922b4af6de4f6b7773dc833f273e4d2bcd5e65bc492d91fe80d600084242e36c05b45eabc251e29d2fd88d34bf8a122eb.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://s3.aynaott.com/storage/edb73991516696dfd53efbd32d80ca58",Golf Channel
+https://go.skym3u.dev/live/0dd0/93e27ae0d14a8e561684c5eefe29ab628e52aac3f1930eceda964d27bf79511b3fb0b10e0cde9cd079c0ddb537b96ed9ee81d698cbbde8f363bb25cf5ed24a1c3163c46eb63ecbe00a5cf944505196e8aecc0e6c377139b99c80bf4683f03cf78df0963c40585d1d01fdb2401aa0b504aa52bdbbeea0808a70919edf8b2f568fe69eec68ef10b35326f6d6addc12b972df3eb340554fdf4d46e8d4ffc4703794d74fd5b3780adef285.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://s3.aynaott.com/storage/da4282cd107cc3d40efadae488b187e5",Fox Sports 2
+https://go.skym3u.dev/live/0dd0/931cf08b5c44663049c7b988d115c43a0680fc9e7435fc0244f94863d8e968ab8ec1f39ea6c14725905437bc1dc2cbc0ec8508f1b744335fc8a459cf317e4abf0a2c37717b40c57db4882de507b2adb4e783014fef63d81fd78ac91100ea44a098e3b3ce5ab2c43f6a214a57bfae733567258eebcc1cf8c732b99bd72f1179c0a5d15f57873d08f4223db36e57b4f63364035eea9f0bad7cdac567de6675c33c0b04b8da954b45f6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://s3.aynaott.com/storage/17642cb60c2af7fc36ca1e08cc54fdae",TSN 2
+https://go.skym3u.dev/live/0dd0/93fbf3b6e2c3c22624b5eebd7ed5ec66e94078b11c7d8fab2f47dad3d366d910e1f637e7a36f47c4265292d339958f0ae3689e333a6dd5f3a684e6c3d57f540ff9a4883b85289efd261542c1632e24273bf8e6bc43e58b1b24c6ad3758f62a2d3943641ae38e7b616afa179bfa806b5b3a167e369195de8b65892aa4046ad33ee19f598c7b2d8192d67ddc3157d013ff4a0c89ced9f324ad3bc84ad1ad0372f873bc.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://s3.aynaott.com/storage/5128cd32518d5a9ba7a37e21947fd8fd",Talk Sport
+https://go.skym3u.dev/live/0dd0/93fdac0affc0a5ad3c33095246fa8fbe893544bef7b253930444f4e3d8cd5dbc96b04c8f7b2cdd34f9e7f5508eaafd099d2cb1e8b3b17cd37ef70abacd2452b96b8ad81d433cb2c16707eb5bf9d15af5ceed7096da074d4dbe109ebe94ca664e7db6c9a155a8f5030734fb927134b777715bc3cf438d123a59f6a7c3b6649c2673fa0f5cc8d024c21c0d88b6aef76c3d569a15120e0835dc41b7fcc5d58ff08a1566b4baf87961.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://s3.aynaott.com/storage/b46df1959322aa48d270a6b163234c76",Espn
+https://go.skym3u.dev/live/0dd0/93729058a57369635ffcf9144e8495d9bfb1778b5505d5e5826d644ed1bd6fa739a53baa0d4bf661bef5444017c84047d36043974695b5608e85dbeff01ecd5ade5e79527e26114280cf28dfe296d47624da31748996efb86ba6f87a1aaf40b418e43d86d3bb24af6ab482d5a2ef00a03ad2b7ed4d5c85032372084ec6b030174626a8aaaf968e3f0d8c9bc6a101297f73fb6d9eddec05739f5e19ecd5c3c2459fb5.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://s3.aynaott.com/storage/1aa37e387ed56a1260b285558eec7c46",Sports Grid
+https://go.skym3u.dev/live/0dd0/93c82f92e570044ce30915109e2de9d76adef80b2c3ab80a92ab026905271f4e03f1d24d466995fe9fb8cfdb498b8e614669ba8e985f882f4637fdfc4a0438d984815bfa0a94b3715fadff0b3c4673e551846ffa45276eae5b8b6666c75e3c7d7286e9ccd5a1351705eab38153888f9ac10ee056fd040dbaf0a30ec3481a734ba5544f374661a705ba737584419297b40d7d8a0db37154d0a035fd89b02c5f06c16e76242675fd9a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://s3.aynaott.com/storage/1cb10107a47db353e35ad78d3160eda7",TSN 3
+https://go.skym3u.dev/live/0dd0/93e3e724f27e7f16bf5379b1f760170d9e440924dc02f792ddcd98a77b05b4936cd94262709469bd2927e3d1d7612df96f42dcce8edb25917ede6097298da9c0dd7c050c2d6f4b467722880f4ca8139263f8ddbfd24b9ac69aac7314395c4d15af50bfcccf518452a6ed3e09ec03c060df10321348e96109da62c413e195176523e36640fe0f95304b738f1548250b361e7d8ae80969a9bc6fa7a53b0cea823fdc29.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://s3.aynaott.com/storage/59fe7ff434fed04ecec29b4d737ebc95",TSN 1
+https://go.skym3u.dev/live/0dd0/9330d317926ed5a460e95ba62f3a4109e0185910e21fbccc600844055479650c92c61942db8246ceb54622fc72de03ac52585411c900c552cb4dea242c81c8ec939bcf73f1310ee90e18e2a2aadd4d60ed4e1c416dac8192d8930ac5c0ae9bc57eb8648db484bdca1db27f25060a217e633d48f513fdfd73a301e46cf3bc6620a8fe8347a6a18aac6bc04baaa27d284bfed31acd21a522a107905743d0c3306b7d85.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://s3.aynaott.com/storage/253dcc8b5951160d6aa26bc5ac65ddb8",Bloomberg TV
+https://go.skym3u.dev/live/0dd0/933c330c048bb52b20b221a76ed953a51031053a8c0d0c7a3284d38f405a2e1b61043e3817c8ac1ffd6b15699baefc9a316f21c2a2c6ea456d4a52d557ba6cf90787e8b3609fa8cc382a13591809273812f4e384226fd9c33c1f27d22159bcf0cdb5a21cf71953468609d0607505c4a71e50760b597a54b00f828a90ee7426213db06a0f221a354fc06403523a663a284593552ab9a30890edb67b329d3737f938716659f6b82c6b2d.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="News" tvg-logo="https://s3.aynaott.com/storage/1001f1d96d63da3ced733a843613b6e0",News Nation
+https://go.skym3u.dev/live/0dd0/938a1f13aec92c93eb06bd55ae16dc264eba7b53429c8b9bf59a4c3b71af0d7f123f4a12665baebfa69a2d39aab90f1f6b7b0715ea9ababa1b399fd4b0487f630626ac5624f7e025661cc78e3c38e57dc6750efe96dcf7041edaf1f6e12c7dd4cf470b060ea59874eb3be30c2cb900e889d05d1ed7.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://s3.aynaott.com/storage/79f1ee920d6931a767ae0030e1c7c12b",NFL Network
+https://go.skym3u.dev/live/0dd0/93adfdc87619cab353162a3ab40ef1949427c181c6d44bd08e516139a0b726685dd0dd0348ebb0a79158818232623c9c99989392735e2992d1e3120f137401a924f4fa396ca7107ab033c7455ce85d719cba858af2732800304f4ca2c50bc8e29b237cc1c22237e47dae8a16ebe6f087d32dca28ec15d781a021bc4416e71cdf057f260d22d553d6579a80f7f4e1d247d3f1456cd9f916ac6207a907a9237915d0.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://s3.aynaott.com/storage/94a778ec3219f7eb54bdf1ee07a95788",Willow HD TV
+https://go.skym3u.dev/live/0dd0/93ab977073a6a3401254209b88a14d951d6b7684088fe5abe026e39ba5e418c87397488695d5133cc311106e0b4afdca479c9f9a30ae60a68f29786b796a2ebfea401251daa6aad96e3e0232c622f0d4448ddae742b8c265c8194219ddc70dca1743fdadd1b2c913a0cf942ce8e9b77107d274b23f8c01de5910502366ec16661c90bddec96d58b6cdc571c0164e76f1a2ed317a54af2315b3a0ea6d972336c49d236d66e53a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Channels" tvg-logo="https://s3.aynaott.com/storage/c355110e9cbebd89649a95f0f0fd77da",kolkata TV
+https://go.skym3u.dev/live/0dd0/93bbd617df6a763b7ce80b36d8e7a336f446628482a57afe9d2698ee9be912fc51567e8682257873353c187664f9020fdbc0cef4216a4b8ebc2e3c94899c186e8d26f21b1a91338bf73332e8565329a5fe91ba5cec0287bd4fcc09fcc1e78b8c5ea54630b4db1a3f32644ea27c9e4aa2c93564965f0778521a1d3a742e8dbbb0a8de4306cdffe0d456dddd36530de5cd3e35ce01cee82de76d4022b614e11ee388cedd90d2cbb7.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Channels" tvg-logo="https://s3.aynaott.com/storage/5522b7ef736d7f4e7f80ac6325dce821",AMC TV
+https://go.skym3u.dev/live/0dd0/93267bf3341eae5153fa1e4f7c2dc47b15ad393048b4594148f239e2b7ed8d6ddedc834415f8e2f9d478be19e50c9118856425f64e379ab87972eb886d0d2aefd1d781d81a4092c6071d1cfaba54081c5a917042281da6743f56bd8eebfc7da7d292a74e4209f488cdba98f374b991beadfe45f0146ca7c08676f0b04b49f8f76ff17243b72df9ec3fdd1d84be6529dd4be2f4e923cd12d5d2719b7dc6297d4198.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Channels" tvg-logo="https://s3.aynaott.com/storage/56d2c21362152b678998094f1c670dd5",AXS
+https://go.skym3u.dev/live/0dd0/93c0b4a9153bfa22b77c9cc2dd23c8893a906e147c0d831e744b2f655179261390eb8856dabbdb0a1862fb3da2a3798bd5ee5ebe0f084fbf9bc31658e86ff4a5c1735d49611194efcd71eef4bbb067712301cb1b494e1ed09dabb66af23d3cd42eeda38153e4597046503bd2adf467c9b397f673dfa99b73b399b5d326514d35f7ce52efa57334099ad0519144bc3f816cc8b0cd947934bc003086441c2ae3e736.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Channels" tvg-logo="https://s3.aynaott.com/storage/4d343b446b1e7164bb7239bbe822a570",MovieSphere
+https://go.skym3u.dev/live/0dd0/93348f3321138907477aee46e245cff6f1683f405bcfc8499ca1b6af9f5fa618d6f1bdaed88f1d2c2c762508475ef6574d5021f41de1e861421159035e8249b8d38435f928358a95485e3774738dcec952021b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="News" tvg-logo="https://s3.aynaott.com/storage/0ce159bdea29fce7e3e85d12bc8a10c5",DW News
+https://go.skym3u.dev/live/0dd0/93e798fef947cf5eb7d47c1e9f10e1282e4953146134f2470cfc26540b86c7242fe0e079431e0b027480b3548accfecea3aa7d4ca74ce51b61dea18168f1ff137583d4a001670dd14a327e7c830d6a01adb9862a300afad81f442b35abe0712abb7f82ac1766ac5a4a9e.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/f1fbcbc6cd325f5324eabb3bc733584e",RDS Social TV
+https://go.skym3u.dev/live/0dd0/93927ef3aecfd4d0286cbf949857850848e6b760c66e59186e313604e7ab0f66c1146b763124ad170b3f2edc93c5f428f79cb2bbf260808e6b1ee646dc8e3ecb7a1acbf76a60f226b4cea2c857fd747a7061dc9c4dd109227c7351ff95cc1d56e3693cb5e273e1081424d32d73b8b079fab18f4f233fbd6e10d581184649096de83e62dc47f67a8cbeef7b5cb7492ca5fc255147436a594bba26494d33b20040420e17c29f235546ff.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Channels" tvg-logo="https://s3.aynaott.com/storage/9531f970bb7abf30ac2a48f40838c3a1",R Plus
+https://go.skym3u.dev/live/0dd0/937b5c7efeb8bcd79b72c9db160bc3e8e41d3a03a2464bf31ee34565c254d62fe597d386fdb8fd31d7f68abd358a39359eec75a0b2ffaba7ae12022ae536aa239dc85ad1e39540cfa13abf9595d1351cc6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/4f6486854be670f7458ab60d0402ee42",Fox 5
+https://go.skym3u.dev/live/0dd0/93b31fef6a09b1d75a9833c6839c9c5b613b38c1f6725a72b5ca3402ef3636801ad7c49fa6c5a411a9805565c4ad4107d3855e6878a71adcc4cc1299ad26cdd585a2a31faa89ae965990fd852f8e9ad49c7205cab2f56de18834445bba3d02bf07232b9a9c583821f389ae70efdb01d3a07eae6ea032dcb69565fd1e5b9aeab13e22d973b2b7b3522c7fbb1d571a6494988ee0640cbf71e38fecef1077de4e5f2c98.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/20e4602dd584784607e5eff3963cdde6",Fox business
+https://go.skym3u.dev/live/0dd0/9387f66e707fb5510726e1f7d6e2809919c197cbf5b7896764665ce4793890051afa4b392b4f4bf05e51d5f63891ce7631c51520183e2de90710298043d9e65d1b80687243bf602cd1a4083ce93b872fba72a82bdc7ca42b638050d199d52a4544405c337cd7deea638ad3164ea290221b2cfa4e4fe075ae2e6289c76123c023e8057d42e69ad373a6bbddb686b4fcaa54a0c49441ca48e81cfb56b957cfb1620758030b9332e2795c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/3f7983c0bc7cacd206dd195a2eff6b10",Discovery Family
+https://go.skym3u.dev/live/0dd0/93be7766ec742f58a2141e58555ec50e88eabb516d7cf64c04a482a11f81810b26a84a2a2f80eb4cbc05f2b97f4c950a7b68da97834997bdf58d5c40b534a93ab181bfdc53fbe33c883cdf3a8af314f7de66d616aae3ce1941d274e70b99335515ff50b25f0c6c59db60472c1cff6c78a25295cb8021c9627f2ae251904680caa949f6b016779340c8072ae775d15ed8abbd68fd8237ab94b0cb0619a3b2b6027c270b6c8c3ddd44b3dc2496ab.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/211d55de947bdf03f5c18b7e30e0d98b",COMEDY CENTRAL
+https://go.skym3u.dev/live/0dd0/93f435772e8151da720b2e144cd32b67576867a0e31a3b160726aa22258cb0fc70515d36c17a77c815b0bcaf1d9573f9711b64df895d83abe8f7dfb8eaecfc1c926239c74b667ab3a9389c02a07faea60800f2d24d302474df80dbf57405a64ad21147e0e7d0b001325626963e6e647c75cb5cbf2bf028b8ae9d41c8676e0fa80570cee1e32e3a377becdcd56a2a70737d2ec49bf3e52ccf87acaaf8e973e1e91e9aa34b32a22626d7c18f.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/c0b0c986890a8c88c3566d93e18cada6",EPIX TV
+https://go.skym3u.dev/live/0dd0/93e9de983ab022a7f834ed09d95ccf2e1d81f9233f8d3421b67210807345843da5090acb32acb45981b018eaef8193ff1ac30a7ae385d69efdd6d62998772cb4b68920d0d37b612bdee58539dfd1d86e8b1e12697e766d00c7ec9f492bc2512c4363611f7a48339204e69498f8ae26a125833afb470d39da96f2fa69812d8b96bc7ec6e13232508b6fbcdb783443d490c15b629df9a84e9e50259cb822904ebe2c87.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/b64c028d8c0895ed81f3201d5979f7ba",HBO 2
+https://go.skym3u.dev/live/0dd0/93fc4061d881bd2084340c1a8178a9e979a46b8c0e14248cc428b4be046f2b9d2abf1d0cd73819a5f24a17a74e80c6388dcba1fea79daa4d41a4090938c75c92a94f8194b258078e5a4ba93b909cd19f372432193e5c151aced4c1c8fb9ee2441011d0d52f5f57878dab5aca0bbd90c6df96629495d016b0c18e3e8daae4d4e85bef130e463eb801e7a6230275fa263ffbf829346e737768c08ccd4bc41f2730c0d6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/582675c375dfa47c2d66e6639fcd2eac",Food Network
+https://go.skym3u.dev/live/0dd0/9323e4938f48641597ea8464519bd0db0a0a988233a64ce5ed2bd89b4a32a572e982b82ba2878aa306575e9cc920faa3b46f730075e10ccc3eb748904d6e4bd3ea7e7be97d6cd8035d7c50c5fa8038e47de6a5f3e35e069e0ed643a76771c705871a6a089b7ff7707ffe40c1dffddd59d40b2cdb9a85e1510ed983893d6d12789b1b850fc81fc486a007bbf71bbb1bbd5a25cb3da88d5ab0c1d0a06bc37e1685eb962bfdb07bc23b6b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/be15ed692e22ad4b7dcb9d7251ce32a6",HGTV
+https://go.skym3u.dev/live/0dd0/9380016f56f4f4a896cb9cb268a97537e63cbabdddce1aef1c210636bea6290c0445cdadbf345eca2d1ce86f3d7afe189c17580f8dae11257c6c289ba65b541c2541f5523bb50c06dec7572d8a0bdb4a6b8b41bf0c0147e95c9eba9d7df87c98e0563de799fe0005eb7bb90c589e072b8331277602340280d673ccc154a795f2df3402f04b816cf3c44682d1d539cf2be7426706ec5f041fb07f6a7ddf757eb9bb20.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/ac4e2fb2e4eccd7417e5cc5b5a733369",LAFF TV
+https://go.skym3u.dev/live/0dd0/930cef392c794b0588ffd6b035be30e45bf771b47a2b425cca00b5eae5e5493c1b8369d344e046ea85358a2507fa1bd8370f8f1999fd554d04d4c97587cd94e708775d32055ea52fc1e22f97d43e43a89bb9d1a9840fd61756c8f5a49f6b111e0ea628611c58215541ac6aa58d817c2b549e4a183e80eb8da94099ab4d7eb56fe7d01ca98e6f19512361364a53d1854cfcc144b71946409c98949fcbc53e2c552d69.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/90258e6758834a12979d27097bee04a7",LIFE TIME
+https://go.skym3u.dev/live/0dd0/9301cd9d51b2d613d943c2ef674ac17df92fc2b365908fd5e5649dec94e5650ccb692ee4006eebf7eaf422ab2d2541c6773ec27d17c679501e70edfc260aeb397bb9d0be3cafe9a0552041373d66ad9dbb0d7762df0f34b705d2e155a300cf59c810384426b8e1200ad4e18f88bcfd691bbcf652f57c8209150cf76b689e2273ee98577f94ea901c3095d5ea4d179265e078f7e002259b2360308ae9f75d274e3abb4b20c262.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/2dce8297266bbc9c235c27119f914e1b",Nat Geo TV
+https://go.skym3u.dev/live/0dd0/935d5c89f1162127444e5bd7c33813fa740b973eebd70ae927db2cbb917c0998f1cc1aca3cc98eaff9579de6726c9cc532178114a9dddc2efa5cc75cb4fe89b0292841d7a15e50a13c833dfd0331e26abde55ff397f2764c7dbc4a8d44ca37cfe8a4c1c9f967d6316cb2e5db5baa4237d0a76c5df3f5c1a5c02e5a6e5edb1dd34a7c646f87d4aac720bdfc4f2fecd8f4db84f9df197d06317892f8181d5588572d583c2b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/ba3c9fa1144bc65322f8ae3a1bb69cc9",TLC HD
+https://go.skym3u.dev/live/0dd0/9300ce0ae0bb47dbe53dd853b5c540040c2b402daf39e66dd9435b80d2748b1559a45aad677e5289733e7da78a5d038be54f6405ac2398c64ea1828aa73ed7d37d9ee255d9ef9992ad8379e37ffc07d223527d6a7cc681a94356c746fbcc368343c7b8ee33510f1844e18e83660c59e5ff332f86514e784048f2aa7f59a6f5d557614b383d9921b8afd0db2e54b0eb1b8236d988a0fdacdc56bac769bcfd86f07d61d8e5.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/a7f87f1e71905ee14429ed26abd29b2a",Travel Channel
+https://go.skym3u.dev/live/0dd0/930f9cf336b4e30eb2f1dc57a01ea9bbff64a5da945915d2bd8318f0070c0d06513f80be8b65fff6b7982f3d3d339e8fe2a8c01581bca7a88b8b55e825270d4e5110e0dc2fd38ccb4150df9f84ddb17e28b90b12a2db07e76d30711122ff0b6c22aed2786afb3cc6febb0998819e018be5baf0f0621c853cb9dede84a4fd6ab519e61c5e7039974faa9cfd1e708f0cb9cad2d41b7c9d22d2ec8e9c49e9129de379e2459209eb.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/addd5f3c52326489e02df9aa14bb4ea5",SYFY TV
+https://go.skym3u.dev/live/0dd0/93e78b63b81e96111e0dd1e0a34a3619c14ddf261864b2169d68523740b1f6252342fe79f178305b772021a1133278629794e41772da8db64c34ceccb0ad43990e19bf2b1a2a1ec106fd1674bd0b7b55bb4560c72de69c6fd23cdb2eb1f2a5d3366b150d121182403ee4de40274ea5ae05611b1212fb441bac76d5ae499c5805a1e7d287f9593f0221f01e8948d3bb5034b7600af730d1549bfe3032d26ce79749b5.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/16a213d06e7362d97cb6085e70c9b5a2",CNBC TV
+https://go.skym3u.dev/live/0dd0/93617dde1874d9bec3b621c33579f45f653b8782475ea65090acb2dd7706642bc1ee0c2a129773287f92e16a0e5d69e1bf3ed1d902021d6e75779446bd3ad0f93472db71ff1733a310d0f7f2b8fc674d7613f05da7ae3d1c85c92463f205a046e62001e8ceb4d13ebb8ec2214f1720b9e7491b650971687fa14600e6193f0ebc2ee06a783087b0a16e2e3f14dea490fcdfec6181198ecf202351c826576ec57dbcc5.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/41536a676b99c1996efbccd8f65df42b",CBS TV
+https://go.skym3u.dev/live/0dd0/93a435408239746d477a09e1b96a8d51b5302348fe653ac31b9d578d36b0a0c89036180dbd4640350d6d546b9645098d5c638c02acc9288ae7849af6fd59b38bc009984d980e3d67e41ef889be031ffd3287dfe0f2d2020a3a9ae4e1f7ba811a943ab8cac627aeae246daa7909df27ef1bb95285527df7f354ac7f69dcfd2680f23197a970779c8e190c15e4b90383b51bc23a38390fa46622f76ea179032125a7.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/c0bfcdb40393eb5824907adaaa63a653",MTV
+https://go.skym3u.dev/live/0dd0/93590f8bd207f3ee9da321af49027e327eba417bb56aac10e62da55c919cb110963dd92f6f707e269f6c1a66f759b7a2d98cfdd543c7d3e0d32a1cd857cd01a3c06539f3804d334f9cbaf933de637b38a6230e94820e6c38bd3fea1a03b84d339185e4d9ea4ebf7231852260d7c6ce42e1f6b4359b286968fbedb37517615c49779c397c43364973ab3bc6fa3aa74d8ea2de0dd1fe30f6e39370c72b08e5842806.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/9f391e512f41bec54b163b83667da453",CP 24
+https://go.skym3u.dev/live/0dd0/930a0991a4c76c661f15b1c2185ea17e817fb98b1af508a1ccc7e38c8513cfd8b4534d9cbf0f4d1a0725d54b0ab02be69d837d2f1371c20b7d9700d980c07a49953c8c9249e2b0e9a6f9ae3fe8f382a96e16fb427329c196f7a09f909fd3fb6766824c5b74e2e92474386164a4016069a663d175096c61b69e6723f05e3a6b35bf3cee27ee6a1e0468dd999b8b9f140f2e3ac61ebd6b21d7d6beeb17efc2e8a16bd2.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/9a9ca715640d3dc227a0a74750ab17f2",MSNBC News
+https://go.skym3u.dev/live/0dd0/935274818b63ede80896d7af32b68974ffe827533c891ea28b269a10335736adacd838435e83782b2c5135a8943d9110826ff369b17c7820e5b77ed468e81ad7f6040b4a61bf14a4e5ad8bfb8f7c6881e552193f731a5590c27281bb0f2793a37fc2f260e2e6f90d74d563415ff6cf91a504a1fdcfab189ea93397027c0a19d0f6669c918ecd654c4e4b07f9ded8e18281e6c6530298df3d43ac49c69c4c5622f94b78.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hindi" tvg-logo="https://s3.aynaott.com/storage/3132515182ec50091b496fe515564084",Hindi Movie Classic 24
+https://go.skym3u.dev/live/0dd0/931b2c909f48e9ed9a0486bf506b93469521b745dc7e60b95ba534928bacfacbd95ae533728c3732b3147e374015f3b2d44b443ca3b14fab1f2d8b48bb5c91b50ce92d8364752f4c78fcea42c3.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Channels" tvg-logo="https://s3.aynaott.com/storage/45a768728c7514ba59d1a0ccf806e222",TBS
+https://go.skym3u.dev/live/0dd0/939bd66d8d0110883675beecae6601119d22b1d8c3338a7a04491c95a7997321ffc158ca64973956d1071cc1e46ba8f63eadbef0e5f01a9c6c9f2deb57102aebdc8c83165d9b4fe1038a9e576ad41e9809bf64e20bcfcdcaed.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Kids" tvg-logo="https://s3.aynaott.com/storage/a89142109d049ae325fd1681b50bfffb",Cartoon Network
+https://go.skym3u.dev/live/0dd0/93aa90f82fc2048663b5cc37fad3b72dbf454fe082add3e4085ee70ad601141be23f49916ec2049f538f6d79f050995f2d8b70f32e4fb119dc19e2afdcd9dd1e25c46d90b97e1090b7b362030da558b6c9a7561cefd9fa4dd84bc5302620e255cb4ac683e0501151afbc728740349d10001d619c221d30dce69dbcc99d0915f30cca02d1a217e79a49e31345d9581960a5174ab211d4e6e8ba9f7c2c4f009e38a0094aab29dc1ff14a953cc2.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Kids" tvg-logo="https://s3.aynaott.com/storage/31a070024b6516e3738baec70168f0b6",Disney JR
+https://go.skym3u.dev/live/0dd0/9301c39876b8674d8a89f1d45876a66acfff919b973008e0f964c0e36087803324e4b6ace05113868af9c4399db795363c785a5fe056aec5478b3989a00187b5d39025a537826d0831543a4418cd91a3abb6a485e0032b6ab0b9ecc6711e96661dc25be7f2abb57a1762db64caee75e9a05eb648812910da4c431661cf5f8d26720b6a0be17fb65b116dea83ef5756d507bbed12a4d39957bbec7d324ff77046583cbad4d013.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://s3.aynaott.com/storage/e5117c508d18adf0a3f2475eb1fd5a9d",DD Bangla
+https://go.skym3u.dev/live/0dd0/93de1436a7655974a9c1e2cde95150ba680d5a583470ed60895a3a8d6b2f57a0eb1d513027a21d41ce3be6c24c60a988f778f33a65ee566dfa3228dc36a3fa314992797a2d1dc1ac42e99588b4491f7095e0abdc7587f71320980d04d4b5ceb738783b2c2fae65078a9939af541a59f2dd57b405a14a66.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hindi" tvg-logo="https://s3.aynaott.com/storage/6f17785db48e7b5fb68b7d441ad3ad10",Awaaz India
+https://go.skym3u.dev/live/0dd0/93f1f5f9fc30dca5f588680f6e4057d68fb83e0a4c8d3a2c0590673d27843cb707b851f9a7d7430e3c837b30391b36d60a8f1153d10456e102dd6c349b8732083d2f5393b6466483202fe0a883aeb9d404e687461b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Kids" tvg-logo="https://s3.aynaott.com/storage/76e36f75bf11c815a76c5622d627c814",3ABN Kids
+https://go.skym3u.dev/live/0dd0/930eb6f49fe0a34ab2ea67201375eb9526ec7e89f8435ca708c0ca4b68e48d9cd476772fb02e9a5896e1ff2e1b02a506322e17b67af98410756468a5f55d15d727cd6e3be28e0e7ae6aaee5273968619fa8a726d7ac8ac496b8236f04e077561983b4536fbe52b1e1335bb714b57a13d6ee5bbefdd5cf48db68e075902db0e8b81be03e081d30dd54a389f31a0da3a957beb1d9fdb55c0085cef2d0ab097359ea765271608b4.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Kids" tvg-logo="https://s3.aynaott.com/storage/a130687320f6b07db4bc3729b9d5e96e",Nicktoons
+https://go.skym3u.dev/live/0dd0/935cec46ded96fd0fbcfb19a2c918704a17df405d8aae2058be3cd33f274df90118790bd39181ce812e3e3a15b5a7d1930236c859552f5a97b841b92b17a6ba6e16f1060f83576cd41eac6feb4d03e46559be6f46de0529c7ef5c4a88ff0ce8470399ad30a64486d05484c74ad2355ed5f91f9a6e8f1d1cba1c464c005106e38258843b4baf44bf48a23af80d51d578215c429b26ff64462982bffe7360c73190a47fb4f3223b9.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Kids" tvg-logo="https://s3.aynaott.com/storage/921409bfe77e2e3d32492116bc22fa3e",Nickjr
+https://go.skym3u.dev/live/0dd0/93cde3be09bad1b1f93646c8d409aac3f916ccd24f9a721971e8efa21105471a1daa1034911a603865e638975ed81b55c5fa398f14156b7dea464ef4e73ede2c524b91679d601a10613d2a233fc297589e98149cbd3c002d0cb6080e52f1563572090b361e8e73344fb1027b9faa4877fe7192208f7b92d6f4b08218890abbc2ed79ef03b161d39b49e59862f1d0780de7ca4df8c290101cafaeb3026c7d90b58ab65852.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://s3.aynaott.com/storage/2b00567c538d392c8050124f0064c4a1",Enter 10 Bangla
+https://go.skym3u.dev/live/0dd0/93025c5627c00b585eb4295055feb73c27b20f6913227cd05e8e4b9e75da6e91217db7b0e0b0dc6fc915227f1ba77670293638310f2abef86ada2995acf79cc20c2b01c925275920e636807ad647de80fb521930.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Kids" tvg-logo="https://s3.aynaott.com/storage/d9b8deaf735ee0954260c7b3b61f508d",Moonbug Kids
+https://go.skym3u.dev/live/0dd0/9339ed011eec28352d85d9a0c953c86e2324d68a040394239208d9de9d1eaf764bc3586502b0f27207c16427011942682cdf6277d3faf0042f284f3acb479091a2503b621322f37c827a0ad042e101035fcab41285360c0cabcfc6b439c14505497e1749e7691912140e69b20930c349ea7d3b1cb89a0192cf5801deea818a46c109a7d80425b72c638fc89d06798d5629a3f9167818df9f13a89485916f0e7a01010dbd93fd14dd2a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Kids" tvg-logo="https://s3.aynaott.com/storage/a0c74b576321da5aa33a69806401caf1",Disney Channel
+https://go.skym3u.dev/live/0dd0/938fef16420357061149dbd291089fee74fc3c79c8dae1b153aa845827201c720d57f403ac63fa1af41a089885700b274f175960863b97efcf83a4230b996f568bf01b1f27957e76fb3a85f23045510a687c8d4c06b28c401b24300d0876d01d916feb0fb7e1fb2b931d3e17f962bc9cd17aea10bee610a8ec9d7897e2053fccdead2790ad1b3e9954a7727c7d3d499fa243f8cebcd2d84ce2310ea764a250b498d0829c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Channels" tvg-logo="https://s3.aynaott.com/storage/1e7dc35fdb26ce3aca17b41fae1aa56f",World War TV
+https://go.skym3u.dev/live/0dd0/93436a03f290e7321a55ca49c14e175922c5ab4368a91800d5d9d11b9bdba697c1f494521785ea4eb411c754b611e10137fdf6ca25bc12f376657cb6abe2c9687785b7ed97de2887a4ab816f58bc43ab850acbac97afd671f6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Kids" tvg-logo="https://s3.aynaott.com/storage/5739277278d596533abbacc60ea694be",Teen Nick
+https://go.skym3u.dev/live/0dd0/93bb44255a0a82d8c6e272e011a191540006791697f58ef2aa00cb248092886789cf9f5d6d70f81a663071a570cdb2faa05dacc57d2322648c92584bd4a184fa085f10cf5bd4e2b7039d15f80332a8d0275ead29de48582d7e897143c8a0cd6b3266da83cc28fa33d5a1af2bcb2be66af99bb25c89baf1850b2b753228ca9705befa93748753e188439b74592975a9c29bef39a1b48ca889b05007b142a6f6e32c1e5455f9ad.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Kids" tvg-logo="https://s3.aynaott.com/storage/bb2375af2d1ff8666f2c24fbcec3c541",Nickelodeon
+https://go.skym3u.dev/live/0dd0/93fe5ebe0c5b8ecf43c853f211458b889de877c813dee254fd5d5e50d2af339f72595d9f6b33b26d59c56adfc2728bb877426f4c2aa584ecf004f3559476fc20ceb2c3cb45c465e909745ab25e01fa0636077385b593b52f07dbfda3ae208f4bf6bfdb123f3baf6318ed5ebfe97f8862da225bbeed123a88484951b5e60465364555c4c462149ff83a9d8b1afa6469907f669bbdb7930814a9090bfa5b53cbf85cd159e353eabf42.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Kids" tvg-logo="https://s3.aynaott.com/storage/d79d89851faee0823a1f2bed1a96e84d",YTV
+https://go.skym3u.dev/live/0dd0/93f21353197a50775d5b27a32fcc293df5edd207eff7ecfa4ef4020a69f322d1025ca521771bda234ba15e9e3fae6579b5358e0ba156c06eb305a947acfd8fa42fa729d57ab02da4e24e4eebe7c58d6f601eb7a761c9eee5640b924f84c7ba21ad3faca661aa879693007c11cfe4818088c7809a2ee9995bfc73f90957b95a18c734b570f5c3b2042e69774ee30a011cdc2bed1929d906fc6002116be7ef645304.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Religious" tvg-logo="https://s3.aynaott.com/storage/813fca9bc7df9a4810efe2eb87c57039",MADANI TV
+https://go.skym3u.dev/live/0dd0/938d88a60d89d6a05d45152cac86243c5457362b376d576ec7902092821cae75e372501c35e02945a8b4e79ebc1404256b65a1e0a919eb0fe9e52fbc27c53674dee1ab40d6c93f80c6841e712b28872abe3b5eaaeae5d90051b5008506bb7230b07b064511d6ff6b14d5ae59b18d1923de85f49c5b2a047647e63c6d8a3f56eefbbaba782658b5671a9c6058d043f0745430579f71d1eb5f5fdb9c85b9954b4c3ae245a0abce.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/baef6dd41c3ee6fabbb59bb8403cc1eb",Action Hollywood Movies
+https://go.skym3u.dev/live/0dd0/932d912d086096463c1193015b036ca33c3a083560c77490fb779c9d2fb1fa5a3acc73a5182ed69b61052db0a4c7c0ee204280486c46aad1d8b575be46ba52a37ca88a05522b3460adb6bc0a6075ea851eba6f4bb063c9f891fe8e3b057fb36a917ae7eb9d484a12bcbae180254c559332d8cb074d059150f3e557edc5eeca9b55012661557f6a3e8d.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Channels" tvg-logo="https://s3.aynaott.com/storage/14a329b450239b9a4beaa4953c33367b",CMAC TV
+https://go.skym3u.dev/live/0dd0/932b9a14a750f2e78f0519e8442dd1ec337fbdcc45132595e330d2341fb2a07017c9595301d1b6d9da5ea3cc3efe7566d877ccf2147607124a497a18a818ef7737cfd7689114330b85f4fb57a04a7fa81205b6dfd3d4d5968c1ef24416ec62921a11.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://s3.aynaott.com/storage/748d28752dcf95740561f1ac39e15fc3",SPORTS FIRST TV
+https://go.skym3u.dev/live/0dd0/934386899d7629a5fe00b68dff81bd204b29770bb982042c01c1d8748a1eb6a9731c8604480cea2bb55e0069823e8695626c113546c4bb451cd5b56d0ba04e912488c24eba51b3377c5f491397c7f8434f10b097820f4e89efefc011dc183f0d6ddb3c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://s3.aynaott.com/storage/7deacf82c7f75cf7aaee5e0935c3d2c8",Court TV
+https://go.skym3u.dev/live/0dd0/937f1be04f3118b6ce5a0f57da459838cb4035b0a70bf54f55f8ec7f04cefaaef88e333e335833753c6f140c180acddb4580a0780f6cefceee23c60b3c61d1b35fef711ab15690f362fcbf35c40791eca2bfdaf9c10fd3a9451703985a53d5d106dace01437023cec1709563d1ba91f517310969d552b9db7526ca.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Weather" tvg-logo="https://s3.aynaott.com/storage/21992f5e8529a9d2a94b6edf917dbd8f",AccuWeather
+https://go.skym3u.dev/live/0dd0/934ee3209f53acb5140eae298378a143086ad71203bce9c80d1f0257a8eb61e9bc1f9c63f02150e9f3808aba087cacfcbc5e880f652a211392c6fd6f9940b9c89a420281b01aeaf5987567b8f80bdf31a3d2fb35456e17a9bc7eef92c5a8c2d8fb8aed1fa70da7a7e2bd9fbe015a80c4055bd5cc057c4d322835.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Channels" tvg-logo="https://s3.aynaott.com/storage/a676d2f5ddf6e5f978b3d51876dceecf",Travel XP
+https://go.skym3u.dev/live/0dd0/9385a027458c10b61b56ecbff133c9b0734a9c3d17919b124b237099cb2221e24b5534ebc29bc642206f839d103b9b72f9a4d3d87fd08968968cf51287b59d52867de9922e88fe64f71df206ba974627ffa3287dc4d0a7c276263de320ddd685377d3c0bf0d1e312aaf02f08bddcb481374f981950f4cda80a75a084b89246778129f59c41e0f038a9ce4391cce0863373a8349e30a4a8b3cab4269a7df2ea032e437102fb17bacf806e492b96bf91257001eaac056dd1539ebda4f740d8326a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",MAX SPORT 4 🇧🇬
+https://go.skym3u.dev/live/0dd0/9335c0adeb885f26caadaf630fa91f0cad599b4f26aa1cc31d770d22994f965d928d257836f3c7cd8ca807c5a313fbe817524f27434c90d0b91730d8dd01.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Channels" tvg-logo="https://s3.aynaott.com/storage/597c839e577e81813e44812cedc50892",Wild TV
+https://go.skym3u.dev/live/0dd0/937e815f4caf6b20da73519a1a8940acd346d4dd631c19da3912874662f2c7ad2e636ca9eff7fa919d2c535d5d326f6c03f6bfa8d908525b80a84271cc711c055c8e9acec88c5d8b4cb0f3933b8b3a6084fa9439217bad6eeb046023819e3692df4eea.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",Digi Sport 2 🇷🇴
+https://go.skym3u.dev/live/0dd0/93208d6325d6d530b1f70028a0d897b609a708d9adce59adaf185ba364261efd4329c0012f23c9e0991cc4bb46796b5d7f9b3cee05ebd4f8.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",IDMANTV 🇹🇷
+https://go.skym3u.dev/live/0dd0/93d1a5f7399180c50eece2df4f3e81473eef904a4505646f888f3bdf983a68a1618fe509ab0fcd0939376d524bb3ee37a51add06ef0199ba0f1a6c191aa31fd50153d681a211ac2ec4c66de6409e7b01aa96a3fc7e48e96becd511b02a9c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",Матч! 🇷🇺
+https://go.skym3u.dev/live/0dd0/938899c6576464b82e719c54ec12933c811f24480fa6144a188a47a9edc867879537412f2c6b1ea378d2289985c5bb6662f7e7eb6d671b092694a4bb490666f8b71020f28942dc2e2698d288589c6198bed00aea66bdffe1cc18b56d82f885d0432c5da650823adfd72385b407a11df30f3c3c363b88b8822eeba7e2461789c1be2aac958a0a4709ececb0a1b841f926dde2dff3d797b57626da02b1fd79c08cfeffebc97e63a279aecc27bb01df03fb7b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",ESPN 2 🇦🇷
+https://go.skym3u.dev/live/0dd0/937e3deca6ef378df136ebf8306d9817454ecac9ccca903399a39e8c57d14541d2268f44c852c8f2042cbca278caf5a15cf16a987adbaecc6ee9b7de8a3d599df7c6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",DSPORTS 1 🇦🇷
+https://go.skym3u.dev/live/0dd0/9373d0e65ce83e4b44a099265c78194c74d09b57c7945ff17171fe0e8072602bdaeed03914f1f30cc618bfb43d759bb5337ff01cc460f78f6e9792e2a14d3adf0c420e81f36cd9643c18b3.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",ESPN 2 🇦🇷
+https://go.skym3u.dev/live/0dd0/93763825309bd3545cd3539feee5fb0e2364c97d621997e246abf44cc17911ee713206495e92473f9b5c07d0acdd6183e35cd4b48d20e122a264caf1e6c59080caa52f0eec34fbfccef6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",МАТЧ! ФУТБOЛ 2HD 🇷🇺
+https://go.skym3u.dev/live/0dd0/93d0d41f7cde68de621975101448b15b985f8f89405f76b375cec45bf05996899b2bf724a464b3953c7333ec322cb9f0ad621859145738a2254f56d141b4ab8d1380ae9d9d5627.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://s3.aynaott.com/storage/1a580ee2636a0c4761e623bc131ba7a6",WOF 1
+https://go.skym3u.dev/live/0dd0/93b6050957b3781cb24dacb183090153d70a050a3eda736ae289393eac2df874dfc8c1aeeb9dcb4a240253d8a4ac9bcd2d5dc46591d3d4d219c580ada1c9791a5545b8b088c5172d4952f23e8d75cd1a6b4a90e4c648c902f2b8d23677dcf84c7222b2a264d25c66cc22eb85dee24cd212261e4d0dc73b02925a526617ac4aafa1172a6fd3d7f5f7c499d3b497a236787a308563e43abbf0cdcaf01f95512efcdd7d6fe4f303c149eb96032c4b77.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",Матч! 🇷🇺
+https://go.skym3u.dev/live/0dd0/937b13d5d132194377dd0d5aae98b1a9c72162f3de1f82bfce4e2550f6730b828d7594e3027590e24345361d368b130e4954aa923e04ada2ce375fd28654844f.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",Матч! 🇷🇺
+https://go.skym3u.dev/live/0dd0/9309d80a9484fd2a81ae92be5acb26fa7ef9cffc059452d15ea48661579010e4e254cfdec935dacae6fbc8570f80e147cbd9e48c9980a23582aedfbdaa5472f6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",Матч! 🇷🇺
+https://go.skym3u.dev/live/0dd0/93d78d1bad3f1c62db11dad24c5e83e14aa7cb65be1bdf0d02ed298edfdf11069d7b64e2ebbe3691de6179aaf38b3cc5900f49fffc36cbe5b9888a4b88fd4ac0.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",МАТЧ! ФУТБOЛ 3HD 🇷🇺
+https://go.skym3u.dev/live/0dd0/93234b470fbe9aadbad56615312c318ef056576c4bc40d89ed8859cf356bf123510e77b48c5d2ed0ea8adad70bacdbf0477fca951220d2ec927161.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",Матч! 🇷🇺
+https://go.skym3u.dev/live/0dd0/93f4479cffcf02ade0a94d906c6385b1de86d3a62d5cfda251ac9c5f13116d1586b4da69f098d4b09b98a225682662eff17fdd486256fedfc8039072abe8c3d6c2b603c6a8790d.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",Setanta Sport 🇺🇦
+https://go.skym3u.dev/live/0dd0/93a1ebdd2947e88da5f08556925c2548c92820307b6ba6d7a12402a233cc25eb7c086312ba527c896427aaf78e226ef8b0d6c7844965a8e9179c5a7a02841e8e85acd96b552f5b85fc0f6e03.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",Матч! Футбол 3 HD 🇷🇺
+https://go.skym3u.dev/live/0dd0/935bb5381287ba2a3f75b81d31586c5e1540271438d3e057bc688c7406bbf966a2f749e6beb82ed5be17aa8ddb09972ce7ac2b069a16e077beee1b3bed4c1892024f396a6a437f.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",Футбол 3 (SD) 🇷🇺
+https://go.skym3u.dev/live/0dd0/936782e3a8defd64f9c717263fa6c6304ed304e5a13b9fe607f1238de457dbae4ae6e847cecc9c589072faaba3dc849d038797f19ef792b37eb835683cd299.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Kids" tvg-logo="https://s3.aynaott.com/storage/6712a3c8a28689cfda4148faf095fa67",Dios Te Ve Kids
+https://go.skym3u.dev/live/0dd0/933fff67dfe25eb0f5717a20fd6c182af95eb57fe83a158fa0305ed534876160f3971127eeec0b9d3ed6e62c17f1d95e02a5b69b142562da4987d881dfbb4b60d86c2b056043db02b7047fb1938085.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",Суспільне Kiev Спорт HD 🇺🇦
+https://go.skym3u.dev/live/0dd0/93b92e7db11ab1fb043f49a23bbe3d6362fe273342856229e6e91ccdc89de2f9a4740f66705b01edba67cf794208300b320bebad3ea7c830a8bb5137d4b7443d4af5d9.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",MAX SPORT 1 🇧🇬
+https://go.skym3u.dev/live/0dd0/933ea3b88ad4517b9075522a73456fd8c4c0a628333bf7612d1ff13f257598c2741ba3a4016dc48d4f2fb48d4d257be82f4c53a66f377264b582aa366c72.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",MAX SPORT 3 🇧🇬
+https://go.skym3u.dev/live/0dd0/933885d362529ec2912f5a2edb3e1a24b43be434819081291d654b4dd951d9f76e806e47489d2eb146317f8e8d5ced213cff32e3feb54eefba353409fd3e.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",MAX SPORT 2 🇧🇬
+https://go.skym3u.dev/live/0dd0/93cf93d239e3dd670ae544bd5348631f583cea6c5ab9a54ccc732ff1cddab5a3f0030f4cd8de3e96b640cc4cb6be5acf814abe74e3643c321466be2b77d8.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",Setenta Sport 1 🇷🇺
+https://go.skym3u.dev/live/0dd0/93e0e51c4d0b64a176aef82e8cc02e54c83c0b5434ab2c39507ae719bd2e4e875ba6b3789730269ea91398f330b638443de90f555f87b3e48a7610f9893634ed99e81ef87c4a091be0.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",Setenta Sport 2 🇷🇺
+https://go.skym3u.dev/live/0dd0/9339254ce0c21821f019cdeb1612f839c0cdfa2b7ed6e84691cec0c663e118dda1172ebfeaa183358e4c9d0a03b270e217bb33a4bcae2cd5230898d061b7391ace095eea42a2919104.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://static.epg.best/qa/beINSports1.qa.png",Bein Tv
+https://go.skym3u.dev/live/0dd0/93eb751900db0de0598f11b9a3cf557cd8aa86c6ca52de131312bfad1f3a7468de1031d1bde388910cf91d0ed51e182a9ddeb3cee550306acc8c06c30e4aceb3a61347bf82989e9718d1e66eb5ef25.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",МАТЧ! ФУТБOЛ 1HD 🇷🇺
+https://go.skym3u.dev/live/0dd0/938b891f41afc90c1614ab083a3514881add124cd372c97eb3bf0189597aedcb236c3df20334be1dcf19fbb48b2746863c6f19dc5b718ed249404a99682863a225f898e5dbab06.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",МАТЧ! ФУТБOЛ 3HD 🇷🇺
+https://go.skym3u.dev/live/0dd0/9334ec9fff2330a1fcea02020dd9cd0463eca12bdeca3f2177d27ad542f7b45bd753065b0be8c7a0a22f55a0e94a03444d0d083cf5b6ad07a46ae6b54b5ffb129c9ee794057703.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://pbs.twimg.com/profile_images/896773300667461633/F75hrQfN_400x400.jpg",Real Madrid
+https://go.skym3u.dev/live/0dd0/938989ebadf9d45e59adbd2557dd7ea913ad1462a3a34f05ec41f74f5aa27a100c05ae8a89c3c19eefe041131e2349e563181574b105d9c63c0d1b5602a23872e5d5a04974dce820a2797526bc189ed966acdeb99aec385f76f7dce2123eead52a4cb7.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",2TV Sport 🇳🇴
+https://go.skym3u.dev/live/0dd0/9337591ef4dac99bf31313798e96f211609970a310f4eaadbaef36e79d287b8978f16ac9b8ec447c198ca7a8ffe4f7038555a671738d4f86ac364dcb6625744f3bcbc25dc1.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",TELEMUNDO 🇲🇽
+https://go.skym3u.dev/live/0dd0/936d4063eccd242c05a18f737f9acba7441492e490ce523d95e9bdc555ac6816b5418cfa4f7e64628cd4bfdca3edbb1ad5cd0f1edd517c4374c03d302ad4369cd56917efa1e1f11b4af3fce44892b30eb51db52d077a13e0b1a9f1312246977b885c3739c5b1e7db69d85b02f057ce17.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",X SPORT 🇷🇺
+https://go.skym3u.dev/live/0dd0/937e34bf38b77785b6db873b6bea712cf3135194f955303b3893978b9a2f2d6fb42954fe782162b963e25e6c7b312c1e89dc558ae78f8a53d6ef67e2e4342ee4d2280c204ccf2e35.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",Turkmenistan Sport 🇹🇲
+https://go.skym3u.dev/live/0dd0/930dc880b0619795e61f1ed6dfa24111da9029af2684080f13fa840b8f21b8aaec7da27406fb3cdee3720c64248e7def7ac9701ac06ffed74f4c54662d21bca92456ee0515a59268407e9ff83064d0bf20ae.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",MASR 🇶🇦
+https://go.skym3u.dev/live/0dd0/93ed80cb56fc51e5658df274faa71d67f9328d16e368b4e130e9f71b025b67e3da474ba557de6b5f89dd51d8853842b495a0aba7f1cb6e1debc96ff1b94141673ddd8eb9a3129d758833fac09e96d3c04eb6b408be1c5e7b8f1544bbd5db24df5ae365db843a547375b0dd3349d75364137b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",L`Equipe 🇫🇷
+https://go.skym3u.dev/live/0dd0/934d69e70f75075198ac2eacd831768d0ccd525242365460fab7f63f33e41a1a479224c4ee1f4af68d427b461e910e192e33b700a8b6510c40410086.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",INFOSPORT 🇫🇷
+https://go.skym3u.dev/live/0dd0/936b4189b3713812d9c01160bb45f461f4bfae225be560d6d29fa205c70a2b789343900bac730942b0c4c0ebe977a29eb723a4fb7a573af4a078b5287f5a7c9adedb1b6ef7fb.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",TR Sport (480p) 🇮🇹
+https://go.skym3u.dev/live/0dd0/938f2ae78b5888027fac240aab4ca436f5707eeb38b7b19769552c1fc5806128f649386b16da496910fd5aa5deadb38eebae4896c13861e2774d2091d10b5e121e1325d99594fed913431796cfa0e5ff28.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",Turkmenistan Sport 🇹🇲
+https://go.skym3u.dev/live/0dd0/93d85524b3dbc01553f8b82ea0668d7b05a0cc39870794f78c016282661e9c7dd66b8c62f106e70dc31c40e51f320cb7146dd06625b14310d66c06d9b1442d70c4f5abc4aeba372ef0616d86256f818c205d4e8cbcdc.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",TELETRAK 🇨🇱
+https://go.skym3u.dev/live/0dd0/93ede8781e446ea56e8e0d68771123f9cf66cdb4594e123b8b174e1d7cc2baa6352089df43918291140706e6fdea2340ba6152b84c26f4f1e089479e6018b545018177fc768a9e3a87be6e63a90d8290380d92c3e18b41dc48d7cffbf32d3ec3f9252a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",ESPN 2 🇨🇴
+https://go.skym3u.dev/live/0dd0/9366ac2a459fba418c6a65569e8779bd7c9b4a70d94c9877d8308d0e440182c9041ed1bada3f1a96c1823737d4c9117db78f88554f0b2d6f84c1a11d0cff57059f619c433b8e5f592bfaca.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Albania" tvg-logo="https://i.imgur.com/X3ukD5t.png",CNA
+https://go.skym3u.dev/live/0dd0/93aa3f3fb9688cfc89b04f9bca937f2d4581bb682efb26be2cd86172a3f5207222a3aa8f3fdc0c9fb667360b311c8ce678e5951644927f35d2182c010245ce7bceaec8d8d0a6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Other",ON Sports+ 🇭🇰
+https://go.skym3u.dev/live/0dd0/9382183ddff70fb2d3c8956eb7c6316a7b046dbfafea679729c0dc1cd56ee1d2427244c51f051d61e6842fa31a0337379e11bdb8a8abd2d16449947b071f21e78776d6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Albania" tvg-logo="https://i.imgur.com/ILZY5bJ.png",Ora News
+https://go.skym3u.dev/live/0dd0/93335083fc15df9bd7e7c36de6c410491644f530537d217e3349c1a7bbeef21f42db8388ad73d05925613e65d74400a83c465b1cf05fad2abf7f2ba3f1e515696cfcc649.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Austria" tvg-logo="https://i.imgur.com/oD7GQxT.png",RTV
+https://go.skym3u.dev/live/0dd0/9398d861bfccc290d5946a15cdca84f3516fab6d934184658988e18c09a3a8df1bce458f6b864e0c8e9dd5227a9a9dd148c004023c0641e2d29ac76cd8326a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Austria" tvg-logo="https://i.imgur.com/PGb4wYw.png",W24
+https://go.skym3u.dev/live/0dd0/93db63fdafc4473f6443d79dd7cbb42971716912710765259c41eeff9c09b2f186a30b7edf0738b5916689b65c599627ab46023dbfe1cd94787381059ec2f94a06a5aa6aa152ae5a9259e730d1d67db4bbbfd83fbc7c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Austria" tvg-logo="https://i.imgur.com/zDWhSxq.png",Servus TV Ⓖ
+https://go.skym3u.dev/live/0dd0/93dc681df9239e9ce2e3521d5a3050c6d86bc05c9e5290e839d469da98b60d7b7919824361c2e47e4aace5340c5ea3c54e76307898cf40d9a356004fab0f47d90e2bbe62e68a038a1798dfcb2c6fafdedfd76326606c6eb5e498bc5e198f6f7ebe6b8d032a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Austria" tvg-logo="https://i.imgur.com/2fxVYsL.jpg",R9
+https://go.skym3u.dev/live/0dd0/9332854ea817a218da044b1637f5395c95df25d6f5786a99ff3b3227650e0ffecc22bd941edcbb368d130c2ed8c9b3ce65f24de22ea72e5cd7f61ce2465dda7005bdd3723c114dce9d321906ec5da6a7b4580819817c63.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Azerbaijan" tvg-logo="https://i.imgur.com/di3XX5L.png",AzStarTV
+https://go.skym3u.dev/live/0dd0/93a0fd0683a9dfe82354ce0bfddcd8b18461dd96b3ee8ea4eafd56b887b32774bdb0aa89d565728fef1f2b5e18e2c45e29b1d190c7856004e1e192fc79157080f1515ecca46dd715cd3e9e7432cb9599962542c29010fb73060cfb.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Belarus" tvg-logo="https://i.imgur.com/PozF9MT.png",1Mus
+https://go.skym3u.dev/live/0dd0/93ce2496f56e11800d208c222c912340f62663c7a5a10672b71e60615cc1f5fa2c31adf133a8a59f9223480da5fbb31bc6715e8f4fc7e9e1947fb84a90d847.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Belarus" tvg-logo="https://i.imgur.com/7tFiG6S.jpg",Pervyy Muzykal'nyy BY Ⓢ
+https://go.skym3u.dev/live/0dd0/9304a9fb8515bf33ccefc030d7245231a7529e0d73007ceb51bb0357e161bec5ec34855c32fea8760b35072a02d38d36e12ee44013.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Belgium" tvg-logo="https://i.imgur.com/YjKqWru.png",BX1
+https://go.skym3u.dev/live/0dd0/93b9c47ea6c534c3d3c3d11f2cca71b45b5ebd182a49dfab8e808c84d20c597a09ca87523d7102593f47ccb6609304cea453b40fc5d2cdac350e97c853d9d94fbb0451a2b1a05a9dfc851340909217bfa22203d0ca962f671996d6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Bosnia and Herzegovina" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/60/Logo_of_TV_Herceg-Bosne.png",RTV HB Ⓢ
+https://go.skym3u.dev/live/0dd0/93892401e566ee74c1035d3ae0b02a1df4acf5edcfd13bc9d2daf6c4e620f2d05416eafca22539178147151fb296c53f0a5e9da581de0165e47fea5ccf663aa377ce3f4c5bff28c015aa7dc752ba97ff6ad1756c0ca9d76f0935354a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Canada" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ICI_RDI_logo.svg/640px-ICI_RDI_logo.svg.png",ICI RDI
+https://go.skym3u.dev/live/0dd0/93ab2e601ad4588dc30b62aac14e506d7890840d7f1573c2bb65008172ef2389e0819871a5d545a18d10ecefcf7db6f8390927d65b8384a915f0e4f59318acf12fb27eacb3050c1261235f5f2a024d4c335b88c37a8e213b0a5a3f85a21cdd.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Canada" tvg-logo="https://i.imgur.com/HsSi3NV.png",ICI Télé HD Ⓖ
+https://go.skym3u.dev/live/0dd0/933429458d3959d9a98b8f40a77b44c06e587a02af42df34cd4cc71fe3719905e956bd3fec3e8421a258154152f190fac2602ca9cddb4a2a192b01e390a94f47a7a4c98fa4e182e20ff387c6752b0731efc3578096923616d2795f415dcf54f6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Canada" tvg-logo="https://i.imgur.com/Z1b2TJD.png",ICI Montreal
+https://go.skym3u.dev/live/0dd0/93234d9d3d3fa4fe47fb32b79b9bf71524b21efb57ffe9b27819ff7c285c6e67c8b5c25d66e804d3aa2cc23e1c1a72ed1453208060ccde7763947e4c880b62974e029b5b3f48b7061d5e78e9641625baddd7409e6ac87a7355d3f40fb51e53fac150ddefca.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Canada" tvg-logo="https://i.imgur.com/PkWndsv.png",Toronto 360 TV
+https://go.skym3u.dev/live/0dd0/934c3d971f106e2d524eb674e9b14e9e8727b8cef27538e703d42aaf3a7ea55b63f6b068f1d524cbe858fb6c657a811e3873dc14ca5061fd5e3174d4831ae6afe54d1ed41dc6e5d1ab1c40a191632fd6c7c1ac1e93eb7d.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Costa Rica" tvg-logo="https://platform-static.cdn.mdstrm.com/player/logo/5efe501c21d05a0722152f6d.png",Canal 8
+https://go.skym3u.dev/live/0dd0/93af92eb6dfc5ac81b73c162804b967739c312c0a952b010393114c414267c25c15ae1ea82f039019b44115633fcfd314d994b8f39bc1ee47d4896b7c8304c837ad44c56d29f54bc3a3d4dd1c324cf4f950a656141a52187f6e9a30c9d3ed47969.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Costa Rica" tvg-logo="http://www.88stereo.com/wp-content/uploads/2017/05/88Stereo-logoweb.png",88 Stereo
+https://go.skym3u.dev/live/0dd0/93683bb00a474c821e8b6aa2bf077161445879456dd0c32b7380724f05adde5100d53368ff36be5a85bbfc11073df79c600f228c0eb68a93888c6c639b7a53d1948e60dfe6b7ca49cf8903b642a7df3b667b30699d94cd61.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Croatia" tvg-logo="https://upload.wikimedia.org/wikipedia/hr/0/04/STV.PNG",Televizija Slavonije i Baranje (STV)
+https://go.skym3u.dev/live/0dd0/930676ba2f26c0b8b404b46320858adc8cb12ba1fc15d78f46eed2b20df8e6775b73fecd4ac41c511bd2b3b8257c1e870bda9ba483dd200fc69803f3ec21aa949da7354fc8.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Croatia" tvg-logo="https://i.imgur.com/Fh2vawT.png",CMC TV
+https://go.skym3u.dev/live/0dd0/932199f8193ef5de53b5f4815aebf0e6b7f19e610ec943c6de920f9fd3481774f798024abd2ed17da1a9989efa0338ad2b56b1dd1e58590d5644981db395d3ab21fb5daeb2ba9ea0.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Croatia" tvg-logo="https://upload.wikimedia.org/wikipedia/hr/c/c8/TVnova-logo.png",TV Nova
+https://go.skym3u.dev/live/0dd0/933d8dc3039428c34dab946462047999ec8fca12441796435ecf15910c28f458ab3d2fada43095e8a950b2dacab635ce36efe45b5ce826f34f517170f8489cfe062b40ba8149fde3bdef099f9ddc5a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Croatia" tvg-logo="https://upload.wikimedia.org/wikipedia/hr/9/9a/Tv_jadran_logo.png",TV Jadran
+https://go.skym3u.dev/live/0dd0/934201baaa6b71cf7f089780d522e40abca441c458afe2a7ed9c0ea71abb776551d7697ac77c1765e20694c70bf1ba351de44e57b7ea6cb734b054bac5ba715a17b1f08dcb93b415f1e33180f35aceb8b0de7a14cc2380a2911a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Denmark" tvg-logo="https://i.imgur.com/MCXYDwH.png",Kanal Hovedstaden
+https://go.skym3u.dev/live/0dd0/932626c2ffdd1a237f9963d4765581267efe03d7db2df287d134d0d8aebafa401f438391ec10015da20f046e55279e8ec1246093a2d2708febf8a90cf8ec21ff183d1eaff04cecfbdfa5a0.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Czech Republic" tvg-logo="https://i.imgur.com/4Wwptd3.png",Východoceská TV
+https://go.skym3u.dev/live/0dd0/9381f4ff00cad8e4b931bf5348caca621d31795f76d579e757d48387e6c645db20a92d639b0eb8c7ca5d05136a6933fb08dc7e73a3dbe87b2bf2a9b4ea5e4b604a2f79c18432a6d705ff3dcaf47817d93f81.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Estonia" tvg-logo="https://i.imgur.com/5URjPgG.png",ETV Ⓖ
+https://go.skym3u.dev/live/0dd0/933c665759d9dec15857aa30f6485646180aed844727a347f00de58e0fb5466286735aef7a047f22a488963a21e6541ea4dfd0ab1ad31d0d750653.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Estonia" tvg-logo="https://i.imgur.com/fUjGHDa.png",ETV2 Ⓖ
+https://go.skym3u.dev/live/0dd0/934eac7a0d8af5b42452b2201dd81707d4377f4dd1c5d12900878486e63f96a44c3624a0e8cc8fb446b66ccca1979bbe0965b3f80cb8ac9666d2325e.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Estonia" tvg-logo="https://i.imgur.com/YAubPlU.png",ETV+ Ⓖ
+https://go.skym3u.dev/live/0dd0/9316eb008e077ede3a41baf1cb7235cde3a930981084704e3f88fd2b285f1706a66c5eb0a9618786654d5cd422cf4ab3b763b97a677b04e5064de7ec42540915.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Estonia" tvg-logo="https://i.imgur.com/rKBaK56.png",TBN Baltia
+https://go.skym3u.dev/live/0dd0/93677c5910ff7011c9e875505ab30ed70a01fb946dd61345d82b5081fb822a8f4fcad5adf04d7d6ff1cc1fe0ce61a8e028783d7fd0c3a618e02fd8e82bedf83a27c878c0d69f0f07c14aa0af4207.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Estonia" tvg-logo="https://i.imgur.com/JhrTB82.png",Life TV Estonia
+https://go.skym3u.dev/live/0dd0/9366d92bbb5adb66ab13683dfdcb838a286cf1076bf1c244a4412b18f943cafdf03b073c7408d9d51c38ae34dbf8447e583fa2d2635745522f4a00be4e7af6c4555d800d698eaafb.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Estonia" tvg-logo="https://i.imgur.com/JhrTB82.png",Life TV Europe
+https://go.skym3u.dev/live/0dd0/939f46f9386098a7f320c58bc88bc595ac951feb2ebc0593bdd3720cdfd0095f091dadd1b7b53cca978227b76b63f45483c55778f8f332fb88d20c9e1f09094a92d92470ac08b276.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Finland" tvg-logo="https://i.imgur.com/Ht5yePq.png",När-TV Ⓢ
+https://go.skym3u.dev/live/0dd0/9383273b986383590080e09949f142babc3a9a09839e4bfd6c20cdb70a3a332150a86cb20ef1a07233bfe01e604544ec1b5709e94cc7f90bb2303c3c7dc8c32bb28af1e02a67e9187c56989df01799b86feae0005b063723c7612567bbfa48951d.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Georgia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Pirveli_Arkhi_Logo_2022.svg/512px-Pirveli_Arkhi_Logo_2022.svg.png",First Channel (1TV)
+https://go.skym3u.dev/live/0dd0/934cbd0a71a78c73d19b32dade1696272782769d142ff21960402c91319e69e1631e3fae0e4ac36d217cbe81c616ef67dc262d981aca5cd45a16aa2713116e853cdc8da35e.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Georgia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2a/Imlogo_2020.png",Imedi TV
+https://go.skym3u.dev/live/0dd0/9340e73688a0658b5d99c5cd318d99784dd3476224dc1e1acee1c1f9fe96cc08b942e6cc16d9f7bfd01f738a75133a0e4be955317f2a457513aa30695aea955b1cb0a3fcdc.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Georgia" tvg-logo="https://i.imgur.com/fsqBn8G.png",Formula
+https://go.skym3u.dev/live/0dd0/932000c4cbc3a6e891564c9067cd3676e76e246ec4e8f648764690f766644a9a2aa35adbc24f01b549ddcac207b21135b9ff80aff2375f8f1f833236e223f37fef44ad953317247ba93c385c1910302e.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Das_Erste_2014.svg/640px-Das_Erste_2014.svg.png",Das Erste Ⓖ
+https://go.skym3u.dev/live/0dd0/932cb087ef73c117fc865acad08e805968d539d1a7e555924beec7ae198cc4f9de00498089f14b7bb0fa2c958eff0409ba6f08ddd2c655aff9211e2340b2efe88d699ded08f95925e93f5c6108e0af06d3d1b1ebda71db29d3044ae6cc3401.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/640px-ARD_alpha.svg.png",ARD Alpha Ⓖ
+https://go.skym3u.dev/live/0dd0/93cdb71e49c82e74f1473a71b88cbdbd5ddcc505610daad62eab0780b1368b6dcc0fde67e30d550feea1f147c245e99827d39957adb7bc6df3e9f1f1d7b12afca20b8b441fce9b9c9aeb2483d70becc0a696.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Tagesschau24-2012.svg/640px-Tagesschau24-2012.svg.png",Tagesschau24
+https://go.skym3u.dev/live/0dd0/9301889ee79142249cce0fdb5e6d14a5e9bd1d1fc03cbd366aa4f80578ba65fda060f6289f946fe24916d7d34faf086f94a0c845535358b8f60b3f942ed205f1d97442da612d9f2415061f69f546c86001775e54519dd41bebbf3e2cd3c04e09a29f8331b122f969e3b756458717758ddc28.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Kika_2012.svg/640px-Kika_2012.svg.png",KiKa Ⓖ
+https://go.skym3u.dev/live/0dd0/934689289064eb957073c0aa6a130a09c875382cc1d1a993a4bd1fd1a213fe3fa216e2fbf7db36e664236c3861a834ea8e550ec55751718c814f8012aa6815ebf4b1b3e04a7e7f85dae8c0ef556c01f21f413173e3e672bec35635964b9553c642b0622d9f73d549.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/640px-HR-Fernsehen_Logo_2023.svg.png",HR Ⓖ
+https://go.skym3u.dev/live/0dd0/93c455e08b9e1eb29faddbdba5e3e1fb6a5b05f79b420fbba280ad5ae226c3077d24b98c2b902a25946883acbaeda843cbb660c21e303fb0c2af70f79369c30628ad06c9f55a05ca7253a52c3748df46de6f5dc671a9a5a03ae645.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Logo_BR_Fernsehen_2021.svg/768px-Logo_BR_Fernsehen_2021.svg.png",BR Nord Ⓖ
+https://go.skym3u.dev/live/0dd0/9351c78965518073930e620de6a88bae6c38fe0bca1e72c90fa07b5b754a052669a270da1cfa0f54b05f683bf3013063e2f9e1a28a7924349a0a0ccc017d6830d731253c0b03a80200ea69fab6169428d9.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/578px-Logo_NDR_Fernsehen_2017.svg.png",NDR Hamburg Ⓖ
+https://go.skym3u.dev/live/0dd0/93901257374cccb68265f770dfe9cfb04cb47bafa1b6083000cb0fb57f96c67f819ef612e038e81298ebbe97f985b684d750edb0c82711fc2e8ab1cc7f030d85efbe6e9d825776cd0d3c92c217bf708c5564.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/578px-Logo_NDR_Fernsehen_2017.svg.png",NDR Niedersachsen Ⓖ
+https://go.skym3u.dev/live/0dd0/932a11b4ceafa00aff1d8ba2f353b9abeac36bce41356c6888933251919d552d4af0f3098c0977e253c7e252b624d853b4b13aac4748a09b7bc6edafd68d30c692be958d210ca3b64b36c967cca5bd5f325560.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/578px-Logo_NDR_Fernsehen_2017.svg.png",NDR Mecklenburg-Vorpommern Ⓖ
+https://go.skym3u.dev/live/0dd0/930a6fad967fb8dc8ddf131e0c463f301adf7805ff072eb1e49b4b9d53e9da4d6662892cddf544a8dcbf733d81768d8ec5c63e51a8424ff4159802a5682708d2ae86f6812c1fbba179dbb51cfd227e3598e5.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/578px-Logo_NDR_Fernsehen_2017.svg.png",NDR Schleswig-Holstein Ⓖ
+https://go.skym3u.dev/live/0dd0/9351b3d0b6df45561df6bab4d780cd8dc407ad827777736e0af6a2d4836bab0d5c65a29285493b120e0c3fc5282b950a265f09a96c82c7025c31841cc4e1d8e1b75e2bf2e829d3cdde9582d00d706af54f45.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/SR_Fernsehen_Logo_2023.svg/538px-SR_Fernsehen_Logo_2023.svg.png",SR Ⓖ
+https://go.skym3u.dev/live/0dd0/930488b67e7799b1625cb21afc9fb0cc53bec291cb4ebc7f472140296ca0e73efa9717588668b8ff3982959373461d552c29768b17269cbda603bc7777b97676129f6876f5ca2ebbf6e85beb074034d49e895fb610156e15a689.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/578px-Logo_NDR_Fernsehen_2017.svg.png",NDR International
+https://go.skym3u.dev/live/0dd0/9374308e844a843fb029266725be584b8b2e954154f8d4abced01d7ed0cac3147cd448db83a8aa1e64f8e2845f23d94f1403f349a5f674680b5cd6a2592ee112962954da221dc1bbea6b3177963ba32a98ecc457555c0bdc7da9c26682.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Wdr_fernsehen_logo_2016.svg/640px-Wdr_fernsehen_logo_2016.svg.png",WDR Ⓖ
+https://go.skym3u.dev/live/0dd0/932dd5ccf8f28c05daddbb0077c37e3603dc2770fa61f66b773be94932e9b4d6f406cd08ad0b21576dd7331332e4143339b8807eb218b8081c8d2ad8062c492670fa5bd998e9e94c9137f9b33836c67884c8679187eb18b4a69aa28ba70441bfd6199cf3b8.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/TSg7B8X.png",Skai TV
+https://go.skym3u.dev/live/0dd0/939f896cc2998ca6737f6d71a48c45ec3495921e591269d55810a5323d2bd3ca5851afb6d292aa4a21091174b59093c5d01805064298009cc0fe1de05f3ddb17b05a29db0631c5e096ffda41ecc62b3d01f1d64a481e.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/Ed085oJ.png",4E
+https://go.skym3u.dev/live/0dd0/93984b57fe03ced202a073582fa45d25aade0d06c7bd27aef850671cfb3ec3ca96a37359c5ba22683eda16baa61e6c3fcf6316894fa3990c76e001dbc851920894cc29033db53149356b459c0fe455485ed837d1.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/mHCk05E.png",Gnomi
+https://go.skym3u.dev/live/0dd0/93bf4dd941030132ccbc42e710b6ec47595587d8050cc4c40a676f30b4157ca41ee8501beb23bf3bce348cf8acd08f2d804146a523abeb00c66bfb5afd90f466a06079e3b6aa801037040d03cb.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/g1pCRRG.png",91NRG
+https://go.skym3u.dev/live/0dd0/93fcd281370cd518ff8106cd6da033d84fde54b4ff8ad34c858841a2e0c1ed297e2235b9fbfdf762cf0ed99d78da17e6a1541d00f7db697a8d65655f92a5287cee2d76e9196e1e1b7964d5.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/xqa87lG.png",Alert
+https://go.skym3u.dev/live/0dd0/93be764e4ec747eb0bc3820c0488d2bd0cf0b9463381acacc9f7f56eefc1ac87287bbfeb19846100b9738e5dc25da3db271b4ab93beb44b1facee8305d47e1bc98165f4cecfc683edc49396d66171a74.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/BTUEvxg.png",Star Central Greece
+https://go.skym3u.dev/live/0dd0/93e92545dfe0046a48db744b7894360701c19ab7d34d779ea15bbd36975471e44c8d54c925eee9de6645fc9c29515ab736596da4644caea4c341def3ad0af3a0f1a51b2246fcdc3214893a6e40b8845893771e67a8f38631068722d00b6608b559b5556d810cc4385cddef2bba0ab575.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/cpF6wvR.png",Vergina
+https://go.skym3u.dev/live/0dd0/93bd3846527fbb8a69bb47e61e9f8844a70b7fa343e4778472a8dd54e57a32da9be184c9cf8a41bba228668c42b02ca6554fc5698afe1963ec36a31c986616f47a140e8266812675d735361b6716.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/zuyYIca.png",Egnatia
+https://go.skym3u.dev/live/0dd0/933628fb234416bf52160ab770280a54b2d25a004010e377240d5694a7dc19b3bbf3d329b2c3785bfb1afa7563b424f819179a22898f1cfbbf83a8ec69e4c7f0a35faa2cdfda90f482e1d108e4677a2b162169a9bd16cadd25.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/wHzCGry.png",High TV
+https://go.skym3u.dev/live/0dd0/93bf8013256d8b08797659976512d30af6731ac251998c1b0398f98f379e4f476ae73720852c351578ccd43321a0bb8946c4bfdba99f0608828e98dc49fa22aa5b110efba3313a04035ab5f4978daf88f9.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/pwUkkGL.jpeg",Pella
+https://go.skym3u.dev/live/0dd0/936f63f6c360d56b3c68ee5500e99f4f0d9d25dceab275460fca15a161a871aa4c88eaaac653dc58a91245da54becdae20f802cdb07682e81ebf3adb0a2a6d1a94fb09be27ca609b3572a681782a95ee5eea583fa93ea348f2.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="hhttps://i.imgur.com/JYSlBfY.png",Lychnos
+https://go.skym3u.dev/live/0dd0/93755ba3fab0f8a75da4e1a5690c5efb60160fae4e776960943b0170553322142c78c88db478c063f3101faaefc34b533c637f0b5c0df58f9d19f146bffd53f179a33c77e303ecdcf7b85d9c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/vUQSDvZ.png",Epsilon
+https://go.skym3u.dev/live/0dd0/932c98c35c1dc274f53c33ea27a33d9577e7e58c3b3a08df78e71faafcad0d1b9f2ef48a0d28082badf4e3727a2cec7b3957d67f49eb8339de3a1d60b72404bdb7376bb5511b1412f162c429893f.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/x0qK8IE.png",Creta
+https://go.skym3u.dev/live/0dd0/93138c9bed5f8d47e4329ca24b6b62be1be2e75e6151ba2a00cc17fc62ac0a890c0960f415f42c27b13e1756f606ac83513d56460deb8d99086c2b614440a7f1aa6d55c1428be8ba3fe68471e76f4c3b87b0ee63194158.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/PDfSkRF.png",Delta Evros
+https://go.skym3u.dev/live/0dd0/93e5030e21b52660f49f04e520209b18696ee10ea64f169ea625a18953a38412535aa73b1d62650a3c17d98414dfde7fac24853f0863d1b910c0a9b3e605f0443a121fd82cc61c0a73b7aa29c14135829ca08dfd802e15a5bf5598971e66417f9c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/aV5QoNG.png",Samiaki TV
+https://go.skym3u.dev/live/0dd0/936f38b758a135749706791a9b1ae62a263afd39e78a634e5758ddc77999ba30fc5d9320c91a4b57b4a7996ecda8383dc115d0ae5e5d041d3d0aa592a97eaab5cf3bb1f2ca1751b1cdcd7e04f8838897ebbbc9cb6283eb0bbc860b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/52JW71Q.png",Center TV
+https://go.skym3u.dev/live/0dd0/930b31bccba1419c2d465af1cdf2b6b73a992d89e5bd841b339ede8060babecc41a00d02f5b738bb96b7e8dfd06252bb9b363f7a2ac57903387c0ac74b10d79baa620a3e1920b128f1ad4093.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/C1ucQeC.png",Kriti 1
+https://go.skym3u.dev/live/0dd0/9324d148446829df2bc6402a121ba34a03430d991778ac152bed852537381f45ec1719e38b5da1496bfb040158657bdcc6d64e92ec7f8da5ba6d3b59426b227e85d94bce1d4be62db209907e46.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/nvNW8G7.png",NEA
+https://go.skym3u.dev/live/0dd0/932cb5fdc659e1d44076abc30d8201d4d13d99740854de61ba21833724b756e5573d454c5fc4ce6949a853d9c60dc782e82feee003b1359309b22cc205d7b489802a3e582b0a14bc38b5f671b9e28be145.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hungary" tvg-logo="https://onlinestream.live/logos/4740.png",Hír TV
+https://go.skym3u.dev/live/0dd0/93894ec8204285768d230d0ee3610edc90d6b322f8a676affaa003e7f971dd90d2badf5c3c5379de7332e89423f40693684757c1d0c1159f0346b6314634ebcf8bcb6aca38f1410acc8adb8bbe907d65.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/dCMqo8w.jpeg",Corfu
+https://go.skym3u.dev/live/0dd0/9329749bfd49d889fb871e84e36204dc0f0966388c6345b5f60ccb09298cd3c825e264c78ad6fcd7c7a44f8f7ed9634b41b606626531cbe3806b4ed2c4f62a0614d5337e37fb90b0a4714303957caef5787e9c2183eb31eb7827075e4bae77907b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/duXHyvN.png",Syros TV1
+https://go.skym3u.dev/live/0dd0/93db4cb50caefca6ee2fb0f1b71c4f24d342a93aa295ecd8dc6e24c2ce33e8a5f9e3972747220e90b711c44693fa10cc35a89b28060908b93c36aad8a4cc01d32b8044542b09c6e8833db1d436be3f0b96da5ab6227eee71df.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Greece" tvg-logo="https://i.imgur.com/g0jPOcC.png",TRT
+https://go.skym3u.dev/live/0dd0/93a6f5ac190be443241f19ea06ac74453aa6fa2f9e02ea676335356d5bded2618af4e19a964cf9b98c18d70fb7ce09939911e1a64eb269613de01f6b77ec5bb2996d589e96d386.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hungary" tvg-logo="http://www.16tv.hu/images/xlogo-green.png.pagespeed.ic.79XBdS6JYn.png",16TV
+https://go.skym3u.dev/live/0dd0/93480ee8358e59df33fff6ac8b367261c5e9b3917d274f78fa2993196203785ecbfc316843ee6615f316c8646fb1c89f121079a21348fa64a76549b0ecaa187ca3de85bcc3e1d7f507c52da193db4e8eb8f35eb8cebba144dbc1641a8cb23d03b6064f10ecf3ad.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hungary" tvg-logo="http://www.dealood.com/content/uploads/images/March2019/5c9721a07ea87-images-large.png",AlföldTV
+https://go.skym3u.dev/live/0dd0/93f80f9b962fde8be6adb646b8f085051b2238727743dbc9b3b32a30d1b84e27a61efd45fe6eb9b58b542f4988557d1a57bda69464259d99db4085733d044c092de2723c0f3b81149bc3c27ba9e1f0d98c364c02038caa8ee82912f95a1a3710a9626ec19fc06098d5620c614810.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hungary" tvg-logo="https://i.imgur.com/RHgaPCk.png",Gyöngyös TV
+https://go.skym3u.dev/live/0dd0/93449362e0d7e9f74dbcb89b3ac26b834a3253e87ca993bccb9727943b7b6af60e7de7f78e98beb346195ce866000d90f3060764d428c786ec33ea76c872c8ac091d7dd4bf92f5981243915e0fae908ec0d7d06a40a06fc253e31755b1efa956b09999e6830e79db382cb2bc6deeb577b4cb9b288bc9397e.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hungary" tvg-logo="https://i.imgur.com/WOEqdmx.png",Vásárhelyi Televízió
+https://go.skym3u.dev/live/0dd0/93573e23ed32fc78468cd3ac7414567c30bf752dbf60304bbf65d7da57c2ed4e8c5373e0c7c1b11aa35479e61b232a46b0c9620d46e1bad110ed58d3b62cb8541fe89c0e4ab71b28fd07e68f50d59a279e76256bf9.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hungary" tvg-logo="https://kincsempark.hu/wp-content/uploads/2016/11/fejlec_logo_f-1.png",Lóverseny közvetítés
+https://go.skym3u.dev/live/0dd0/93968ac21f8012cada53d952e6fb7054d9de5ea7a0711f4f31468d9ec1f7cc430ebb68e7d335a082603c2be5d49a709cfc5de679db33f86f458775748cee521aa186c4c1d48b0d23730f3c731c156e6410257784710abedad4853aa3ce8a3386b268a70460ef8889b6d6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hungary" tvg-logo="https://zegtv.hu/wp-content/themes/assembly/images/zegtv-logo.png",Zalaegerszeg TV
+https://go.skym3u.dev/live/0dd0/938c9031fa185e73a35c10fd899e2b8e97f8f14ba00e19b632fda68d1cf38222f17806206143706a998d56b529eda67a2d573fb0f87ab708c37054125b34f6cfd1b3086476a4ed59aaedb0bf32d97d90f338a4a0c8e5dcb01905c79697d3251502b24ea1d9ed36a7.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hungary",Líceum TV
+https://go.skym3u.dev/live/0dd0/934eb2bedeecfa462b649cf356aaa28426de84f259e67d972e769146e182417caaef98be4ec44192527988c154f2983012cb9d79b3eef294096d42e7bd3d1b3d.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hungary" tvg-logo="https://i.imgur.com/cyReGWh.png",Bajai TV
+https://go.skym3u.dev/live/0dd0/93630df07dbd7815f4f572bdde092e6cdd0f4186e07de15aaaa5cf22ed92bccb957a7d77ee6a89c86644d66caa9cba15b6d6b0d8d7c634636fb916277a1306a75d44068f7a065b9d77e5928fb8b13ba009cf55983083a67ece7adfd561962380569c6a3818f3e946f3d89aa9fce8.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hungary" tvg-logo="https://i.imgur.com/GUVW073.png",TV Eger
+https://go.skym3u.dev/live/0dd0/93f3653d5dc667a51e7c33299105d4d9628cad51bbd3526b5d10b114198a0712c35e2a55fffe2c4de56f20ad7edd276fa6321be2543c262877c5a410d3a46952c8993b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hungary" tvg-logo="https://i.imgur.com/P0fxUH5.png",Oroszlányi Városi Televízió
+https://go.skym3u.dev/live/0dd0/9360e2e06c38029e0518fb291be8d3527311a844764ee4a28ab7ff594d51f117d5665f0dc340a29f84233944312edd143c2a1d6369a1c582a3172d3e51895ffe79519fd8d9f5145ba230b459168442078091f9452798c4b62b86e1adbc3fcd4849ea776bbeaca8b9bdd82f90cd.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="India" tvg-logo="https://i.imgur.com/QjJYohG.png",NDTV India
+https://go.skym3u.dev/live/0dd0/93515b4995075722ddbc36be246009db11d7cc53ae1c50bc0a7fa745477bf51935b9d3874af69152c6782f6f89d4314c2b1300bdd8251bcbea9601106bfb3087f4d40c3c345619ab2e3334df93d25f42769dbd0f2e17eab31d014343fc26d1e4abe5093b0b0e913aa8bee0a3e546.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hungary",Budapest Európa TV
+https://go.skym3u.dev/live/0dd0/93afaccd0353673a90054e45c02315b5b2e25e88562d0290af2fb0ce2cdcc256e07fe26cd3dae612b60c2c5ca8c3000f9a0e925936a7398068f8d5f25c38d22816ecec52155c374ef24facd25ce4b9def60de2c448a75d3eea4dc35fdf3a78b6d983a2b0a9291c94.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hungary",Héviz TV
+https://go.skym3u.dev/live/0dd0/93aaf2c82c4bd086bb712250b9765521b968cc552c382bb28d8a81d6f49f3527b7af567b9190bc99fb184a46c7131a1407dd4705d95e695fe529de4906d35c1417a9c357cdff0171f7afbac0349beaafe1d479d0ce8097e1f86a19a86c7b77a66efda3e1e07a1da15778b6f612e0.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hungary",Dance TV
+https://go.skym3u.dev/live/0dd0/933da3f178d436003d60b5b5c34fdec348a596f39c7b1d677d4010442c1e1855c02dfbc19d35866f8b28126cbc7b02c4d0c4b23b4010dbe3c300f4dd435172a543d61a9e888049ce39d06f424acbde097081f204a5a11b92aeff329de6de2a7e29f260.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hungary",Jászsági Térségi TV
+https://go.skym3u.dev/live/0dd0/93bdd512cec6d33b22c9b5fdb335e7622f0fabfd4d087373b7e0d261ede387562392f4fd92955f55959b95590b2c153a9d1451506dc0b9405b1ad58728bc5f140510870a8a771d3fbda097761a9b602bb0ea540bf78bcc9ac634572aedf63a7e9df3439c22c3dd801e0ac067b3.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hungary",Kanizsa TV
+https://go.skym3u.dev/live/0dd0/93d1533e64dfc22ad243e46ee886c0c8952039511f45ddce1c0d016ce8af6478ef372e2f4bd247e012c656e2092c884a96049140dd03a717078dd69a3071c8a74c251ee5207f4e893d5fcc1e573c7b0ff89a96e6327d117b5cf9a5e631493f364ad544c2822783849c35b51721.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Iceland" tvg-logo="https://i.imgur.com/vxaSn1K.png",RÚV
+https://go.skym3u.dev/live/0dd0/93f1e0ff7c5bb028bb66ec400b64aaa6a16126cd73a952c4eacdae631c94942040f6152ea14c50154d1e862512638d9168fd15ec1371f88b34f580a060f16d3b53d28fcba58cefbf38d77771a6e6169b5f89765b4cc96a41d42a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Iceland" tvg-logo="https://i.imgur.com/yDKRuXQ.png",RÚV 2
+https://go.skym3u.dev/live/0dd0/935edb0ff64e92cb10d264a910300a15e696ef5c9983ffff21e19e1b525bc08a45ba165d5dfd1ff8cd64827fd8ae1cd1dfbf0e0b9e5f2069c3a0cb8b2d8a871f8cffa0ccc482386c76b3ac5246da67babf7f96668791ee788610e65870e405caea6d4ebe2c774c2567d64fc05f.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Iraq" tvg-logo="https://i.imgur.com/FJEeYiz.png",Dijlah TV
+https://go.skym3u.dev/live/0dd0/93b180a72242ff9052f9be7cbf42286c01285f309e7c02d852467e438505cf5534bbaa66d35c9cb1848023298a26493648eb489b9242844de28a5e27abdc95508b2de4b391fcfe8653b78137d91eca5e1b152fe791a5.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hungary" tvg-logo="http://zuglotv.hu/wp-content/themes/ztv/uploads/ztv_logo1.jpg",Zugló TV
+https://go.skym3u.dev/live/0dd0/935c0b58b64e8df9c0a2c13919fefc3b3056c400b9b0b83bfc127140d5b8dec01b2e6f05262dfaa7579734c2bd073e745b719142ce694481df5da9d9b92dc78951ceb7e3426fe61fae861cc594d68a8030ce769512ed88ba8b7d56a45b662f0c95477aaab8232f64cf89.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Israel" tvg-logo="https://upload.wikimedia.org/wikipedia/he/thumb/1/17/Reshet13Logo2022.svg/559px-Reshet13Logo2022.svg.png",ערוץ 13
+https://go.skym3u.dev/live/0dd0/937a033762669b3a26af2cc2e9f2bd516eb63fca2e439f9b9e96418d6d8b71df5ffa9f7be991a646b33a229e41684cf485f958fa4fc86c2fd6a8dde7682835c60d2152446d509ef9e9599466290e0bd56dbdf75f363167256bf09dcad1a69b19e404517db9899ace4382de3326dd7bceca862e519c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/CAx7yRm.png",Rai 1 Ⓖ
+https://go.skym3u.dev/live/0dd0/93dbca35efd8e8d6bc1009fb62d0e38f2bd68087be1d76a002765f8f04da714470996f1d92f651bb304f128519a76bc132b01b9455f0f199a24104d09fc99d3693f25772a4f8cc4f74bb46b82de6a417622df4b7439eeb9fc30782343526413dfb8b4f87c16e81e17ffe143d1029f99f36a1c316a2fcf7cbbcf89055dc74b28dc86d730436.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/zA0PTcs.png",Rai 2 Ⓖ
+https://go.skym3u.dev/live/0dd0/93d6b2179aca5e78220e90e639fe1cdbf95b0a42b3ea8175db03bdac4014a508077605e4c484aa2ad5b899abf6dd18f9c5ed09825f2e40b39fff8ea4ff5d7aaa327c20a1b7d0e9fd982a5e4cdca521a97250a500ceeb6f45d9b8f86be03e481a80daee8435f94f98a0d9d7d03e69deb97f33fca7c55b6d79e15596620bb36bef2487f2e5.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/9kuQCIi.png",Rai 3 Ⓖ
+https://go.skym3u.dev/live/0dd0/931f81378cb457afd4203e68d428f0ad33d06474b4fdff8d527f1bad9c37f689aa9d814065719aa70ec95527a1d0335ec8c4d201cf3ba706fec2c577ba62166f67bef9fbd358a34fef38f388b01d982e8404d39acbbaa2ac48467ad8be1d97e11f4c907ff2cc279786e1a6532d1300ae68afd6bc69c241188b7953a230a0001654f0848f.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/XFkZRfv.png",Rai 4 Ⓖ
+https://go.skym3u.dev/live/0dd0/93a86a0dd72d4fd808f0e7f793d16e0bf44d10c67ef91798e98b7a30451169aaed17cc006b82ca1ed4e3b04e28595921a17487e6e53525c3e78663becc5128f2d3360da802f8089e813d184a7657aaad14a8f97e958f236f5d1c4ff7c94022a662584a55d2901a5308f602db8ec1965093cea920e19a34441dcb4b7bb87489b35cedd634.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/Leu2zTO.png",Rai 5 Ⓖ
+https://go.skym3u.dev/live/0dd0/930076e4257d4e508020cebacfd1efd1529acd184a947823d1c7dc1fe5b7d86b6bf8bde41bec072a18b78238f780ae60f488d2d1f1804301c5325115b2ce1bab1d9443b72abedc285a8d29b17b02eb25f5190c9a7e041794ed705997849fad6f636fddd86f3329919b992d6e2e6f9a6d66aded3fa39e9207b78b19d9abab0a17c68270e5.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/RKI4nFy.png",Rai Premium Ⓖ
+https://go.skym3u.dev/live/0dd0/9328a2b66278a22aae15e9cb10fbe22a3a526c148657b600e53d07d447b1dc3f5ef25a177bc264b27aaafe322f7370bba3cf1b2bda299b1495c910a9922fb1cedaaf8399cc4d0a6814241a7444eca78c3283c9b72bbbe2ba08bd249d3e6ea9aa1560c5336bd1149e9fa35d0f61adb69a867c4bdeed1784853957985af5ab64a55dbd94ff.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/RKpO8CE.png",Rai Movie Ⓖ
+https://go.skym3u.dev/live/0dd0/93ee4c51b3a949dfb28098a4851cb577dcbb0db47d74443123c24a5a76353418d835232d23518849fa42a21312590520fc3838213ab734904dce4605dda715fe730c07d7cb3cd3927e87f5356d8f08f4d14bbb1daada9b5e7ddd1799f5118012f037369ef3c5e930bae2fd33a2488bb90c6240abe7f8a97b1ac3c4c1608c5d2d7b2ebf05.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Iraq" tvg-logo="https://i.imgur.com/0izeu5z.png",Al-Hurra
+https://go.skym3u.dev/live/0dd0/93eaa4a6e6460147a2ed24ef908048457fc5435b6a02f0e8490b482ae9ad953cdd4f50e335553cd64a14fc40644c141d0b0a80d99a372c88610788d1ecfa3766015332d84f1f360d68a9384a91ef65a1b1bf79ad6bea4bd5486b61c9071282316663765d3573a52382ce2ab5a27fb97e480e6d58.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/Hp723RU.png",Nove
+https://go.skym3u.dev/live/0dd0/93ace53a15d63d1d160eaa9862b2cd8a606c4c0ca96ad140564f0d6153e67e65b3d1e8db69ef8269b50c731a096f6db7bdbed0f5f7a8e13f881853512afa87c2c2147d5cee07196b62c10f8c376c58fbe6f2954db8abf20b4eab6f06addca1714c4e1737b2a75b88e3ca844ffcceacd45a4e2dbc9baf1385ab9560c8ac242c5a5bcd7d4983db91191da7ede3a99c0087ee5e3a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/F90mpSa.png",La7
+https://go.skym3u.dev/live/0dd0/93f392f54abac952ca74e003873e58c9df21369a4526b02717bc0d7cfa064f9e31d4d0733ee3e0abd89160e65a75fa2e37a95bfdcafc9a3ed33c273ea3463a4fadadb4d8f1878d147d3698bfffb8062771d163f5740fa453b8f42b808ff5f0ba168b5cb37b34b83899f084f2c2edb1d9d6bcd571b8a6447dd768b95561d9420589b32bf5f5c2f37a6ad802b89b16a09d.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/DRSa3ys.png",Rai YoYo Ⓖ
+https://go.skym3u.dev/live/0dd0/9387235ff17e4556f041efbb4b3bafd64b7451ba65aa60729d000c13daa41ac324996248bd74cde00d87a6aaa2e0ab6f2d45f82aedea5a3f5c393d8e2006c1112f80c730949a0c4cf04857c50153b5464be00a87a78d42b1af3dbcbbfdd2f43421773b0cd73235677c07e20cf8227be6dee5a0d24ca0c7a110c5713225d4eaf806826254.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/lu1DPVb.png",Rai Gulp Ⓖ
+https://go.skym3u.dev/live/0dd0/93a369c648fc11efd1ce373cf0ca92d50778c6a17e31b50e2ca3df25df394bd050909e0c4136a1cde28a9c103669e24457d83b1d1aa8c0202643c4f830b2c211b47855b360c7331da3f229f67470d08f7e6ec94c73cea1607b08d030c816fc27480e53480e970e78f127066719298f0f8fa75f2ee724ca6b8429473506e2a6b4f2050ea1.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/9dcTYg1.png",Real Time
+https://go.skym3u.dev/live/0dd0/93f5ff99d8b10ae7e8fe1ee3dd49e23e77365cb0f583a53fdd4029cc3e2a3b4515145e92304ec13fcb3af6c50ea4153e76f78291bd806920206cc80c306a9d1554e4fe2ea31f78edbfa83b1650d78a3011ce7e8c578d80eaee92bb0824b7323e4c9893cfb85c78416c1955aefb24cbb5bb55b029f9db1d0bfb87a0d387372a89b8d8298b16bac18b68c481f2e4975d8d2965db6188f2de.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/i60OYr9.png",Food Network
+https://go.skym3u.dev/live/0dd0/935fc03fad0b438489d4be849a912b1dcdc9becacfd12995945e6fbb62e9f38e6f44c286ccf7db322b83dc2f1c63f93c0d4496b5f3cbaa877c794718c8f4d71f3c6a817fdfdd4957841c880be47913e071f8231ecaf4eac3667940f824f3f7b3e9c2affcaa032343093e6a2590c7d2a5365a26852d7b680a4d7625189475b86df11a54e1ec48eb0355c0fcd7f479ffbee03495d8de7ac096ca.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/5IxIFJ0.png",Discovery Channel
+https://go.skym3u.dev/live/0dd0/9374fe541a8d240f65bbee666979a781c460978b61ce62b03f15af58131d54021d982d00ea73c2421097b0e5ee27ae8f11125a2bd5cae45a73757857db2ee30f519e36a7c861dfbd2118a08e3137dc436a87fbd5db4a3b0bbf464e1e5c385142d0b3509d88ab91c64cfdb806d6909444acde09adfc2a64b86adcef221ff91ab046139de952840aa7f678a4956d633568b4dacd.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/K8y5q8x.png",Rai Storia Ⓖ
+https://go.skym3u.dev/live/0dd0/93758ef51a5b1b453059e60a8b18e88b8fbbd07a8fe61f7945d00df7e6612434aac3c28f7309215d59fe1568418c5e141c1fd95a0ab0702f55a73592ce58fa86e6b165ac37273db337ec03bd57fd2f4a20a3a2bcb769684695e6a361cfae21aa528650d63b16cffa47793ae557c42d9c944f1e0c78597894098c3beee6c53dbb4ccb9e3c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/0PIRwZS.png",Giallo
+https://go.skym3u.dev/live/0dd0/936f365084b7b48525289ecf070b9b70f7dd66b77890d0580d5b938e3bd0a10c64f7ad834c2916e3635682289df8192382ad77688129c5199e228c207f595e32d689500fd35c531a94425b7844614677eede9fda0649c6ec3b64b7fffd478f52e7e87da06240d624e51329e9954b1586c851f3482a9805bbf11f1e364196bfbde961df3161299a284f11b92c2b03e2f27cc4c9ed.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/wlLgSiA.png",K2
+https://go.skym3u.dev/live/0dd0/93b0f230f5288f3958ae2f06370fb5e5a3f19aaf39449c102d341a94ec16d63b34b2d39507088eadc53df305b6bbd7f4b1dfc22bed34e527f1f26d0160aef2c54e2f1b4cbbf7f715cf8768f0369b6f9ce363ab8ab069d7ca05666745b922a0a5d8e181d3d7e157a286fc2dc812e3c0901f559123491ee2ce76206e8c05ab19c5395c5b4624cea7539f4dc02b86d2b112e8.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Hungary" tvg-logo="https://www.fehervartv.hu/css/img/icon-1-2.png",FehérvárTV
+https://go.skym3u.dev/live/0dd0/93bc0ff61d38fedcb4c3c9671244d2cd6d9f6d49c4db0b72d912f178f9dea44349961457bff677d04157cadbbbbc62b13d716c7a780b6c56f6fe2f39285e95ad7ed5340a708bc5f5f5533eeeafa4d4427cc4fc27cec62366c65c9fe5cac013bd66017c84b9c20e77c9c1c88acb98dc34acb8d3bbcec652.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/tmtJW6s.png",Rai Scuola Ⓖ
+https://go.skym3u.dev/live/0dd0/93d5eb91fc7b107f639dae19d553b5ae9ec0511971889f092f3c074e3360db8c79601d13399fb430f4dc909b70a99d1b505e9bbd93923a012c2fefdf6845af33017474a9869a122c531f83d7a2fd13a75dbc1f60398fdaa141bded17aefc26826dcce1513fe3cb3b4d64acce7904cdd2105a60d752a65f5e874a2586a91fa05ae1f2c25e.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/9y1zIAe.png",Frisbee
+https://go.skym3u.dev/live/0dd0/93e03f9ce3980668ccf368b2d5db5643d12122bf7785808bfc3f7ad82c40c44e8eee7129a0fcda8bfa49dc8688eb6476d01f2ca504f0585c3c6980dc1731b30af5189b89476dd4e4ce20576b83f5220180cbbda4389cdc825c72167238d467ee1276ff44c2abfb47e4e1f7fadb54e4db4c6ae77f9bf26e91cf6c8d9678a16e62e3d024ef27c86a63770c7e85901930b4e9053cab72.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/xsGljsb.png",Rai Sport Ⓖ
+https://go.skym3u.dev/live/0dd0/93176644b5f7195f2ec659bf092887bfa5689434760f2cdc6804748de5f2364565b02abc797a2d5e276495bd6141a105b312d2fc0e961d6518200c7f86e036ccd460617109ce9ee183123fd31d36053ecaa3820682ee23e6775faf481b40463f82bedcb365aa64345f2567c4fc1a5393d245c0d7912550acdb11dec4cb6c4c066c327825.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/gdzGwB6.png",Rai News 24 Ⓖ
+https://go.skym3u.dev/live/0dd0/9336e5b85016cf33e5890fbc06337c56f3646a0b9d0fb3c1eaaa7d7e36566955688dc587e8961e69e1ad001ca008cd70b0ccac5a058e7361369136bb60ae7afc7bf34c66b5255b94eb606923af97c24ce28d30c9abac61ca6d3cd32a620435ceed7bad7fcdee81426efef1d32dfc7b4d88b4635deeedad429686b44cdf0b51.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Iraq" tvg-logo="https://i.imgur.com/mXBZEQP.png",Al-Hurra Iraq
+https://go.skym3u.dev/live/0dd0/93a96cbcb6fe2c36a238c6909fbf355e87a9d1ac138d7d743436b01e44e587678b97e163e93fdff8ed85a30448a13836e330ccecd9779b3672d372ecd5c1e46954ed7ae08da9f73cbd1fa76ce7d5368febbcf8976b202d6db0c000261b536513381ae3a47e9d0d378693b4ee240fef1d11452023.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/4VCEJuJ.png",RadioItaliaTV
+https://go.skym3u.dev/live/0dd0/93a491f62e4b64936a9b8e0b54cb280938c417276ca78ab47838a8025e2ca0dfb455d03756aa29e7c6f707fb131649daea921c40cb0e8411de89c8f763f2bc59f691de7caf2237207c9d343c0cf233def5b321aa9cf730cf56e04fdf4f7ec8424c14db7281b943420034b6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/nVBet0h.png",Rai Radio 2 Visual Radio
+https://go.skym3u.dev/live/0dd0/93e45901d0511d0fa8a0bc6845244217b08c3f07965e5ebd3c7aa8f56ea02846baf368ad51a7337cae6a90292cd4c6e68946c87898d3aa6fe25b48c0987c141f9666814abfa03998a9b98cdc53cfb625c58d31f5654bda5162b36ecc5489fae3dd3c30941c19c5113064508eef98372908f486a1fa009473975f10196a86adbdefc915afc6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/dmEmRX7.png",DMAX
+https://go.skym3u.dev/live/0dd0/93efea73b82194148f6a826639a1ea2d77f0a369cf9aa51af5004326ad69c80dcbb0cd7fb3d6094f9a787f88504bce66a4bccbc44c59431055bbd96bc510adc6cd6b39806b95a6404f432e2942620e740f51e553ecd758d7e0dd8268e14b94a2666f4c60448e93fec4662d4a7c8d5ff92a163b5bda202c11c05cd00fd1309785eca69257e9dcae1f1c29c4349479b81b5010.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/emLNC0U.png",HGTV – Home & Garden Tv
+https://go.skym3u.dev/live/0dd0/9370553e3c746ac7a9d265fbc257607302c3b00d4f7da0e9662238f9026d0271aa95ddafbdd341e4c5eabb13f4352f056c63ca99f2c4e5d6be9e6b45ddadc70492e0b119096dc0a319e0731b66360f0f6586219fc53f21a6451c8a9c063fb7d9a53d51fa28e50062d754cfabf3864c1d0f2d9bc9b8ca8822ca95fa9116ae091960cb3a168a7ae35ec11ab2ad177669f10073f9.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/UTStxDW.png",Radio KISS KISS TV
+https://go.skym3u.dev/live/0dd0/93839a25c81ad3818faa37f8d1fb275bbd283c8fcf256b7e9bd437969ae31702283ae1ffb5fde0e5e60b7d0414111cf3d8b8b05a01a91fb3a64c567619cede7674a96b5f9031928ede8086c096d870220d949ac2b4b177a0c7dbcd500fe785.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/ipj2H0n.png",Motor Trend
+https://go.skym3u.dev/live/0dd0/932c0f7fc5df1d6b70890803afa898423c0f2b504d27abaa3fc9b72d0fc1c014aba225fdbcd821355dc2d0a8b17cdc1a5e8bf9c233591cfc28d08da53a8f8df3137b0fe40b0e20d7a172fecccaae8d7605c8d337a8572d24632ed17c4d6699642530bd71554e7fcbd3c37ba8c9a37b278d9ac87c1d9e9f97b805798272dca62617b7679b00623fde6cb2940e2cee1dfa15d6bcd415308958a9.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/NTqrdWW.png",Radio24-IlSole24OreTV
+https://go.skym3u.dev/live/0dd0/93cc579c02bd37fdb6cb04df7a5789af158010ffd2ddf3bb46466e4430d2766e1df4d90ec66129b9941825187fd21f24f9cb5c88b7c42c85a7d48435acb9dc132fa422de9648a9c7fcfc56f318a3586e5dd06f02f06536fa64b9583ad7ebd9df13954587c5d50cc1d366c876eaf4cd631d.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/BOGMeio.png",UniNettuno University TV Ⓖ
+https://go.skym3u.dev/live/0dd0/93892461448c18a2b5bff9f48695ea37256a7d8dedda1a314d53c2f9834acc09047e61a2e6f85a3241152a517c9d1a74725d70055a4c6d69119a82221b068687a8a86d448316d50e0a8e0b296ece120e803b73d37a1b486524cc371251a36b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/xnUgx6b.png",12 Tv Parma
+https://go.skym3u.dev/live/0dd0/93c82fcbe391f678f53b19c1abb41466f7e03637632bedafe27ab0f7a952544e00548686015a5c243ae186115039d37c7c7d614151610ffcaa9dc32f49b53e62ce5aaa23800350e182ff1000475550fb8ace0fe91d86e5e5b0ab312d3956569da1773fab.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/S2sCFQi.png",Alto Adige Tv
+https://go.skym3u.dev/live/0dd0/93eea8878bf7ff4e2180c823d876f9851cb583a11765e1e56f5461ea2a2edfdb661229e2227fba1779d209d0bc71e66345544107530e07c8a13982ac4ffc2608e892fc1742c534b0c05bd88ea74106cdc925d3662e02989269b02865ba555b20ebc2dc3b563f.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/NfvHIAw.png",Antenna 2 Bergamo
+https://go.skym3u.dev/live/0dd0/939c1335e419f42b7e4d35bc71382fbd3fca10446f2342e4456a81e0cfb16effd87f67c034c292e205cac227c329f0fdcd66b1a618b86fed333f11a629a9f3164967d468e66a30d76ed02b87a2b4dd84d72f70ff76d21c532d74c037d1e74aa37a443d.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/fqGn1k9.png",Camera dei Deputati Ⓢ
+https://go.skym3u.dev/live/0dd0/934128a3b00641b038a8c4fa9c7a6bcd9c632bbfe3832039d478c258c1358df6b140edf740c1c8dbd7b05048fbb6fcb4d909a2e74b3d92d1493507c2a5787c576fc99a10a8be7febb281bc0153341a305ea44929493aa9345c2dc22b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/9cuOLCn.png",Canale 7
+https://go.skym3u.dev/live/0dd0/935a050460be96445c8d9f9e604e83e56514ad69de080d0c5239bb34258ff5826667dd0198d11aafdffda1d16fcb395a54f89ed4c62ba68070903868288d1b0f29e23b2cb017d5677f5f9ea9f1e7bcddcbfbcfabb0569f7c5632.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/v8PlAJO.png",Aristanis SuperTv
+https://go.skym3u.dev/live/0dd0/937408ca3f3caa9dca036cefe995f2d793e3c1ade067d56e7a634d24e073f4e18b1ec1d73cd805ec32b969e52343f0cefac600c1c658b60c136cca40fff32227f904fcb0c70f76abea98e2729fac8e296f619cb7b3b9513f2e850e4d4bc2fa3bf4f951dd060a78b5d8a53af18f890ab92d.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/QlwLRyh.png",Canale Italia
+https://go.skym3u.dev/live/0dd0/9364a6ebe78b613f6c4ee188350293aff312091f720e68338de62b5a391b9d1a458bd91d7ce8f33550cef95094dac7e42b368deb552f489a07d2cc785561bd54472b3ded737d3a77028d4b7bcd06e8e2269abd1fa68c9453003435d84e9fd99d2d.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/O4GQVCk.png",Casa Italia 53
+https://go.skym3u.dev/live/0dd0/93626f080782fdb0e075ea3da334c8798335d0bf60074507da8aff53e971d3ab3d69c08a68dd3d834a5a5470efc18954c7b1ee0c1dd05bb6e4d381e9df2df4143c5c378ab63d450e1b8e14400a89dc1149e71c8c3e6d34ee807c762668c51df829.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/9RVriNK.jpeg",Cittaceleste Tv
+https://go.skym3u.dev/live/0dd0/9345564665bf3c51d03a82f4ae96c7407dd2fdc0bdac0f7e10b694e54dabb7d32c1bb492cae76626e1e38cd8f812ba76d05ecd1e666dc74582ceda0dc70ccadf5a01c558a9ce49d550452f48aaec2236108ab893d610985b7b96a8bc2782e2c6648f281578c2a956d2e940e09fa05e070aba174420d60b06d9bc9e32fc6c981729296301e2ebd928a23da2.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/mfwVXt7.png",Delta Tv
+https://go.skym3u.dev/live/0dd0/93478c5550ed469202cfbf18cf3564e9b39a47cfdfcca1a1ee8cc3ab816810cf8e0d85986c4b8a1a3f328519ebebe285f067b327c7165a39f1985438128e828f61f40eb8d9d681ffeaaac4b4f46be588d0dfacbc01d3341b5c4ca56c2f05.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/IbabUDd.png",Company Tv
+https://go.skym3u.dev/live/0dd0/93b12aa803e21cbfa561246efa0086d92f4a0fb160d8e990ab10438f5e1d4a82b9c52d5e7421b56649fd7ef3d7f0a623fcac09bec6b20363fefa71213e026974a06ff6d8bfe34dc5ee2b5ca174d281563aeccc2ad55f433a6c3844bb23f980380edac73c296879.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/NaQkklP.png",Digital Tv7 Benevento
+https://go.skym3u.dev/live/0dd0/93446a4a9d32b60822bfb1c826e2bc8a82be7c9bc6038a7cbe5c77b7467231cde211a4c249f16638730cd241f474f77506bf255d8385f3dcc94d183c9d2472468195904b52ff4fd5ee964aad3dcb224db94c09bac875eff6f230.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/yUTYqCv.png",Globus Television
+https://go.skym3u.dev/live/0dd0/93b6eacafb0aac857508b1fa5d90d38d009a7cdf64b0e0664f927272eaae2c28c6c39fb6a12a818511cf8498c938ee8ba1ddbb356bbe2ad0fd6d6b09e82a4fa81425e3.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/1zNPpVE.png",GRP Televisione
+https://go.skym3u.dev/live/0dd0/93adf8e43c4da1efe431fb548211a023223a2d475c72d94f19ede6b36133186abfcfccd5e421565e9738f4583eb6397f25f6dc7b3e20716722c5ffc16daaf838b4454de65dcb7688093507f60ec665123b735836fede2b7c0784cb40f653f3e3e985f61911024c2373a951551e.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/TMtvCLL.jpg",Giornale Radio Tv
+https://go.skym3u.dev/live/0dd0/93378e834b07e208de37b37246728e1c0115a66b9ddfd96b8dc45f3ea77c15970af7fa4c1626a871a3c36974943478d6a2dae986e627395429a852d5cf92519f2bd9eb673d1d6bacd941291dd0a6d95bc6bbcdaf5aaa08ecb8e1fe6b3ae17f15.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/9F1sVjZ.png",Cusano Italia Tv
+https://go.skym3u.dev/live/0dd0/931c78211b359924cf05e3db39ff097d7a5b232400f3409b61007ef05ba211fabd1336033219404a63663dc4f42ab9b6fa7e37f2d2a3bf5483831dd9e9930a3ecceaf81283745049583a7d97d0c47b47de0d4f75d15ef172b13a3c10.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/XnBp0hT.png",La Tenda Tv
+https://go.skym3u.dev/live/0dd0/930a97d7406bde832015bc358b485462039831e4f8d3bce66006b8c07c4c7d8bb1dae836075d5dbcf10c5feb9c6134489d0c486e343184f5966a46cac8c1a0e707c53a5caf9480f36cd8e7bab8624f5d50daf1e0822901192395dfa4ec938729d1cdd0.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/OpRS6Fl.png",Lab Tv
+https://go.skym3u.dev/live/0dd0/936383876c748763a2408a988bc5622b42816d974503f35a4f7107b88beb960567f6d998d4709516989112910559ce064a063053c12da86aef99f6a24ca01e975de27bccc98ee2606f90926002adcec81f81af21074d03985abb28fe9cb2b4d87b6bb098399960f007e0c5ac448f0f5f8a5dace3e1d8ace68ce90685ca9f479338c16870c9852883.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/3hTvrC8.jpg",Onda Web Radio
+https://go.skym3u.dev/live/0dd0/9382e0b97d3481bc07a10fe2bbbba43d717b6fa6ac298e778c8e41229a13a7ddcdfc3cba56d75328870c17385a973d451cbf98bd35977016fba334ee250a3b5f6e5ad3bd1b1ff32783b763ed7ae9310efd0ad47cb4893055d1cc96e349ee91.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/EDGez2x.png",Nuvola Tv
+https://go.skym3u.dev/live/0dd0/93b7f3e6b1ee210555cde6cf081b7a0f9bc71dd445c4fd06def9cc83ab6f5e962bc0effcd65a7a7dbfdcc11ed3c73455dea8d20ea96f05761555720e6cf6669194ad4c33b7617f221700918a38ebb3c22842d5b81673e1dcdea68b736a03f608066857f2bad5f836ae51.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/7ajxEPH.png",Padre Pio Tv
+https://go.skym3u.dev/live/0dd0/937377bfba28fc5a922ce634b5f1aa5b8ed860f117c37593a4693903e0133ca08a1e351be201cc73c6a82054f4c1a56eb611d0de13dd7f2938c459d0592e2e7f4824903521aa7e221fba1d63d3de4877f20035677743f981d15516d1da9a3dae3078dd07a6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/8RKY3Du.png",Quarto Canale Flegreo
+https://go.skym3u.dev/live/0dd0/932b3070a2c27b05dfe56be9e61d8002019cd006ac2a1b5f9e6e53e64484196f98a6e755fcb781ba4736522be51dca87843d28f9d0eeee32a4db53fb6452e3f39cf8f48a0a9f3371fbfa995ecd8ea8b85c12ca174a005024d7ce3183ce4e5ffcca671a5de6b3f1d52d5a53e68b16d2274326be.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://uaznao.com/wp-content/uploads/2023/03/radiobirikina.png",Radio Birikina Tv
+https://go.skym3u.dev/live/0dd0/93bb6751790beb912166d9f1a17336bb456d0f9b8fcf8c21d094984ca080d7f71749a8880172b72e5432cfa6bd8e1cf9d00810d00641d686f48ade8730d1e786d91547bc05dc82ded7e743f51388fdff860c9ce7c0b1bf29193c706047ea2b47019e77410b2f0b6aeeb2ecbc.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/uu0DHY5.png",Radio Ibiza
+https://go.skym3u.dev/live/0dd0/9314e882275f28a50419c2e0669fcacc14989e24f8a5d5e36d677f59460dedfe534b1615da2b18fb3d1bdf2ff8a2d3aa3976de7c73cc60a2421bb874bf6bc4a26a54e0e553464f985462cd250bca0d338ec08cbc74ee8064e2d0509473.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://uaznao.com/wp-content/uploads/2023/03/radiopiterpan.png",Radio Piter Pan Tv
+https://go.skym3u.dev/live/0dd0/9353bdfe467c10851a809908a686d908dbfe24c9d76d62e253a8817c0298144b26438870142f0fc91dd9bbb6472de6d1b0f24a11e01950ec6d1d78d70069b2d1e73d5bcdddbb912aef3fb9747cdb45edceb1793f1e7850223e9268d3f256dcefdfc6e79ba0749f82d6be400c2264f059b8.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/iKuRg2b.png",Radio Radio Tv
+https://go.skym3u.dev/live/0dd0/93aef1aeb92673030ecb8648e120943a93077b2deb912c1e312f243295791bb75c8349558198fc9174aba5f6176c57fcd09f787301dc337552d34a4b61af8efc87299a3e6d4915110c4b2006821ee760c9b1dc9cb56953166be86e0871e7f9887f92a9bd6fa784c683ab690a6ae25e0294f91bb9adbb5880e1f405d9af978eba53e222f1677fbc53f9fe613c320a6597ad94.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/K0Em0nx.jpg",Rossini Tv
+https://go.skym3u.dev/live/0dd0/93ba74f9ffd0ba08be56627ece5329fd740b0f4a615006d1fd3841b9fff68206f06f3089e0f9056481d8ecce2d30cc6728fb9e5e456783883dc41407a27a50c4283c0497cf9fe2a81b7198a6fedaffd7cfdf2dd54fedf877c6cdb27bf5fbe2c088e4586d0b1f1ace.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/y4vKE83.png",Radio Bruno Tv
+https://go.skym3u.dev/live/0dd0/937d24df9ef68767752997b7e6e58b91fe2d21e268a164f98eccc3471e8bcc04eb8b98b1d4d73460a7779ed0930ccc09586b39a6e67fb8bbdcd26f11cc8e2f5034306991914939c33621780e8cbb342015e3094daabd87b4bc7a8b2822.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/qftBPM9.png",Radio Norba Tv
+https://go.skym3u.dev/live/0dd0/939343c3b0fcddf66ce2aeb1bb42986f5a5eef912889f6bb95dd8a64b216d5f153b3fd1be89474a14cb45b25060da9cc4eefd4bc8c3341cc24c04a74af4dee3c27819e782cdb6d9590699e98d944f6c08cadb9d2e5b2aec881a3a861381867ae4a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/HRvPlf5.png",Radio Libertà
+https://go.skym3u.dev/live/0dd0/93404f98acc78527ab1e8de6b3be3d64b3859aefd49fce9a4df337e40b17cae5c98d6a5a68d35cc7a7c6992024d207c3380382bf4950a0c3eded7aa65ce1d8de7e02d896a2c5e135ce2dfdaecd6930ecb60e8ae1b5185b214c0ce4c2f9f395e1.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/I1hYI0C.png",Rtp Tv
+https://go.skym3u.dev/live/0dd0/93b5166908c1f327e286c1043601f1b4a5e52a5f3c0d610c57d570dbf855cbf43235f062286c06b65d83356bebc7e34c7e5a6d29567d2b91e374a0eb3a1501c72b74afc7b684d64112927d7068bd31.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/z7xMArA.png",Rttr
+https://go.skym3u.dev/live/0dd0/9350a772f4c142cbb5e85f9f67feada8f1202c92fda5132674d76b000e393ff96b6ec017c788aece9f77cc06d91d2a00797b1c799fbc584dd4c4ab3eacd9436de2ae82e583d92fee302a649ded80d424330c240bff5190d22b5cbb9a8a41cf2df28020.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/7gUZcEh.png",Supertv
+https://go.skym3u.dev/live/0dd0/9388db9c20ad150a4ef736daea68422018bf50a85ba96072ad3a6ee7169437c5f88ac63a8454941121ae3d0dd5afbe683b09d7c5fbc7a7857b9d1b1f5bfa947d55773015d56e26d9cc864f6aa300df0e34e6bd13e198a5acbe177c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/ZP3cJi7.png",Stiletv
+https://go.skym3u.dev/live/0dd0/934287c832793bc80a508e1976a76a82722216a5df6b600caf543665d05969d06bb92ab86b6213af03722e6b524633b05bf7c66afa9ef8d2de3faa7ea5c95a8f69e9bf66be0ce8154846ca49a8797d1d2982a3d20dc4fa5fa7412f18356582d3f545db0752d0ec74067d7db7b4f2.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/koB8J4b.jpg",Tele Abruzzo Tv
+https://go.skym3u.dev/live/0dd0/93f84914f42fa1530fcc63a79888a6b7f477ec0ad1f6334655ff972c0bf621c9d237df88ab39886f112efe9f079d26594dc4c87085136e38f6910b3dfd2ae52165f1327e72e2c3ca6c1344f2810e24f81980f0117c89ad8e02f7b0aa04449ef67374bbb5af8c87654f.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/fiylFs2.jpg",Tcf Tv
+https://go.skym3u.dev/live/0dd0/936f81f274518e8cda7de24082b36e48661801456da074ecc40172d3d608ed4d77a5b36a8fdb2106c79ebdde72a188e69455f5c7de8f5569c326c0f3fa057728ef897638501b71b73894e04504595f9692bfdde9911f0be440741b9802bbcea0.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/fiLNK3b.jpg",Sophia Tv
+https://go.skym3u.dev/live/0dd0/930850062fc3d62be124343bdc1f7444bf22f2568bceaae8f2db952716de57a6ff5a59d4bec8feec34eaf3d52fdc74edc35aba8a8297a3926b64c255bbd5ef297efa8dfa148efefbf471171d7527e2402ce4d4d08843cf0c2af863b12d36b2d4ed18c478e804588244.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/Q5XpnXR.png",Tele Chiara
+https://go.skym3u.dev/live/0dd0/937c98b3b7acc1d0d9f637ca91bd76cc9dd6d729599d8af5d5a5e7f3d472c9782b4f74de44316f3931cbed1aa4ab1b6fdce69e6e7fa70cb280d4f7c155f2382136d8596122c3bf96959c5b17a013d0180aa4977194237c7f6ce1ad.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/qJeDV8R.png",Tele Jonio
+https://go.skym3u.dev/live/0dd0/93b1091b0560164c5b822dc09f8c0eaf5820546bc1461ea65ce14d757391ad62849a5fcc4998f5bb49b8f34e164659efb18654354d66716d4d9bd3e3a7d23f3b3a6e9c1d97212697038c52fd771ae4dcbb5ee545846573d777cba5addafbf29621ec.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/gcysky4.png",Sienatv
+https://go.skym3u.dev/live/0dd0/936d319c815a893022c1fe9ed173123dd5ed49254d6be05e0f4d3a7d123a4ae6905bc94eb79de210640157d0d2a82cba6a45b93274241543a903acccb35f4bb530b064864eebe44d0876a35e034b7818e0df22074a900c14aebffb959512.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/7TWbCDt.jpg",Tele Bruzzano
+https://go.skym3u.dev/live/0dd0/93d26a62286f014f83cc1eb10beb148544819137990ce6334f010fcd027a8c9cddb33fdbfd2993fdb2f50ed916ce5946c74c766a46bcbde378f31926d9c83ea9a75eebcdea3b01f2a5eb708a7e6ab59c11cbf15e342050d18dc6071a6e11596c8552772ee5c5fd4b822fd3cc16a5afd6d1ac.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/bkSPcs4.png",Tele Mantova
+https://go.skym3u.dev/live/0dd0/93a9c856dc1ebfc23b555e03f793458479bb2882535ddbb371a8ddbd95577433cacd3e994271d36311fb6d9e4518fd1e22114a54a8192ddf45c746c6a79c9faa94d243d3acc793cb54a54162dc1406c78437c81fd1affdf7b122c9133dfa8cc1ed022976576d.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/LlLD3L6.png",Tele Boario
+https://go.skym3u.dev/live/0dd0/93479b90cb792df546426cd89744bcf83fd17f451f83b11a0a07cbca8fb5b0d12771d5c6926981fe9f2150032563ece0390b1013df4b831573ac28b1a15923285f9cc618eee013139d423bf00642c91ff670c607a39f431d5870a52ed7b7cccbe6a01d.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/SdXpCwL.png",Tele Mia
+https://go.skym3u.dev/live/0dd0/93a77820f1c0c4197188fff30f123dc5e7887441f57ced6eb6768069c36ea5d53e4ca6dbf92c4aaa69b824cdc19407d6a48ebc6251bf2abcd79e4fb93455b5931680626787c1de64a39868318a4cc3d4cc8feed491cda260bfd649a54ebb52f20b14e2c15d6a8fa7f1976d37.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/upzBG32.png",Tele Mia Extra
+https://go.skym3u.dev/live/0dd0/9309e830cb3bfa45f25e52bac6a1a738314baefc07c08e512423ead4653c1caf461cc268a780b047f4ca1cf4458781548a681023812324fe21d61564d53c68edca86a5368e61618834f017dffb533052b21d8064c3e9c16f6d564e107f14064d95351bbd2be0c6329c998d32f5fd4c82e109.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/VqaPuQN.png",Tele Piadena
+https://go.skym3u.dev/live/0dd0/93a3728ca7aa07e49737afb03ce79fbde78713e07378cc5090e760e643f2bc057db3144a5a516b1dd446937bc84068e576967fd1fecceadf92390cadb26a1073881add498badf70ef19699d295be373b39317e029ac412ecf97d41bd598c68f5e829.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/jq3etlV.png",Teleleonessa
+https://go.skym3u.dev/live/0dd0/932eeafd5ad3d578728b936384d3a133a6ac61d96e2f21a1a0f4fa63235ac5269128097c4b31f64ba4e6349a5adfcea29e94e9a83cc7eda47d0d0dad720f57652d5544ad6f78c6fefa9b026d25e50efbee0fe235d8d8234d645e34871b85f8c28739880cea.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/enfqUlI.jpg",Telerama
+https://go.skym3u.dev/live/0dd0/931c7e72d6451de5c23a2c427a90f08d4f6dad049818f95594bd67db96cc89545a8dcffab5681e7665fbfe845947a33814d2a4cd96596a516f1c9d211ce617b26e78d546f7a9fe218d64d8797ae89cd0b0e4a815247d10879f93a5a6d92cc544fb7831.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/Tq5nEAy.png",Tuscia Sabina 2000Tv
+https://go.skym3u.dev/live/0dd0/930b8c2dcfdbfe616785e749afbfdb8f1ce94c4ff489803c19c06e83c7a7b3fe93c4460fe880395510df128881c8e6adc9ce2c90d23c0b984177d1723f44c41a46c0c17b3a73b247764fe6e2a4bd536e0ae6830732cf554fd9e5264ee42e16155a7fc0ec15.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/4jWadI8.png",Teleromagna
+https://go.skym3u.dev/live/0dd0/936a89e61f10e5bef1d1a8df1bc93487247d3e966ece208f3bce6d8325a2b934cbac81c9966a9a7c5bc66b7cc07f7f946e877e11c6a8ff961d19334a68bc56be623159e1a480293dd27667a30c930fd969e7711bd17659610c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/FtFuPCC.png",Tva Vicenza
+https://go.skym3u.dev/live/0dd0/93367a7778445177ec796de6ddc5488c3a38366037cafff7e2fe37ddfc669125ddc9b5a619bceef99d17649479d024caa890bfed0ccb3a46816a74af55905b8933cfb7a223da691105ab774d2076d26ddf1fd47a78532c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Italy" tvg-logo="https://i.imgur.com/XKCVEmK.png",Umbria Tv
+https://go.skym3u.dev/live/0dd0/93c2d68e8eeba086d7ec45402e3aab7b91402a9c610a4b6f06045333d295ced59182d3ef40cdf526b90b04299d16283fca9983a3a902520a549e6d920000a8ed5e40d22f9d0c595b4a7cd7b92566015d5319dcd126c1cb00f4e9f22c87a12cf9.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="日本 / Japan" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/106_whethernews.png",ウェザーニュースLiVE
+https://go.skym3u.dev/live/0dd0/93df77e7e67f88c141f36640e070f3e31b83593ebfc253151b1c6c2ef328f3b4dc8b073451591add83fa4c0513caf8b5fcc52aca90d14a8ccbbe0e78378752f874bb99def28b66701567743ba16dc125325264b46db65be8986ba3e25d4d1f16b87a4548aff7c5bfb25333d20448001601051f402717058f821c02ee7f52f06f9c9759f38e990a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Korea" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/KBS_1_logo.svg/512px-KBS_1_logo.svg.png",KBS 1TV
+https://go.skym3u.dev/live/0dd0/938040160255d4aa78f493763d5f75918e3ab3f01607e71106d396694eef8870e12ba41486de78de8603a139d2682d6d0b09ff4d02fff7e79bcccf78a7adaf1f112f2883ceab.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Korea" tvg-logo="https://i.imgur.com/RVWpBoz.png",JIBS TV
+https://go.skym3u.dev/live/0dd0/93de180afb293f9df14aea45cb821c5951de10d18ef7b097aab35c537c1f37f022e669c1344caa05d0cab936a57383901f393c76fb1ecac049733747d6cc06c0353e8657b6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Korea" tvg-logo="https://i.imgur.com/MvxdZhX.png",CJB TV
+https://go.skym3u.dev/live/0dd0/932b44f2d27aaea54e29de434e523a9b8e95a0681a0f1603e950395dd54616ae1c4cbae67ad569aab3a2787ce646f902009dd9729b91419b20edef1db257ffe7e0247b4ff91cae2769cdf567e5f4.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Korea" tvg-logo="https://i.imgur.com/RuHZ6Dx.png",Arirang
+https://go.skym3u.dev/live/0dd0/93bfd9b04368672fd5684d606d949ef82345f24926e2b326992507d41949541f154f39ff5900b84ce60a665a2d5a28b935527459008d1cd904a22f6bba75cd5db1cf3a7527251098674ac83ec1238c085e1a5597fec55beb47c68c28e52c4dce42188278a70d0edab2f9cef03a6a40a70b13.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Latvia" tvg-logo="https://i.imgur.com/L5U3PQR.png",Vidusdaugavas Televīzija
+https://go.skym3u.dev/live/0dd0/93330974d65bd6880d76994f395caa04c42b27c513550dd8d8fbeca1661f812a37547533e0775f417e42fb43e2216269b5fcdc5985f5462729434ecc920544cbcdff1c2ade.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Mexico" tvg-logo="https://i.imgur.com/zNSuxVZ.jpg",Alcarria TV
+https://go.skym3u.dev/live/0dd0/93a373e949fc80b9f62d3f75d0a4fc944ce47a77c3119c558b73549226592d4d2edc22c44355afab92e992ee8f0fb41bf679c95c3b29aa371d0651db92c0e0c39c0ef47d48e14dcb912afd87fae3bb39cf94c7.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Moldova" tvg-logo="https://i.imgur.com/BcfZgD8.png",Sor TV
+https://go.skym3u.dev/live/0dd0/93f505fe8362dac83718302547adede4d41a1ef7108e3e7521b00ab526dc3247a23cd11c0742a41d3145a61976fb781458ef22c4c7c031188cebc6061cc49da93a1e167b092e74265a67ef0c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Netherlands" tvg-logo="https://i.imgur.com/0VKJLAK.png",Omrop Fryslân
+https://go.skym3u.dev/live/0dd0/9314a5e5ff9d229f8200dbd38c1c7eb8060237922a8ee41de139c78b7256d14fc3c9a7821de88315ca47ffb7eaa68da2b2f23569b88e8b073c341f28fcdfce8dd054e6a68111dd4fb384904ef7e132be758db64e2dc9f4c1f30d2c97adf7b8524bb8cfd2318066afc6c0ea.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Netherlands" tvg-logo="https://i.imgur.com/8ropV29.png",RTV Oost
+https://go.skym3u.dev/live/0dd0/93eefe62bb63cc14250a60780ca3a6d8f2c83640a8b4322caf26df4535ff25edcf802530f301f3aae3e0c88c95ce9d3ec62273ae54e7f501e3bfe7026e2160d848bab563146d22deede0b5d8f372bc6a06a840ced3413d9f634fc3b613.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Netherlands" tvg-logo="https://i.imgur.com/c0I24N6.png",RTV Utrecht
+https://go.skym3u.dev/live/0dd0/936a982a8f0f663925c8a1933f45c30489218d5f773e9bd851723fceddb865c438876ec087e06a370b6208570596ea4a9f55bbaa4ba7eee62bf60ad2f433b4400a0677d6ede1e285a58f828f0bbd8689ce075d6ee942958b107416d9d6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Netherlands" tvg-logo="https://i.imgur.com/TPlyvUQ.png",Omroep Gelderland
+https://go.skym3u.dev/live/0dd0/93daddfae7da4e4946d2a2c0d2038a1e052222907c352ee4d17be14e3e0d1e6e47982b1d7f7af1b07cd3932292a4223212392008c77943e1b3ec769cc41f0fe4a74e76e8c43fd1fe40b599373bc73973f17f1d205a51cd36837d758b25cdb1b025e839ee1d872b947e15c62371464228ec1a35a9.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Netherlands" tvg-logo="https://i.imgur.com/TNhUVEm.png",RTV Rijnmond
+https://go.skym3u.dev/live/0dd0/9307d9b51b2596b3c188db8fe16900e458a4ce9b14a9c0a1f8f8aeb75ab7c9ebf2b99fd93a3ceeecadd2bd9528d6cbdfdb9afee97cd805f8189bf2bdc80a315e3a2659cb81e485066fbf42ae2b1b11b8ee7ed42b659bbd03ed24bd4111.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Netherlands" tvg-logo="https://i.imgur.com/aax1HPH.png",Omroep West
+https://go.skym3u.dev/live/0dd0/93b9c150a0566b5d3d708399fece6e6b7295448265ecd85bd7c7dfd38b52507501eb252b00f62a1f47aab3b40c2b60f715ed35c53b19e45de894267879f8969d3cba56252b4c19b94223cc86a4a1838c7bc3ecdfa3d042ed039cd5b793152242.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Netherlands" tvg-logo="https://i.imgur.com/8aLDyUI.png",Omroep Zeeland
+https://go.skym3u.dev/live/0dd0/9363df45ed74df754cb30ab79246d2dc60165271380d2775defb6bbf23ac0f6e21885192298815a9569c61e4a3ec37e22ea76587fcea005c0062b417d43aeb8b31a8fc2779741d734733bd5774c5c763070297deaf85b73dac23a7dbbfdaa97cb1d2.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="North Macedonia" tvg-logo="https://i.imgur.com/kSmcAER.png",Телевизија Здравкин
+https://go.skym3u.dev/live/0dd0/932d9d3e89236cb92d026bc4dfc2b82f1bba1cc26d995a4e4ec05e3e5d9e4caf286c8a1ceca873f6dd0844a9e0e771c9848fe90c47eb5cf93875d2282d2932a068afade4140cb83e0ca7566d6ac22715349e6f8628.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Netherlands" tvg-logo="https://i.imgur.com/Jv7IjHJ.png",Omroep Brabant
+https://go.skym3u.dev/live/0dd0/93f977d84598bd6729135de44c75c4ceb8e3b99eb5bbd1d70a33c8fe4fe0022decc486c2d6eba84c9417beff0ddc3cb29176bdd89c7351ac9c51c3414961143ca4718f6add449ef6eefabb039eaa5889c9998c8eae5274003acf4f849b78741935ba.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="North Macedonia" tvg-logo="https://i.imgur.com/JWHcGMX.png",M»Net
+https://go.skym3u.dev/live/0dd0/93a6123bece51025b371d3f964ec1c2dd94f33c629beb25082fb0d6af04cfb2cb41ceded8feb60f3b865b9d91aa842b98d07ee312d715b68dd458d68ce57.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="North Macedonia" tvg-logo="https://i.imgur.com/q3DV2gP.png",M»Net Sport
+https://go.skym3u.dev/live/0dd0/935663c1c490d8cbb57f1a6905ca1b78853ed0cebb7bcac8ecc7c794337898a57473ca62000823ee412ea08e8fdf16ca8222f472d1bbdcdc402b6d23c1f59d5d00c65a8a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="North Macedonia" tvg-logo="https://i.imgur.com/O26HEyC.png",M»Net Info
+https://go.skym3u.dev/live/0dd0/9323114a31796db93924c4db80ce10fbbbe8d9b11c05fc946868980c392f28b409d2a8c80c0f91bd8b5480a7c1a1004febe2f75a512b404cd7b7f7a93691c56e8d90af.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="North Macedonia" tvg-logo="https://i.imgur.com/yb3xjOZ.png",Хуго 2
+https://go.skym3u.dev/live/0dd0/9319449d6b9c4b29e1905c04ac7abc5c3fb0de935758ed50f25cffe6fb3d310cdae04bdea8bb1c07925d45b8c1aa348046577bdc48c14dd429081bc14484adc46a15f8fee54ab67d25b1190eb00c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="North Macedonia" tvg-logo="https://i.imgur.com/vkGFSl8.png",Folk Club TV
+https://go.skym3u.dev/live/0dd0/93b798f7de0fd5dfa346db10ceb24be7a6322079003afc83047767edef7170e7bfec50b610c6999885f6c3be2ca2f9a6b7183e1da825be656265d90fc4871ea94e653d745001b3fbd4844a421ff1.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="North Macedonia" tvg-logo="https://i.imgur.com/K7BSjqY.png",INTV
+https://go.skym3u.dev/live/0dd0/93b51a2a1aedcbdaa511d7f68ffd145772e207b1b2b2f673ba13cc74f3e8bba491b49871669d85fb47980afbe1be9453b12f36cdb9e519c03807ff6fb1be762043cb8f5dd2d12c8802.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Russia" tvg-logo="https://i.imgur.com/c0L0ncA.png",Звезда
+https://go.skym3u.dev/live/0dd0/931cd0b46245efb5acb84f020bdb76b4ffb932634cf55aef7d0ea2d6830bd6f249c387b5c9f48b6504ba215b2f2d45967488bf7e157ba4a8e64fc3009f353b63d0d392bcae39d37384ee9de5e58fa47104843fb14fec1f0e6c66a642.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Russia" tvg-logo="https://i.imgur.com/L2slsbG.png",Мир
+https://go.skym3u.dev/live/0dd0/93cddaee5f86c10daa85fe1ccbd5daa0dfc16c1967c0ff268541b1422ff152a313861519e4e06666878138110278a8b9b891a3338beae6724394d4d176213c6f28f47a209b4673cd768ace0190d0431279fd5c03336a72c8afb47c467dcbcb8a6d1aa20daa.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Russia" tvg-logo="https://i.imgur.com/EEirvyx.png",Белгород 24
+https://go.skym3u.dev/live/0dd0/93d4b17692859b784171b5d35d46a22ac4875ab0e95aba6faad7942570ac722552dc2457609118b8e16103481b07445acc9f21ab4e89940a0025da7ee8eb8c87ea19b122f81a4d3413ac9f48f5ae921d51.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Russia" tvg-logo="https://i.imgur.com/zKH1b5k.png",Ветта 24
+https://go.skym3u.dev/live/0dd0/93b7544c54d43c88f922abc2b5a7d12e4d27fe1af7d0465b3200a11f54aafce193d00e67465f7106a868e0d38b21298b0c1893acab9605c50da553f6d6f1a364b4c2f0f4a06858e62f5a51b15345354e66d13bb4c4cbae283c42d4.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Russia" tvg-logo="https://i.imgur.com/9WcnjQN.png",Астрахан 24
+https://go.skym3u.dev/live/0dd0/93b0c9649cb9b3319da32d2176a8735fe2f4c19ae70c1315deedf075e6da09b5d3624bd0612ed45c9c880ebac81ab4a022099ced970899407b6000405966eaf3fa4ad4aee5e207da7fc04e240083b3eebaa6f3b429.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Russia" tvg-logo="https://i.imgur.com/CCNAg7R.png",Мир Белогорья
+https://go.skym3u.dev/live/0dd0/9336e9de68ae14370688d197daee10160212f02e8b9c54aeafdcf47c804bb8ced45168d7d2584a5afa151cf472d49cb2fd298704ddd98442b2a4219ca9889ab96efb0e450f527ad6f183f60743bfede9.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Saudi Arabia" tvg-logo="https://i.imgur.com/GRQTndk.png",Al Saudiya
+https://go.skym3u.dev/live/0dd0/93e919076bcc9326616f5fbee66e0cc84d1072142ee59bd39cf10f8397b66a6092aa6b4390a8364871184efe91eb6edcb1476e2d943227013fc15e063a618825d851d63330afcaa7a3f46dd71810f295155596b48f5c3612aa60b81d39fc43b962b3cf3a3dbe2211400967323c09e4ef62ba9e3bb37ef33e266dd51271f7e1bb2934005c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Saudi Arabia" tvg-logo="https://i.imgur.com/WcRlHQm.png",Al Ekhbariya
+https://go.skym3u.dev/live/0dd0/9379d5440b4a46c77a195745c5113af7ae1b3ee4fea181a0b3bb6eb543f570ec80b458bca7a6a9d230c1d42a040f1c88b88538343b165a08599af4299768e68586604d2a75176013c844e4ac0080f5d55f1fb033dc21cdebada3453dcda320404e92abd0e02e23bb42eddd79fe8e9bafb6cd0e41a8e3c7cddc1fb19d2f2be60caccb47d19e9fbf.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Saudi Arabia" tvg-logo="https://i.imgur.com/sEOjApe.png",Al Saudiya Alaan
+https://go.skym3u.dev/live/0dd0/933f6043670ef77268a523a64b182dc86f68c60fb82246126cb47803ad54cb423469d860602463989693e5b6af83ba8728b6628a30da197368e172bdbf926660a9fe2f6d63c70a7caba3c865be03dc5c128abc63155010d56fc7495d3139c9df538c77a9ce49b34a0907300bf7a8dea86a1cb0697e1143e7f0f221c69500f53223d704.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Saudi Arabia" tvg-logo="https://i.imgur.com/9JSQglj.png",SBC Saudi Arabia
+https://go.skym3u.dev/live/0dd0/939411ae51768c5fc6222d03753fa068ac68e53894aeb083233a12d90d71dcbf05d68d0beb71ae566858ae9a4c0539f4f15b12af1fa26f6961848b28bb33a36fd316a98ce9ffe52bb179fac2d59166de1c3fc0622400785bf2aaa8b65679756338c47cd5b4333fb8a6b69f5e4b3899f27a4662fdeb91051b925ce51acbc54b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Slovakia" tvg-logo="https://i.imgur.com/W82dwzf.png",Senzi
+https://go.skym3u.dev/live/0dd0/93b891e475fe8b50f9d93403a4e80c22e92097e39ce18d0e34d9c1ededf4bf72cc30238e37c4e14495e1ae3ac351adef37ff476382f19f257f2d9492979b0d57823c404808b7737e9e2253359f15.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Spain" tvg-logo="https://pbs.twimg.com/profile_images/1321367703731523584/bNMmbetI_200x200.jpg",Negocios
+https://go.skym3u.dev/live/0dd0/93c745e1951e65b06fd60a77d1c260329cb11c0925724b4bedd68ae300f122cc1f7fa4ca329fb94bc44550c2f6d2efbf59cc595eedaa8925b5eed9abea5f24dbb3f35688592a801f331419e4a55de5ca2bb420f4fddb.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sweden" tvg-logo="https://i.imgur.com/8EjMSr7.png",Expressen TV
+https://go.skym3u.dev/live/0dd0/93cf6b874b072044142347885107afad2a7475b4e8633cdcc756f9ca3f7bf0bda84dbffa320c4b031718a6c8b79748d5043b2581ae339ad5d17b4e7b5174949fec3e829c19e071690ea5561b4070e38527c40a1ba4529cb0d14ed11191c9b6874c6f4059b1e497743bf89617894166b6b2aa4ba522cf.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sweden" tvg-logo="https://i.imgur.com/zApTDWn.png",Di TV
+https://go.skym3u.dev/live/0dd0/937eabf454073b9cf938b861520439bbc47ef87ee1bcb411bb518d578eec2275289d574715dfb4ace9a110023b552d3c4c3f9dec70c6c651c965f59b6b4cdd55b86e123c409da273f3cb7cf0dcd3543df5250f91ed02f108018bb415bd9c9168762432db7d920a29169ba74561c7a8c163f60c7fef59.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sweden" tvg-logo="https://i.imgur.com/8uT0p3q.jpg",Sundskanalen
+https://go.skym3u.dev/live/0dd0/933bd175aa5273321d264942b94fdb1cd60afa5740c9196a32641f267e57587e15a9b12d24bc649f73bb4e639f92e6eb29c4befc5e2e51f62554ed5b4ac87ceab5dc72a06ae014a8997615d475792dfa.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Switzerland" tvg-logo="https://i.imgur.com/zm2ruqz.png",Teleticino
+https://go.skym3u.dev/live/0dd0/93e65a8d38daaf16bdf8b5a8aed8c80801aaa27fd6481d3b91dd60a93518e2c6c7b5bd9956129e99a7b99179612480e4245050a82bed8b287a8b06f8a4306cfba60dc93f300fcebe1885476930bb5f0ebccf.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="UK" tvg-logo="https://i.imgur.com/vrcbnBv.png",S4C Ⓖ
+https://go.skym3u.dev/live/0dd0/9357c859fbb95d9f171033d0402b22f8252dcd9615a2fdce50ea533112fa894508c4fcb133e3b82df8141c44747b67ba87d05d2f4ad50c463c6654d127feeae2b4b3cdb707bde53f289cdbd09bc47d81391714878486c93e975c57d5e07a56f552712737ff5a666170edbae9e536f0.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="UK" tvg-logo="https://i.imgur.com/fk5rEje.png",TJC
+https://go.skym3u.dev/live/0dd0/9388358039997912b3ec8d5b6d0db9285553e65840c8f53ffded1274d7e1672e4a0cfa5fa65599414ae2dd977eb75418e5209fab2fd75189dee37edbdf82802dc795e17df2916ae0b831334a9fb8227c94cd0786c4ecef1fe822e3817f62add989ab893f79c70f4bce6f04fab4f9b6c1e5.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="UK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/67cfa9368d2d135744732a3aed3baecb3fadcf13/countries/international/arirang-int.png",Arirang World
+https://go.skym3u.dev/live/0dd0/93f02bebb1e4e6121b7df64cfe0f654db2a1c20ec322701372702bc9c6ba541cee6fef8ab38292488528f3dbac8e18ba3f23a70f6c5f1e9158388a02c5e53ca4c28b7ed027f5c42538947c5298887e4e81b63c31ee8d09500f5ee40a4fbed15bd07eb869bf73a21f4223924dcf36a968e2c8a9a0a26bf0bbc732f5f5718a0c4fb3ca.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="UK" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcws-epg.png",BBC World Service
+https://go.skym3u.dev/live/0dd0/93fcb18179e9967fd9008ff6b27d26af247de7bc2fabe3837ee230b7936f628bfdb4298b6ed7152fb455605ebdd566cd409bda7771b8ac7c15a56ac8ddce0cc8dbb47f862ab1de0e0ca90c9c895acb141aba54d98163d5e8773e0b9869cfabcbe522cee5a407a8d4f37afb868042d0c5b0fb0ba0249285d156fc58b883189cbc68585894d7f35c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="UK" tvg-logo="https://i.imgur.com/qiCCX5X.png",Now 70s
+https://go.skym3u.dev/live/0dd0/93ff9d886ebdb85180410c5ef16ceab739b5a90385bee0c164c2aa3baca581d97af15aed2fca00deae13d75dfd398f714b285631c2eaa8d2de4c8cc5a7e0ff5afa9584b83d08cde22403f34bfea70ffe5bd2901f980a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="UK" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/89/NOW_Rock_logo.png",Now Rock
+https://go.skym3u.dev/live/0dd0/9306082b03db768e3a614a1e9f994e6e91029547b3b1aa0176e521252a4579f56c112d68e831f050609d74379204ae5e11432c6373fe6a49a625769fca518bf8d01451322f8a0f15a8c1ed4430351f59abd67524abfc.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Ukraine" tvg-logo="https://i.imgur.com/16IhU0M.png",Suspilne Sport
+https://go.skym3u.dev/live/0dd0/93494a337dc5db40b00475e1a7368a740bc96946b1a6631a9d4b838e8232da3db721c59317ce08d491fda246c89e9e31f1ddc6e726c122a8447cd99b1b8347f25fa33b8747e238a786a0a6ec31d5f81dca7b30496ef5949108c32cb54e23b06271a89342b1abe8e7ede092f9.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Ukraine" tvg-logo="https://i.imgur.com/J4zlRGv.png",ICTV2
+https://go.skym3u.dev/live/0dd0/93f84b4abeacbe3a647549cd3563da86f41fb18b21bef9d77a62f36cdad5ea0356d6eb301f1ef2ef248fcc9e26702dc56d8cacad3f4c7d6e1244cf86f9b497ed09ca40f43d0cc9fc862e129e62a3bda883f0e3c8b7ab3b175b40f1d6a2e3085b93343d52188e28993a1031df.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Ukraine" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7a/ICTV_Serialy_%282024%29.png",ICTV Serialy
+https://go.skym3u.dev/live/0dd0/931d281b9057940cca3b761d84a628bc64adddd4d3c73413f2bd443a01f4a3ec6a4aff0fee293137fbb0183ce08090f9f24f44a15fbdceec3bb195a666bac204517838b9b175d1ca3c026033f4d65a9befd41745aaa6ec22779d5851615f4c2ced7f839544a0259d89becb7a.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Ukraine" tvg-logo="https://i.imgur.com/CHDcfrT.png",XSport Ⓢ
+https://go.skym3u.dev/live/0dd0/9370ad31630a7612faa5bcf26065562ba55cbf94379cec792a68375c59fc0ddcc8a7cb5f6d8a256afd180bf7b5476a7948bfba2771ed6b22878778ba1cd640213ba9bd329e2f8a677a7d5c7f0f67dfa6d870f8c97dbccf69ba3f3032cf72f12901ba0ca09c9a85e2e55674ff.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Ukraine" tvg-logo="https://i.imgur.com/nMHd9FK.png",Суспільне Дніпро
+https://go.skym3u.dev/live/0dd0/93e4e295149d903e52eeaaf71e8b7900c577c08c526d8ee7ac728e66b6ce11b91472dc01f3dbf816c6cdd3fc014de30e6c1b02d9c37c9113edbc5a39e2ad7fca05de417cf43e3a22b303deb43ee81c217e472d95169d45387810964f2dfaf3fc9ac864c6e836d6b02a6cd408.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Ukraine" tvg-logo="https://i.imgur.com/lCv1Xaq.png",Суспільне Житомир Ⓢ
+https://go.skym3u.dev/live/0dd0/93c4e311aed02155fa3cce71e75eff0eba9913819e963bc383eba26c31753172d4cc2922d70e70715e35b0d60403dfa05bdf08e232d90d0c8cf3279b5d7e91077a96f3210c94eedb6bdb0dade07b1e227e1561bf58150797a9cf149b4e6a8d4bc121573dfe8eea32ed71e88f.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Ukraine" tvg-logo="https://i.imgur.com/giTdUK9.png",Суспільне Одеса Ⓢ
+https://go.skym3u.dev/live/0dd0/9361db0c48b5eb2d56021836f11a58925f5d63fb7d5e51f51411e7ad4b43d76a63806a47445dae168ee13afe180d23250536886f692f0038cfb200d8ff0851dafa3cb7040f332f5889c771badd6b51d191e7d0b04bbfd099dd97a81ddd9ee70d447ef48d829f9a406db4689c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Ukraine" tvg-logo="https://i.imgur.com/U5GQiUz.png",Суспільне Суми Ⓢ
+https://go.skym3u.dev/live/0dd0/93992926c03ca3bda8162a1caf2cfe7f8e64a62b2a6d13aa5fc00f18b4505d22730a648f3c87a784f0906dfa88b79a64ad76a15738006b09f5e7291b2e5c7d3ac1e6fc824146e885a1aea7e0d8d355fd9068cc1eb935a1860fa8b07d97e7fa8f58494c3080813d8aa4f37951.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Ukraine" tvg-logo="https://i.imgur.com/uoTcTbU.png",Суспільне Хмельницький Ⓢ
+https://go.skym3u.dev/live/0dd0/93443dd6c43e1a5de16af25e8440033c97094404e5d5f0efee30e88c987bd023ce754ba1daab26f63bcc11f79e015c4fa3473ff0492ee25d4fd101f63f8e2e03d822f4df6839543b6cfe644d3d85c054aa1edc6c623f39ee6b24b001c5b9af694b92c8acdda72a89a7d30ac0.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Ukraine" tvg-logo="https://i.imgur.com/mzYRGp2.png",Суспільне Чернівці Ⓢ
+https://go.skym3u.dev/live/0dd0/934adba63f715a86159500dc2a2f1d017b13ef7091de937e456f735122a3d7f992429be49319deaeb4f54e7c0f1f3868d11a98252f784b99f6c99bed5f7df1ff858aad7e00b9bb45ed9600c00d41f05bf77983a527d88333379b99dc3a191b68697ba42e9cced6066f7e747b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Ukraine" tvg-logo="https://i.imgur.com/zzYJr87.png",Суспільне Kropyvnytskyi
+https://go.skym3u.dev/live/0dd0/9384a7d81d7a01ec8c030495d3e20ee23f73540040368624afef26bb18bec4aa57bede7c1998ff41bf231beb939d1dab70b2ed5418879bbe3dd21db08f77226e6f35d8bbc2053b3191d69d1a76137e9c01e145bd98c08b28d5e408d3aa42e668d7527dbd9ff3655462f72df9.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Ukraine" tvg-logo="https://i.imgur.com/rxXyCY7.png",Суспільне Тернопіль
+https://go.skym3u.dev/live/0dd0/9396e5c1592609a6143345ac19d41c76159338ff821b6433793cb50764cf3b2f852c0679ca02de453d5b454e6460ed558e7a3cd936a9f96594f80141969ce111ee6597b1753878578a9a44ff12bdb28863a0e9050fcaf6103d0c26c0c72a6b5f67c6f0db6f81ded390c97ca4.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Ukraine" tvg-logo="https://i.imgur.com/WBChVXj.png",Суспільне Чернігів
+https://go.skym3u.dev/live/0dd0/9338a5f028dbc9044fc11adea0756491b3ec54dde09e3eab06f9f8bd3cbd8f13dcb4ddde554ef0f30e1e2d2b98d99712cb189c38792ebf981936b4949eb0bf348da3166d3c22db13d9b31238918749c00b97a7d83ed91a979f14c1de3c36dadcc8cd8f3af748adbe424c567f.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Ukraine" tvg-logo="https://i.imgur.com/mbPTVh1.png",Дніпро TV
+https://go.skym3u.dev/live/0dd0/9354ae310eb4006b8ea8df2988c8bc12a021e80b57ba7947cc13a261e77ae5ecd063a00e30492ec4d9bad6feedf4fbc01d93cebb2fdd6ae34e0daa812cf20c24d31c9f95872712c518fd603a08c48a4ae9d6581d.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Ukraine" tvg-logo="https://pbs.twimg.com/profile_images/1498285886714298374/EMSJzC-0_400x400.jpg",24 Kanal
+https://go.skym3u.dev/live/0dd0/93bfeac32bc35a0850dddb473b199205c2d751891ccbc67ba5fcfe9156baff6514015c0ecad2970ed25e90aaf0c540d3312932dc8f016fe3133a4311cfbac3345e20b30330874ace3ddae32cdf05f5a04324dd7c3c9b35f0cb11011be7db5a0ea265934b9be1b631.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Ukraine" tvg-logo="https://i.imgur.com/XiXwr5h.png",CK 1
+https://go.skym3u.dev/live/0dd0/93da0f7b63bd55015a0ef070f6fd618822e9c1244f8b640720f1ff76fea210ad747756244ecbb19ad6d37c8352d44330e738e9f404bd95fa95721e3eef7f87511f510426342000d633dfd58620c2d43a51cc5f96f1db3f69829c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Ukraine" tvg-logo="https://i.imgur.com/NZdT9yJ.png",ITV
+https://go.skym3u.dev/live/0dd0/93d0ffe377bc49d010c2329fc439a28141e4f9abc714560aae841d45ccbf529a24f1c7e3e6f97573bff148cf6683686c3a387134ac4b12f977ac7aaec5428835a2a45fd27e626a99eff4176a94d7c1f8f5d2b735.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Ukraine" tvg-logo="https://www.ntktv.ua/bitrix/templates/ntk_copy/images/logo.png",NTK TV
+https://go.skym3u.dev/live/0dd0/93479cb79474441a1ef6f467c91cab3073c80cf97ed5e42df5c2f1e7554d581bd24f04cf20eb59e9779d8597f09ac665e2bdcf068cc8f8f396083cebd5a3af9b7100.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="United Arab Emirates" tvg-logo="https://i.imgur.com/BcXASJp.png",MBC 4
+https://go.skym3u.dev/live/0dd0/93172c20d36e17fad7c631502f00fd63b00e2a58fc0cdaf5c82ab4bcdc705be5c7ee76d83de61166a96c2065506203e7467b0f14d2d816cc223731d54752c74426f2462042450501f97c3d1511520eed6b50f3070b6ea6c2a9364884a5ddd9e0169b8fd4f973d506a9455d91b2a000f793f607032f1b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="USA" tvg-logo="https://i.imgur.com/rmyfoOI.png",NASA TV Media
+https://go.skym3u.dev/live/0dd0/933fa35bc55c2e377c6cf9aefff679da5e851df87cf52abe1061bbfc35ca16d404fa5c2f315c08e24d198f35f428c1b8ad6b0937027aaa758ec533c64419b03bfad3553ae1f8cb401a85232ead6b5d6807e93ba0a027c33bfdfe67afef0c75e34721.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="USA" tvg-logo="http://media.boni-records.com/logo.png",Music Channel
+https://go.skym3u.dev/live/0dd0/933a2152730ad1980617ff394d73479040f90b11686313057316d698c48c24172c5e349ac55650a98057bcd25462c9ae1072558608645f273e45d7b15347818496dd9343c5.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="News (AR)" tvg-logo="https://i.imgur.com/A1xzjOI.png",DW العربية
+https://go.skym3u.dev/live/0dd0/938f2488803b7168aab751977cfba691a0874f066bc70894c9c83b699e121e18bbf7aed4b9777596ac8f8b772efc37f483c7954877395880ae15b448a8eda1922708737c09096a74b289027bc1bb52ef57118979c9ea2581b3f22c50c862bd09e6b11e659fbe30d68b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="News (AR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/512px-Russia-today-logo.svg.png",RT العربية
+https://go.skym3u.dev/live/0dd0/93ad29e1f844abc060e7ad7dc619399a356f49da2f0a5f14c43cd5d05ed518ab4e83e6b49f57a14c12e7d22a5af0b654946790e98d334038edeeccfb50f27680b7d31d9784d51f5ecfc3a54c5b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cbs-news-us.png",CBS News
+https://go.skym3u.dev/live/0dd0/93b592cd422ee839005efbcfac25018c897720840f0dc3889ee6aa4255f8f5e5ebbc0b6c1388f1672fbd90c4c91c7e3dfafa7f7431e5e670239f693ab9f20f3736ffdc64a4d029d7c5d28814c9adf1f2c0376085ad65b9cac9bbd5c414c79575f1159ca753306e.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="News" tvg-logo="https://i.imgur.com/UfN6aAi.png",Scripps News
+https://go.skym3u.dev/live/0dd0/93d8fd800ef854054d1ed4bdbbcd90e559128df636772227c92b393aef37c4101bca2a758afc06826b20fc236f1765182cdeaa0c160d5b65802fe6e8d03e1b135ad8863edaa0ee02d85ab230b18a9832ced39d91360ee4c3b4f924416abe96b189b3f5ce3f.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Business" tvg-logo="https://i.imgur.com/43oHsHL.png",Yahoo! Finance
+https://go.skym3u.dev/live/0dd0/930c9d92c550e717f131aa102871459bb1d7d75fc614e60d7c422b849cad93b99353700d18d735d5c4d30e39e0ba975b1aae0bcb4f580958d0c0a2fc769fbd7ab9490a315dd2266f1529c629fc1c1a6b.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="News (ES)" tvg-logo="https://i.imgur.com/A1xzjOI.png",DW Español Ⓢ
+https://go.skym3u.dev/live/0dd0/931c390b9cb4342ef25cc9ed1168ff1673340c5ebd05761371a32da6c97758447380b8bce60d184e28adf0d6afa510227aaa505e9f6bfffd8f1372a8a39c6facaa34b52074654ac583badb10930e4fada9ede59f3fbc78e1bd119aebd2d50da192b207ded4a5b6bfe3d9f21e3fb4389d55fb4262505e14a472c817.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="News (ES)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/512px-Russia-today-logo.svg.png",RT Español Ⓖ
+https://go.skym3u.dev/live/0dd0/93bca81c5ca04af4b6072d48b5a09808f3463d6452a03708f733b57470670d5e1726579f702be8c28b11b3dfbed0e6db9a0f6896f892059129d8d7d66e6a46f86a45d556a27305cd4e9fb1fb.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="VOD Italy" tvg-logo="https://i.imgur.com/WW0lNk1.png",Sport2U
+https://go.skym3u.dev/live/0dd0/93cda1b10f8ffee0a4e439bd76c9b90d8f69217930f1ce78a653a0aba11a40b3c7cf8aa743f7a1b1913f72123c397bb8e88999c464a02535cad137476b13b3532f953957e6e579c6d46bc95b427bf35e8ec3acb8067c433cade5f857efdab0818d4edc.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrZBygzDovVY_wCvtTy8J8SQogo6-QPwfmGThA4vBFcWXFqXLpCNpQuaG7&s=10",PSL + IPL
+https://go.skym3u.dev/live/0dd0/9317276befe1a91d7bd4b1dcea43c170dd15660b39ae14e6c826e9e951727494a7dfbc518066d54c695e2dcc51d5caefdd0ca28d378f7c76a9d35b60328b87eaf89dfb2690797ba9f88521.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Drama" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRVFdWp9xwlb_aBt92V8P8V52hyphenhyphen0Kn2Qz8ge4cbaijlKQdH86RXexTJrvskKsSVMrLbDaLsRwFSK7VdFzdYd9u2FhdHs6o3erPlx9NehopiqcH2tK9ApMNlavhZYLVx2WhpUhpm0efu4OxgVDTYTIZeBi59t5bK9kJHEKtfgoSzC2lNVABB2TMvbiB1w/s600/Nur_20251219_134007_0000.png",G-Series
+https://go.skym3u.dev/live/0dd0/931f5229311982890e11de8491c094c584bdf33a205754410be925b457cfd8a22f65d8dc12fc1ec7c1c92b8fc2cdaa6df3ce11ee239da1340d06317902b583b27abf3d7c6ebc1f7923c58808989c.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Drama" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLCSvEmAvqf0bXOPUrlifqT-jejbZcRnqHlfPvhBTvYGxMy1mbIr527uZz5qKJyMcDt8RyH8z_3zrNNcS80bs_IDGl2SvsxQfaKVjk7L55blRjuI5z-koVFxYccyYpU1ZnHDH9dmAASP227AADBF9RrnzXyL1C83gOmExVccG-xBnqIzaOwokZTuKGhw/s1080/1000021570.png",Enter10 Bangla
+https://go.skym3u.dev/live/0dd0/93d4dd163bbb34d1e43e7cc311b4892c5e0be43e58e5540d20756d3287d7d2b1cd6f243d3adb128810fd9236806a1a2c2dfdd8c5dfcd92f9fad5da508ffbf29b8dcae06cc863a93785dd61f2a5c77a1a55cf9e75a9f5f51368928f77a7419ba8b43ebe6951c3a77885b764bcc8de67.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="News" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGJOztLT5WkBg74RKeGxLfWmZTshn-qUNXH7gbOVVFxEzn9XwedHF1g-EvzihVOLf3A7SHmWnP5hlVCkPFeMCr0UKkP5fqHP6fGVBHa0Lqn7RIiM6X4FqeXxTRSlwq24-r7Oh9eDrxlp9g0M6iTsIeFIsWJ3Cpro9ldGGAa5ci6DbY2NCFTCMoNrqZXg/s1080/1000057638.png",NDTV 24x7
+https://go.skym3u.dev/live/0dd0/938bcc3e5f4180662d8908b9f86992f91bccd30f7e838be14d09e75dd37ebac6def64532533e57739302c0877f9730c6893c152b6bbd8388a807838e419a3e17f8b18817e0b666d95e100efe62ba58be0b6a644180499b312cd3de845786444aabdcdf527dca893dd7d80747ff95e533aead67d1fe4f.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Islamic" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCyGvtaPRQNOAgb4Br064UbVmhRJ8XLqSYpErsUCZlN3_pb3lti2hrw1ebo3HlLWwhNg-JFeBeKc9DCOUJUlBKJeEk3KnlcP3oCoHfClqXdb2FPjak-0KvYSsxeEzYpocTpMO448SS6ppF2zYgBKFpA4vX0wYdI94FNBWjMcfO0s5BGDVEzqaXx0hxhQ/s600/Nur_20251226_221642_0000.png",Azan TV
+https://go.skym3u.dev/live/0dd0/93069672a64302581cffb6d1db5f9088865da54bac8223999abac8848037c2c58274db9c106b6911c63401bba7929e7907d7a9b3f8c08ea134cd3c888df0824e415896ef63c73496fd1288fb42cde2bcf1cbd0fc86.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Movies" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbgpw72MKf3E9wwUk9Srd4tQCL9-XewjnciT9uU03Jw1gGGE7DVniLi0vTwjnNZIRJPym7b8g9_u_qlO8Umncu3YgGBcQUICkc-ZkeqLDLwaeafP6nk2lK1h5OrQwVrQSPDYJXdOEMfPoIuBmonZYyzNFqGGehvHSed8_RN49jzxZ8QvnKTwneteBNVQ/s600/Nur_20251107_002149_0000.png",Action Hollywood Movies
+https://go.skym3u.dev/live/0dd0/93cc9dd38896ea635bf8041ec704a5630141fcba9555fd13858ec1cc752cda05f2aee22d04aa2be913e1b803b591c82e03e9b6c24be755e8a8383b7a3819a710ec3113cc82656511966e9e468aa5890101f78235b1f64fd0ebf2d76d6e69992045870840126aadc8bd3e2c095adc07ece9d9c528b631954e591e9f4549a9142e8b02a809588571194ca38af0b582f48c1c691164333b46dbbb077120e9493d0056267a0166d7fad7747131634c09723f.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Music" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_IrD_brxSAg_Uv2jF_QExvP6hTBfFkb1ftKCBz7kMQo49Tm1Q_RE6tRB8ZbEhdlzj_Mn_zx7rTeJBCe9XouPyqzW7Ph9sL3gip08X-6heLfBcSWZw3OcxGFvNykE3vDGaaRrjHSE9sufcSv3IPJnT1dwjXPQjA0jAaAD_AS2WlGgox8rcCi1i5txz/s600/Nur_20251104_202724_0000.png",YRF Music
+https://go.skym3u.dev/live/0dd0/937e0897d465eb14198bbaf1a9ebaa45713da7fa34923801cf403d89c13b2ea4d86d3463241ef12e9bd5b35776dd58f1181fe546f2440c5ffe110a092643c98ca7483f4f0509761aa99fe253fdedf76682fe9f5a14d7c42ce2880e52a97186fa01c47a30bd6bbe468c481c7c2d23ef6e57bfbbc06f134fd8.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Sports" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIrYIZ_ikoVf53Qy0W15x4R_7pAhLBz-evNTXx7pP8pgrUwyifH6IQiD3juwyCKhwP9itQ3DRuTJMQKY-j_14JSXoo8a8lwAOUUaqk6mJYG-ln7MqPhYzhszfvrf-IoJ23AGNt4Vic_PpK_o6gXvr4YAD1Bd4ob-TwzO_e0Nj1-e7JfYQqivhDMbwC3A/s1080/1000059179.png",RealMadrid TV
+https://go.skym3u.dev/live/0dd0/93a680fc823110d24b87f986fbb476ea5d6a3a49ddd2369aeaf257d22ac97d892b74a106faee9ff10c0b80fdff3c8c2c99daf33ac1184a6fa669cb7ea2405350da61a67fdf6e66eef55e444bac2872c6253368dc3dd24be8ef98356dc0e19677b2a147.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://www.jagobd.com/wp-content/uploads/2025/06/ASH-TV.jpg",ASH TV
+https://go.skym3u.dev/live/0dd0/9338df2b9aa0b0684abe982d034c2088a95d84acef44fdf2f8891c795cf188d6e001d4644dd602127fd4ccd36bd59071705266f84d2c00fb65fff5c148bcf00849858225163da16b1239ccf65eb6a10e992d9731ff7d60df2acec7ef.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/08/chsbd.jpg",CHANNEL S
+https://go.skym3u.dev/live/0dd0/937bda23353f4c81aeef2e7b760548d53c013cf7cc75491fa5942a5ff881c709647cab2f7bc3abfd0a43a1dc35c1ea8240e1e6d1d174b90ddcb48bc4ebed52436d50b0fe0dc361cbaefb73b26c49228ab79a847905ac1433ff110987.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://www.deshitv.com/images//bangla_logo/DeshTV24-BanglaLogo.png",Deshi Tv
+https://go.skym3u.dev/live/0dd0/93ff833ed018c40e0cf4fcb3b1ad0ab49595966e6cafc4e3297896e12b8165d47c689b8b500b33c4b51b2be0826009f26f4fcf91a309fb701aede5c48ef91e50de253f5950dfc3a67979c19c560f60930e386d236c07.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/08/pran-RFL.png",Jago News 24
+https://go.skym3u.dev/live/0dd0/931dacb88cb0ac6a3f48e69ec66a32a6a7aa536cb894f94ba83b97fe5d244135526c8114cfb6417f61e31e39315e56071f2f05f1df1d80a00a5e83af5a5e7ffd53a918d45568228ecdd7bf22b8bad89a8798d710efb870150919c6470cf8.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="India" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/ABP_Ananda_logo.svg/330px-ABP_Ananda_logo.svg.png",ABP Ananda
+https://go.skym3u.dev/live/0dd0/9380360964d9063afe5787b1dc653158beb9d54d2bfbcd917d1cf1e2d59eb309135367f2548b4023d858808f7fff80c40bcdb742447b49bd6f27d0779e1fdf4216e7704333d233235b99e782251ae22c684cb501781d74fc5b429960967a474d9d59d64bec5f0136e3378c6727e9dbc807169550def420e124.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="India" tvg-logo="https://i.imgur.com/RHly9gC.png",DD Bangla
+https://go.skym3u.dev/live/0dd0/935990818a64da422c5885e7bcd9255e0b80116ffa8fa8d5ae6d26bf3208e7aa42f26c36b3ae7c78a4d808c94b8b6b174367e89ae74a20ef70031ab12371a48812270295906c6cfa702b1ba247661c194c0d23382bff05f53af00d1af131e2935246e11184a8f2af84d9d7d0b60432b93687174589.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="India" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2a/Ddnational2023.png",DD National
+https://go.skym3u.dev/live/0dd0/93f09fd8b3661389a6d38435a328ef53cf1e7cf442d81473a92b789f89b9115fec0d90f694ad1c0a1cd7d1bd8972c2a7b01a483b23d3985e247f1b5c2b09955f0d5a81b5f663c432539acb185fe8dabf96b1d3f1528a51e132bc9ed9ad59ce54d6d8055fade1c1fc01eb51e8c5c301ec737f469772.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="India" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/News18_Bangla_logo.jpeg",News18 Bangla
+https://go.skym3u.dev/live/0dd0/938052ab289f5e5ee4ac4e8dd306e7da8c2cff2a4c77589f83d303826aa4c070484861e4b97c5546baede1e53ed6eca59f4de58556f3666ee152aff3c6536bfea38d74530353c2d5381b43ebabbae89ea48c7703553ded97de76f939616a0cad98ae02a66090147af35444dec74d5acf6d39f039.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="India" tvg-logo="https://i.ibb.co/yBYRgLt/20240813-063955.png",RONGEEN TV
+https://go.skym3u.dev/live/0dd0/939a1f2e76e2a9d3b316df10770bb52cd6db49781b03ebd94f7d9164eeaccd2de815f81052f6410dad200fe1c08e4f27bacc3ab325314e8db2d0b82a8ffbd17e21e5fc4834cff1f019934b29f77fb878b3a47902133a05eacb236a177592022e230e3a96.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="India" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a2/Zee_Bihar_Jharkhand_2025_Logo.png",Z Bihar
+https://go.skym3u.dev/live/0dd0/938770a1ff474ee09d0db8c767cc7401b0187bbb48c3aaff27a794bf7cde2b81bfc400ae9ce69b5659dc28b27402538e35f469503bb1b865a93fbb171655b0227e50198da51e971c3cd506b7a4c1ffd653ddee690f9ecaa26335898d8fec82a667bc2f8a26cfb86154d1a5c9a5538e6b94697c2a10aeb6ea.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="India" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYy4jJoltvhvpRSuk8i6Wm03s40xqEpsla9Q&s",Zee 24 Ghanta
+https://go.skym3u.dev/live/0dd0/93daab3ff05a863e4307ce5eae73cef621df1c34d1a609454d3451803bc9df20921ae8f89524cf22b95b23eefd7f02f5e20eceb99c70d5fb9fb5814ea140b666e85f153e49812fd1a31884befe00f4ef8448e8f613ecc71ca959f1ddf590022402fe8ee0cb2d7f464ed01e5647bdb77671633e91e9f693a57cd64f29.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Music" tvg-logo="https://i.postimg.cc/hPFhzrTG/20250529_121624.png",Yrf Music
+https://go.skym3u.dev/live/0dd0/930bd607ca1f2d9b0d7a930d066b2d6e21c8c99ae10f3f2424838a86546223476d8e00bd971bd5b90696d607fdbd0b54a2c13075ddcd9f4d70dda4bd640cb467df5ad33d32e52d802ef047ad2612030165a0970fa6aedd597cc8b3249b6eba1627f4e465aeb8cd6dee2c70cc7f9f3b4c364e3d3fb2720dcc95331200f3a92797ed443a28db5ee135c9e72a11b93abcc127fc1eacca0b23093c9c6ddb219e53fd4fb681abd3898b4130325b5ca57114dcc23dc44fa2f7c4f8f0e831fc5de1e75482779c61f8503dadfd85082cf377055ef28cc41b24d68c6577ae8eb087105d477b51d5c3095878de20f04844496cf0bd21c63c6cc8d9a8b8641cb0bfda93be2d998c37a829e72eca46b2baaa9da721de70911afea04252b11375f19970591c7ca54a488a62da84aba44327fe43709c806234e639c774296e0224297b7e1276493d7084734382d18f050a2d0d831f9be6bb2613fcf303f62ddb21fd80428392ecb8ebb706136ced1307c48abb89d6b35d0aa8472cca04638ff9ad541a99530d7255ba197c422370a82f05a0d4e75ceaf90e04c84bd19836101725cc3a995dcb1d77354ac22525ef48c9371e656a10fcf36d6dfcc97a513325749ec0dff1d99447e10c7f12598cad2577a415304359440a72b0d070c7b5560ba5ab83676d641d442b5a96691c9ff11fbeffb9aabf9691684f64eee378cdffa0e9eea0f513a411cd949d88d65062b63dfd2ca6c37f200e3ee85c3c86be6320a62c15f92e4280284619799924e4bef32c3d51cf7edf49284fd1d4eaaf660e471fefc8a4474b77ebde7ee4b96070cbbb83385b8f746c1134d4b27f2f31041a9a0d94c4635aeaac06ddb13cdac3559e77f361728c6751b97cad45a9f58ed4caf356c8207342b9f86dc5cb8ffdd41a549e2a5e7f7c8fbd6cce7f155fdefbd255d7451fad2c0bacd2df3805611f87748cbc9525182d881e62ea5029a76e9c983a8f06dbfcc64fc737aa34055b7c46c9cad9f7f0cae8cdbc9dd0efb0255de80eafd435b8f059643fc574a1eb59e38b3e64d7fed66841fdbc047a67631772c6062217dc511b3087685d52d4ecf3549fc6f255758f18feea7e58577cb20dbd11a9d2c8ae4b2cd41133c92ef5960c32b568006c7580cd7c0a4c97840513f28fb3e25bead89de65961cb87aaa5db0a09e76ab96a1515c37a5c03dfb02c5ba8150aec2739d9e33299681182ce603de320623697c7b32629d8ce5ff35c860c3e00fa77e2d4bd9a165e2e025198ae0ee541a0f1d65bffa65b0143a4c0c6df0ce2199441b288c05f6a79b61ffa5e73d39e27494774d8840e650ed93acaeadb2c1272fd10c2df65320f23beee92929f85715c8ad2071e518e310a627a64b9400b69951889686f658ef31538ab129da848d62427e3fa06c65d459c1e44308ab980f91249f6d0d14fe165466d4f0063ace24a7eaec321ca6d17bc1c3035f3de02bb4e0679f9102484142c8e92e5459d0815f75f31cd7cc36b7c07c4c1c8daaeea427ab576.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Kids" tvg-logo="https://i.imgur.com/wtuoS93.png",Knowledge Network
+https://go.skym3u.dev/live/0dd0/93d049a3045b68aa417e9763587373012e3ae1c80c6ad53a765af9d41ee5d67bec46b4d39a2a8b1d000c87ce5c3fce5f41be2d1bea89b2ccf9693e31e66468a9e305c6db3572b72ae066405c98483b2144d4f503b4b169cebd50152b4a32cf8af450463498669cc87fc0f0886a55245d21353844e4c48f.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/PBS_Kids_logo_%282022%29.svg/1200px-PBS_Kids_logo_%282022%29.svg.png",PBS Kids
+https://go.skym3u.dev/live/0dd0/931dd860912ad13f45f4b544d64948eacbeb1b4ecfdfba970374d303381b28e1d0c6179f143774faf2cd5ad3a557fc6e8f58ad39c070bb3e47a3182b077b1854b98f13d0b163a6ea018dda9255e48d58eeed07c2a2af556d63fd80357a74804e71334f094c577ffbb17161.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Islamic" tvg-logo="https://images-na.ssl-images-amazon.com/images/I/71CywdrFaZL.png",Madina Live
+https://go.skym3u.dev/live/0dd0/9371efb055d6a0b9444d3a6239e37fdb041cc62687f00a2e5b230d17d08b0f47c73155e831372b1965d80bdcfb141e937adeb9edd3d1a27fd992a6186032704a0c388d361f0409ea088eeb52900fe432ec8479e49f2952f36a1065cbf6af16cfebe8975bfb48b636b64d.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3f/BBC_Earth.svg",BBC Earth US
+https://go.skym3u.dev/live/0dd0/93a9f61649e41a3933d0cd0a816ff57754375297a4df45c42c7385bbcb06f052a3fcf0651d77766fd2d59b32b6306b89e188898db73f19f64a41e7bb6ef7e6a41139366ac4b64d97db9a909bc4c3b8b80c4d4702cb1c330fac51f0df262ee2a48949c10394c39c5839af2a4b99d02e7b0eea2f04512d9f295b7f0a1f92619ff10743f2af1996.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlCh5kON8yENw9yJfeVtZ-PvFOfbWPyVCFmA&s",Wild Nature
+https://go.skym3u.dev/live/0dd0/93a4a5e5c277cd9727977c72bc805b194fea55027e2ef1e2e308cccf1da87fd6c04b93a760e7a33f47b551a86bc5e093ba7bdc5fe22dea4161de55913885361dc0ee984371e102c6.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://i.imgur.com/xQHQNBz.png",Action Hollywood
+https://go.skym3u.dev/live/0dd0/93d557d6962fa0246e9e56564196a5bd0fcb6084e7928acf86087f58a3af7c5c4a6fc17ff60ef8676596bad0d0b155f6d97651e1ecd2fda465ec9d0fa7fd2564050eba62aaeb53accdd55c50692fcc3248eaaa12c0c5af960e76e3afd1abc5adf240c77f342d11147f383082e5c4679165891f30db620b7f1ffffbe65c447a3a298f2ab9a513adade0dd99f2162b9fc364521cf20e8c5e17311f50e0ac0deffc056338494ab9b1697edbc4c89c868cd33f13785d23eb99f5da0d04cd715a308d4d2f253fab18e7ed3a5c830d8d9d47ec4d0bfa49a5808c0327afa1684aeb3d11622a8a03bfc77d3bde20fe3cfb93a3f003f7287dba3fdf99150c9940808ae0a1db70fc87c3a1cfc4f6e8ffac1298ddbcccc1c4b94907b734d4bc366e6b34bfe42eaeb0b5e5c82957bc79ac8a72bc82fcecdcf16dc508a440e0d00da029f5a40d5160d224a61f31d347077b99f5b47a61cbb11316b0648449ad6c26dd68138b05dff1e30fad5747890756eb5c932c97b100f1c27bb554b3af0012c0e39838a716747f0f0272b1b61f6fad597727752177e01a249a1fe652f6a2890ff068bebfe9e504e9f65d6763ca6209369090a66480ff27243c974c1707053a9f866d06666080f1e4a8f4957e160cb3bb7f886672e95b8837a14841ab5350c99d7323a24a029eb16c6d45868679f5bb03e58ead74da7a02afb54488be62b2750e50c3be1ce3c2c3b8317d046d7610cfe0b5cf836b9e9ccaef2101198d2a7b47a24fceb3dfa62fa2a00dc3af58937792af118bb364337e4d538df9c40d20a7eb4af89c820c2e6b77d2e942211f72cf167c6677093d1089560de2019bd20cce3a5bb8d4b4e4c9c723547ca47fe564ffd892720fa9b6eef49a80b75009b7f29f8025a80792496fe52b51d4f4b4230fdb0a2710012ae401b1dbe7dbbd1f79ce9473b719b809d5e947a2f64b60f3e526305741606d0ff7ec3de215634d2db6f318d54a84fcb85850b1c4ecd28eacb9ee5880d87b78e2eacecc7027ac59c922814009c17d3e9235771756cdb8649642af38da086ad2901121b87859136d94ac71bf25c0a075b4a1e96f1d6f47a94eb59dd404a5a1aff68e0dafded85e6c85302f5ff5665a282c1f649ca272b61fd6b671bd41e40c14b2835d6f92a8a95fd4eb834fbae41a33987378047be69450a55487a42d1a40e4fc5e4479ebc8bc5b8c749b5c93343f8f2bcac01fdb943de20e0dd988dfd2e7f9d491bad3c90e3cb49447f63d3053a6766b21b18cc68157d4b86dd58304bfe62a51bdfa726b6ee9d4b74890f439be9587d6f71427e341f4cfdae367df4fb828ed7e8bfaa0409d8c1b858acdccb549ccd991d8b284108a07241f40aff136317acbc41d5a250b0e1e29b6438fefb9a9870109548d248ddf332d9b0759ff40f8cacad91a011a6c1a11b46008158a5af659b29b766740bdcebef85de30c7fd826c5605806744946f456c13c4caa9c0e9edaa040db756d734437a34b7ac4b20bd336f929961e3f041a04e34557364db91caf78d2ce8b45cbfdc82d63c07f20cfedcddd6068cb.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/CGTN-2.svg/langfr-330px-CGTN-2.svg.png",CGTN
+https://go.skym3u.dev/live/0dd0/9314aca38e982f39a05869fe45720b08c793f4fc025f22dc9de0294453bd93ba2babfb668d87964db14b657353e58bd242de9aec319fe748393f4ff2994c07aea7a2e7cfcc7d7d5b41e3fb2b4813a652b2371514e759010fd86fb756794e7739fc39b9.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://rtdnacanada.com/wp-content/uploads/2024/11/CityNews_247_RGB-scaled.jpg",City News 24/7
+https://go.skym3u.dev/live/0dd0/932ba6c9406589e35c3604f1ff4b5107a61b9d11b05c880542f0ef8872a8f2d99f23fed5ac138706fb3ea937fd1a12c382c4b27091ff912d46d42f83636934bbf3256fba9cc6e5bdd76f9e1ca39406ec6a6a2bb59217bb336e140e7f6e0c98a639632b1ccd3945a48233a494bf2c054dca2fd9a2c3.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://brandlogos.net/wp-content/uploads/2021/12/deutsche_welle-brandlogo.net_-512x512.png",DW News
+https://go.skym3u.dev/live/0dd0/930eb0b24ff7d38bd39f90ce17344192840a86969ad3e14c2a83500652adc80523f38342204a1be19a0764087837cc181ea7300b0eeaba904c91f0add864226e9945dcc652f16a3bfeee2a5b5457090f3cf62133f573eb73b047c675c91e1e836f0eabf02b54b4aeee20f665fa3eef5d94107a982a3cfa13d2bc65.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/250px-Russia-today-logo.svg.png",RT News
+https://go.skym3u.dev/live/0dd0/93b997013c47c1a13014ad2164297d4530cd2ca2aafba820b22f63d3a845fe27c16448cb11f98b3dd6e0c85aac410ac33578743ee05c5b2085c40c380b41266f33abf2d8dab842bc848acc04f226b1dae4dbd69f3d.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="English" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1d/WION_World_Is_One_News.svg",WION
+https://go.skym3u.dev/live/0dd0/934c845d9fb3b6f2dc49241978cbcfaf1daa6d272d29219970f5586119e82a4c312471341a3c3d78baf5e82453260a956d19112c9b2b43beab7ecc31b98ac9fe056cfe75b2d9947ae6cec63f9b00d3dc1ac09b80cadc39dbc850960a0ce2d87398942bc509b689535ca99f55a829c2c7e3b4ec91b9a4da.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Others" tvg-logo="https://www.jagobd.com/wp-content/uploads/2016/08/deshebideshe-1.jpg",Deshe Bideshe
+https://go.skym3u.dev/live/0dd0/93521234c74976b221d48a09d7b60d515baf0ce11987ec6df209005d1d2344358b4cc87262a84c38463fea39ff8ddc0b70cc0bd6a35ab509a6dcde32cdcf78b26ae0dce69f47744c082baf0d573e212ec58ee2a920e4a2cc3bc8a637.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Others" tvg-logo="https://www.jagobd.com/wp-content/uploads/2017/10/iontvuk.jpg?x67896",I ON TV UK
+https://go.skym3u.dev/live/0dd0/930ea113475aee1597e0680d337a1c99e9c2f40238dd40b39c0808ceed379626c18baf51ca8d2ae3e291add00b8cea5d1ac54553cb6cb0a826c6b25f0e487a5d57ff1fbc07b7c7ce2f17fdb692132e423b822eea19899b321748ad.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Others" tvg-logo="https://play-lh.googleusercontent.com/VL2R8JVwHx4PtQPmNYG2oP7o22HOuGDy3mQZXa-uEhjRLAqpgZjL5yk0vlBaGnt7KQ",NTV Europe
+https://go.skym3u.dev/live/0dd0/93f9d1c371f42a5302efe0881b848dccbfa9c5af1e251a596695f7a87769ef73de2bebafdab20f5c6e614ad17c300f25395da862f21be5615abb7d29af6ee57547dab38a553ae4da979de70d367779b4700b7cf02355b5cd8dd9238fb4fb9edf3c42c5aec41162c5adf901f18d25b43406178f7c2fe948b6202dddcabe1f49ad7e01850d85c02bb34f39267a0323ba97dde950e1ebd0b5e8fc47e83ede23d6cdba2100ca0bf2bbe542399f0d2f325628af2323414b8db7be114734bd142367a0317c8ac56e0a8ece1b23f5c7efd33182cc86de8276ef0138ecfa86c2a39d32db4a9656238c68.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Others" tvg-logo="https://www.jagobd.com/wp-content/uploads/2016/02/timetv.jpg?x67896",Time Televison | USA
+https://go.skym3u.dev/live/0dd0/9397006eec7768e4429183478c20fcdfde9a9db76c51bacb4e4e0e92232781e8d693d3a20d5f3b544e455d3c19904c3ef478e0f02e1d3860d5c01d70baf770502347bc7a6c08bad8b9aaa2a89ecff42eabe9e76276562ecc844439ecee.m3u8?s=a36d&id=birf4s
+#EXTINF:-1 group-title="Others" tvg-logo="https://i.imgur.com/d5jBYxE.png",NRB TV
+https://go.skym3u.dev/live/0dd0/93a36888c44e4d84681371c8e4cf7d0063eae31ac23f12ae5c0370300b28ee9e4f1924d1741c33a5d1b54341d5e8648433f77800900b59c0225bf28d8ef5477fe40291eb4fa6d132c9283632e1638ae6f282bedc597c598b59aa.m3u8?s=a36d&id=birf4s
